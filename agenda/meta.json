@@ -5500,5 +5500,23 @@
   "origen": "t76012485181",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t80686400061_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t80686400061.mp4"
+  ],
+  "caption": "Sígueme para desmentir mitos juntos 😎\n\n¿Te había pasado? 👇",
+  "when": "2026-11-28T16:17:58",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t80686400061.jpg",
+  "origen": "t80686400061",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
