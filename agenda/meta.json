@@ -5442,5 +5442,41 @@
   "caption": "¿Tu pre-entreno te pica? Es la beta-alanina. Retrasa la fatiga, pero como la creatina, la tienes que tomar todos los días. Para un solo entreno no tiene efecto. ¿Sabías esto?",
   "when": "2026-12-08T10:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "43b3f7fd9b7d",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed6b1859a90b29.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_ed6b1859a90b29.jpg",
+  "audio": {
+   "audio_id": "1088889455398380",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "¿Cómo subes tu HDL?\n\n🥩\n\nLos que saben qué grasas evitar, evitan las saturadas.\n\nPero no saben que las grasas saturadas, junto con el ejercicio de fuerza y el aeróbico, terminan elevando tus niveles de HDL.\n\nSí, el aceite de oliva, las nueces y las almendras te ayudan a conservarlo arriba y a mantener el LDL a raya.\n\nPero ¿qué es lo que realmente te va a exponenciar?\n\nConsumo de grasas saturadas, suficiente.\n\nNo te digo que tienes que consumir un chingo.\n\n¿Tú las evitas?\n\nComenta y lo platicamos 👇\n\n#colesterol #hdl #nutriologo #grasas #gym",
+  "when": "2026-12-02T10:00:00",
+  "first_comment": "¿Te han dicho que elimines toda la grasa saturada? ¿Quién te lo dijo? 👇"
+ },
+ {
+  "id": "35854e29271e",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed6b1859a90b29.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Cómo subes tu HDL? Muchos evitan las grasas saturadas, pero junto con el ejercicio de fuerza y el aeróbico ayudan a elevarlo. Consumo suficiente, no un chingo. ¿Tú qué te habían dicho?",
+  "when": "2026-12-08T12:00:00",
+  "first_comment": ""
  }
 ]
