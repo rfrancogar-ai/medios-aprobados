@@ -5338,5 +5338,77 @@
   "origen": "t36267051571",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "e268e75d2cd0",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/d6ffb49ffdf54f.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_d6ffb49ffdf54f.jpg",
+  "audio": {
+   "audio_id": "341425191797100",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "Lo que nadie me dijo de la creatina\n\nEmpecé a tomar creatina hace más de 10 años: el serving de 5 gramos prácticamente no es suficiente para nadie y si te brincas un día no te dejará de hacer efecto.\n\nGuárdalo para tu próximo entrenamiento.\n.\n#creatina #suplementos #gym",
+  "when": "2026-12-02T10:00:00",
+  "first_comment": "Familia, ¿cuántos gramos de creatina te tomas al día y cuánto pesas? 👇"
+ },
+ {
+  "id": "de49e287c064",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/f54b5769ab2bcf.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_f54b5769ab2bcf.jpg",
+  "audio": {
+   "audio_id": "977175488372244",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "Tu cuerpo obedece la rutina, no la fuerza de voluntad.\n\nMi ritual antes de dormir:\n• Dormir higienizado: báñate, lávate los dientes y la cara.\n• Separa la hora de tu cena de la hora en la que te vas a acostar.\n• Duérmete antes de las 12; 11 o 10 es muy buena hora.\n• Boca arriba si puedes, y yo uso mouth tape para respirar por la nariz.\n• Estiramientos, música, incienso y cortinas cerradas.\n\nEl meollo del asunto: hacerlo diario. Guárdalo para tu rutina de esta noche 👇\n\n#sueño #descanso #recuperacion #habitos",
+  "when": "2026-12-02T12:00:00",
+  "first_comment": "¿A qué hora te estás durmiendo, familia? 🌙"
+ },
+ {
+  "id": "78b04da48244",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/d6ffb49ffdf54f.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que nadie me dijo de la creatina\n\nEmpecé a tomar creatina hace más de 10 años: el serving de 5 gramos prácticamente no es suficiente para nadie y si te brincas un día no te dejará de hacer efecto.\n\nGuárdalo para tu próximo entrenamiento.",
+  "when": "2026-12-08T10:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "e73fb226b191",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/f54b5769ab2bcf.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Familia, este es mi ritual para dormir: me baño, separo la cena de la hora de acostarme, trato de dormir antes de las 12, boca arriba y con mouth tape, estiramientos, música, incienso y cortinas cerradas. El meollo del asunto es que lo tienes que hacer diario. ¿Cuál de estos ya haces tú?",
+  "when": "2026-12-08T12:00:00",
+  "first_comment": ""
  }
 ]
