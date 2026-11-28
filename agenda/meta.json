@@ -5478,5 +5478,23 @@
   "caption": "¿Cómo subes tu HDL? Muchos evitan las grasas saturadas, pero junto con el ejercicio de fuerza y el aeróbico ayudan a elevarlo. Consumo suficiente, no un chingo. ¿Tú qué te habían dicho?",
   "when": "2026-12-08T12:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "g87210194991_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g87210194991.mp4"
+  ],
+  "caption": "¿Te funciona un quemador de grasa? 🔥 \n.\n.\n.\n#suplementos #fatburners #quemagrasa #suplementosdeportivos",
+  "when": "2026-11-28T17:58:02",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g87210194991.jpg",
+  "origen": "g87210194991",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
