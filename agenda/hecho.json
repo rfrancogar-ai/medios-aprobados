@@ -2545,5 +2545,17 @@
   "final": 1,
   "error": "vencido sin publicar",
   "ts": "2026-11-28T13:37:53.242979"
+ },
+ "g92140318343_trial": {
+  "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-11-28T14:03:03.096772"
+ },
+ "93018a114f83": {
+  "ok": 1,
+  "ext": "17976848547192431",
+  "ts": "2026-11-28T14:03:49-06:00",
+  "musica": "sin música (Instagram no la aceptó en post)"
  }
 }
