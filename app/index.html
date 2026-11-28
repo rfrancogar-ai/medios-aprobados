@@ -86,6 +86,7 @@ a{color:var(--acc)}
 .thumb .play{position:absolute;inset:auto 6px 6px auto;width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}
 .strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:10px}
 .strip img{height:170px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;flex:none;scroll-snap-align:start;background:var(--soft);cursor:pointer}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 </style>
 </head>
 <body>
@@ -104,7 +105,7 @@ a{color:var(--acc)}
   <button data-t="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
   <button data-t="aprobar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 7v5l3 2"/></svg>Programado<span class="badge" id="bdg" hidden></span></button>
   <button data-t="grabar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg>Grabar</button>
-  <button data-t="flujo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="6" r="2.4"/><circle cx="19" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M7 7.5 10.5 16M17 7.5 13.5 16M7.4 6h9.2"/></svg>Flujo</button>
+  <button data-t="flujo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="6" r="2.4"/><circle cx="19" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M7 7.5 10.5 16M17 7.5 13.5 16M7.4 6h9.2"/></svg>En vivo</button>
   <button data-t="archivo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Archivo</button>
   <button data-t="mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>Más</button>
 </nav>
@@ -115,7 +116,7 @@ const fmt=n=>n==null?"–":Number(n).toLocaleString("es-MX",{maximumFractionDigi
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},del:k=>{try{localStorage.removeItem(k)}catch(e){}}};
 const NET={tiktok:["TT","TikTok"],instagram:["IG","Instagram"],youtube:["YT","YouTube"],facebook:["FB","Facebook"]};
 const netOf=id=>({tt:"tiktok",ig:"instagram",yt:"youtube",fb:"facebook"})[String(id).split(":")[0]]||"";
-const TITLES={inicio:"Hoy",aprobar:"Programado",grabar:"Grabar",flujo:"Flujo del motor",archivo:"Tu archivo",mas:"Más"};
+const TITLES={inicio:"Hoy",aprobar:"Programado",grabar:"Grabar",flujo:"En vivo",archivo:"Tu archivo",mas:"Más"};
 let API=null,G=null,PR=null;
 
 // Acceso por link (#k=…): se guarda en el dispositivo. En Safari (no instalada) el link se conserva para que
@@ -157,6 +158,18 @@ const PROG={"TikTok Creator Rewards":["TikTok te paga por vistas","Vistas en 30 
  "YPP completo (anuncios)":["YouTube: anuncios en Shorts","Suscriptores","followers"],
  "Meta Content Monetization":["Facebook: pago por contenido","Seguidores","followers"]};
 
+let VIVO_T=null;
+const QUIEN={autopiloto:"Autopiloto",nocturno:"Trabajador de la Mac",edicion:"Edición"};
+const hace=s=>{s=Math.max(0,Math.round(s));return s<60?`${s} s`:s<3600?`${Math.round(s/60)} min`:`${(s/3600).toFixed(1)} h`;};
+async function vivo(){
+  const el=$("#vivo");if(!el||!$("#flujo").classList.contains("on")){clearInterval(VIVO_T);VIVO_T=null;return;}
+  let V;try{V=await call("/api/envivo");}catch(e){el.innerHTML='<div class="small mut">La Mac mini no responde ahora.</div>';return;}
+  const ah=Object.entries(V.ahora||{});
+  el.innerHTML=`<h3 style="margin:0 0 8px;display:flex;align-items:center;gap:8px"><span style="width:9px;height:9px;border-radius:50%;background:${ah.length?"#22c55e":"#9ca3af"};${ah.length?"animation:pulse 1.4s infinite":""}"></span>En vivo</h3>
+  ${ah.length?ah.map(([k,v])=>`<div style="margin:6px 0"><b>${esc(v.que)}</b><div class="tiny mut">${esc(QUIEN[k]||k)} · hace ${hace(V.ts-v.desde)}${v.detalle?` · ${esc(v.detalle)}`:""}</div></div>`).join(""):'<div class="small mut">Ahora mismo está en pausa entre vueltas.</div>'}
+  ${(V.hecho||[]).length?`<div class="tiny mut" style="margin:12px 0 4px">Lo último que terminó</div>${V.hecho.slice(0,8).map(h=>`<div class="tiny" style="margin:3px 0">✓ ${esc(h.que)}${h.detalle?` <span class="mut">· ${esc(h.detalle.slice(0,70))}</span>`:""} <span class="mut">· hace ${hace(V.ts-h.hasta)} (${hace(h.hasta-h.desde)})</span></div>`).join("")}`:""}`;
+}
+function vivoOn(){vivo();if(!VIVO_T)VIVO_T=setInterval(vivo,5000);}
 const VIEWS={
 async inicio(){
   const el=$("#inicio");let d;try{d=await getData("/api/home");}catch(e){el.innerHTML='<div class="empty">Sin datos todavía. ¿Está encendida la Mac?</div>';return;}
@@ -294,6 +307,7 @@ async flujo(){
   const pubd=(Pu.dias||[]).slice(-7);
   const prox=(P.dias||[]).flatMap(x=>x.items.map(i=>({...i,dia:x.dia}))).filter(i=>i.estado==="programado").slice(0,8);
   el.innerHTML=`
+  <div class="card" id="vivo" style="margin-bottom:14px"><div class="small mut">Conectando con la Mac mini…</div></div>
   <p class="small mut" style="margin:4px 4px 12px">Así trabaja tu motor ahora mismo. Los números salen de la base y de la agenda real.</p>
   <div class="fl-node" ${d()}><h3><span class="fl-step">1</span>De dónde sale el contenido</h3>
    <div class="fl-src">${(F.fuentes||[]).map(f=>`<div><b>${fmt(f.n)}</b><div class="small">${esc(f.nombre)}</div><div class="tiny mut">${esc(f.cada)}${f.nuevos_7d?` · +${fmt(f.nuevos_7d)} esta semana`:""}${f.en_fila?` · ${f.en_fila} en fila`:""}</div></div>`).join("")}</div>
@@ -323,7 +337,7 @@ async flujo(){
   <h2>Cómo se hacen los posts</h2><div class="card"><div class="small"><b>${F.posts?.por_dia||1} post al día</b> · se preparan ${esc(F.posts?.cada||"")} · ${fmt(F.posts?.banco_frases||0)} frases en tu banco</div>
    ${(F.posts?.pasos||[]).map((p,k)=>`<div class="step"><b class="n">${k+1}</b><div><b class="small">${esc(p.t)}</b><div class="tiny mut">${esc(p.d)}</div></div></div>`).join("")}</div>
   <h2>Lo que sigue (puedes detenerlo)</h2>${prox.length?prox.map(i=>`<div class="card" style="padding:12px;display:flex;gap:12px;align-items:center"><div style="min-width:64px;text-align:center"><b>${esc(i.hora)}</b><div class="tiny mut">${esc(dia(i.dia))} · ${i.tipo}</div></div><div class="grow small"><b>${esc(i.titulo||"")}</b></div>${i.puede_detener?`<button class="btn no sm" onclick="detener(this,'${esc(i.pkg)}')">Detener</button>`:""}</div>`).join(""):'<div class="empty">Nada programado todavía.</div>'}
-  <div style="text-align:center"><button class="btn ghost sm" onclick="go('aprobar')">Ver todo lo programado</button></div>`;},
+  <div style="text-align:center"><button class="btn ghost sm" onclick="go('aprobar')">Ver todo lo programado</button></div>`;vivoOn();},
 
 async archivo(){
   const el=$("#archivo");let p,al;try{[p,al]=await Promise.all([getData("/api/priorities"),getData("/api/albums")]);}catch(e){el.innerHTML='<div class="empty">Sin datos.</div>';return;}
