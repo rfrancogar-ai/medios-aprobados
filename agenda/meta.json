@@ -1,33 +1,5 @@
 [
  {
-  "id": "488a92e38181",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/474275425002b7.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "Hey familia, paso por acá para decirte que está bien no estar bien. Está bien fallar, está bien ser humano. Es completamente normal, es parte del proceso. ¿Qué haces tú en los días en que no tienes ganas de nada?",
-  "when": "2026-11-24T12:00:00",
-  "first_comment": ""
- },
- {
-  "id": "329e5c92abdd",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/14c35ab48651c6.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "Son las 3 de la mañana, llevo 5 horas aquí haciendo código para que puedan rastrear sus pedidos en la página. Está cabrón, pero está quedando muy bien. ¿Hasta qué hora te has desvelado tú por tu proyecto?",
-  "when": "2026-11-24T17:00:00",
-  "first_comment": ""
- },
- {
   "id": "b3220791fb2a",
   "net": "fb",
   "target": "564848600309988",
@@ -269,42 +241,6 @@
   "first_comment": ""
  },
  {
-  "id": "1b53d91c59e1",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/1796e4029ed843.mp4"
-  ],
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_1796e4029ed843.jpg",
-  "audio": {
-   "audio_id": "2115441332323070",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "El bombeo muscular se ve súper alterado por el consumo de carbohidratos.\n\nMucha gente busca el bombeo a través de sustancias: citrulina, nitratos, suplementos que ayudan a vasodilatar. Inclusive el sodio y los líquidos ayudan.\n\nPero los carbohidratos pre-entreno no solo te dan energía: también te ayudan a tener un mejor bombeo muscular.\n\n✅ Carbohidratos simples, sin mucha fibra, grasa ni proteína, para que los digieras rápido\n✅ 30, 45 o 60 minutos antes de entrenar\n✅ Por lo menos un gramo por kilo de peso: si pesas 100 kilos, unos 100 gramos; si pesas 50, unos 50\n\nGuárdalo para tu próximo pre y mándaselo al compa que solo vive de pre-entreno. Comenta BOMBEO si tienes dudas.\n\n#bombeo #nutriciondeportiva #carbohidratos #gym #preentreno",
-  "when": "2026-11-24T12:00:00",
-  "first_comment": "¿Qué comes antes de entrenar hoy? Escríbelo y te digo si te está ayudando o frenando el bombeo."
- },
- {
-  "id": "1b53d91c59e1_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/1796e4029ed843_story.mp4"
-  ],
-  "animo": "energia",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-24T12:00:00",
-  "first_comment": "",
-  "despues_de": "1b53d91c59e1",
-  "formato": "avance"
- },
- {
   "id": "ed6c435c6306",
   "net": "fb",
   "target": "564848600309988",
@@ -320,42 +256,6 @@
   "first_comment": ""
  },
  {
-  "id": "afaadd586f2c",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/281182f0c5aecb.mp4"
-  ],
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_281182f0c5aecb.jpg",
-  "audio": {
-   "audio_id": "1016489024173816",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "Si nunca has venido a un gimnasio, estas son 5 cosas que debes saber antes de pisar uno 👇\n\nTe vas a tener que acostumbrar.\n\nTodos venimos a mejorar nuestra salud y nuestro físico.\n\n5️⃣ La más importante: que te sientas cómodo.\n\nSi vives algo incómodo, acércate al staff o cámbiate de gimnasio.\n\nEs como el trabajo o la escuela.\n\nMándaselo al compa que lleva meses diciendo que ya va a empezar.\n\n¿Cuál faltó?\n\n👇\n\n#gym #principiantes #gymtips #entrenamiento #fitnessmexico",
-  "when": "2026-11-24T17:00:00",
-  "first_comment": "¿Cuál fue lo que más pena te dio tu primer día en el gym? Te leo 👇"
- },
- {
-  "id": "afaadd586f2c_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/281182f0c5aecb_motion.mp4"
-  ],
-  "animo": "energia",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-24T17:00:00",
-  "first_comment": "",
-  "despues_de": "afaadd586f2c",
-  "formato": "motion"
- },
- {
   "id": "b86e2a74ec64",
   "net": "fb",
   "target": "564848600309988",
@@ -369,36 +269,6 @@
   "caption": "Si nunca has venido a un gimnasio, estas son cinco cosas que debes saber antes: los avanzados te ayudamos sin pena, vas a toparte con gente que no comparte el aparato, cambia de gimnasio según tu nivel y que te quede cerca, no importa el peso que cargas o cómo te ves, y lo más importante, que te sientas cómodo. ¿Qué te dio más pena tu primer día en el gym?",
   "when": "2026-11-30T14:49:12",
   "first_comment": ""
- },
- {
-  "id": "4f0efd2d9b001e_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/4f0efd2d9b001e.mp4"
-  ],
-  "caption": "El bombeo muscular se ve súper alterado por el consumo de carbohidratos.\n\nMucha gente busca el bombeo a través de sustancias: citrulina, nitratos, suplementos que ayudan a vasodilatar. Inclusive el sodio y los líquidos ayudan.\n\nPero los carbohidratos pre-entreno no solo te dan energía: también te ayudan a tener un mejor bombeo muscular.\n\n✅ Carbohidratos simples, sin mucha fibra, grasa ni proteína, para que los digieras rápido\n✅ 30, 45 o 60 minutos antes de entrenar\n✅ Por lo menos un gramo por kilo de peso: si pesas 100 kilos, unos 100 gramos; si pesas 50, unos 50\n\nGuárdalo para tu próximo pre y mándaselo al compa que solo vive de pre-entreno. Comenta BOMBEO si tienes dudas.\n\n#bombeo #nutriciondeportiva #carbohidratos #gym #preentreno",
-  "when": "2026-11-24T12:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "1796e4029ed843"
- },
- {
-  "id": "94a5742ab7247e_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/94a5742ab7247e.mp4"
-  ],
-  "caption": "Si nunca has venido a un gimnasio, estas son 5 cosas que debes saber antes de pisar uno 👇\n\nTe vas a tener que acostumbrar.\n\nTodos venimos a mejorar nuestra salud y nuestro físico.\n\n5️⃣ La más importante: que te sientas cómodo.\n\nSi vives algo incómodo, acércate al staff o cámbiate de gimnasio.\n\nEs como el trabajo o la escuela.\n\nMándaselo al compa que lleva meses diciendo que ya va a empezar.\n\n¿Cuál faltó?\n\n👇\n\n#gym #principiantes #gymtips #entrenamiento #fitnessmexico",
-  "when": "2026-11-24T17:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "281182f0c5aecb"
  },
  {
   "id": "7b10fa1e765f",
@@ -5536,5 +5406,41 @@
   "origen": "t71960803901",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "6aa2c24a7c2f",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/5dcd15cf75b014.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_5dcd15cf75b014.jpg",
+  "audio": {
+   "audio_id": "4133277663605286",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "¿Sientes que tu pre-entreno te pica? 🤯\n\nEsa es la beta-alanina. Y aquí viene lo que no te dicen: la tienes que tomar todos los días para que funcione. Retrasa la fatiga, pero es como la creatina: todos los días.\n\nSi no, para un solo entrenamiento no tiene ningún efecto. Entonces no tiene ningún sentido que te la pongan en un pre-entreno. Es mucho tema de marketing.\n\nMándaselo al compa que cree que si pica es porque funciona 👇 y comenta PICA si el tuyo te hace eso.\n\n#preentreno #betaalanina #suplementos #nutriologo #gym",
+  "when": "2026-12-02T10:00:00",
+  "first_comment": "¿Tú creías que si pica es porque está funcionando? Sé honesto 👇"
+ },
+ {
+  "id": "0def714bfe74",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/5dcd15cf75b014.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Tu pre-entreno te pica? Es la beta-alanina. Retrasa la fatiga, pero como la creatina, la tienes que tomar todos los días. Para un solo entreno no tiene efecto. ¿Sabías esto?",
+  "when": "2026-12-08T10:00:00",
+  "first_comment": ""
  }
 ]
