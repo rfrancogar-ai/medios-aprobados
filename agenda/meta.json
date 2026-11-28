@@ -5410,5 +5410,23 @@
   "origen": "t93228372541",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t92935344691_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t92935344691.mp4"
+  ],
+  "caption": "Digestión efectiva = reposo sentado 👍 ...\n\n¿Te había pasado? 👇",
+  "when": "2026-11-28T14:24:32",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t92935344691.jpg",
+  "origen": "t92935344691",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
