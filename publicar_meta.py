@@ -64,10 +64,24 @@ _RECIENTES = None
 
 
 BUSQUEDAS = {  # música CONGRUENTE con lo que se dice (Roberto 9-nov), no solo lo que está de moda
-    "energia": ["workout motivation", "gym hip hop", "phonk", "energetic beat", "trap instrumental"],
-    "tranquilo": ["lofi chill", "chill beat", "acoustic chill", "soft piano"],
+    # 28-nov, Roberto: en los videos donde habla, canciones virales SIN VOZ (con la de Peso Pluma se oían las dos voces)
+    "energia": ["gym instrumental", "workout instrumental", "trap instrumental", "hip hop instrumental",
+                "reggaeton instrumental", "corridos instrumental", "drill instrumental", "orchestral epic"],
+    "tranquilo": ["lofi beat", "chill instrumental", "soft piano", "acoustic instrumental"],
     "reflexivo": ["cinematic inspiring", "motivational piano", "emotional piano", "ambient"],
 }
+INSTR = ("instrumental", "lofi", "lo-fi", "piano", "orchestra", "orquesta", "cinematic", "ambient", "type beat", "sin voz")
+INSTR_ARTISTA = ("orchestra", "philharmonic", "orquesta", "lofi", "beats", "piano")
+CON_VOZ = ("feat", "ft.", "remix", "funk", "brazilian", "slowed", "sped up", "live", "acapella", "a cappella", "vocal")
+
+
+def sin_voz(a):
+    t, art = (a.get("title") or "").lower(), (a.get("display_artist") or "").lower()
+    if any(x in t for x in CON_VOZ) and "instrumental" not in t:
+        return False
+    return any(x in t for x in INSTR) or any(x in art for x in INSTR_ARTISTA)
+
+
 BALADAS = ("rain", "lluvia", "sin ti", "confieso", "amor", "corazón", "llorar", "despecho", "ballad", "love")
 _POOL: dict = {}
 
@@ -75,8 +89,8 @@ _POOL: dict = {}
 def musica(e):
     """Música OFICIAL de Instagram para TODO lo que la acepte (reels y posts), elegida por el ánimo del contenido:
     energía para entrenamiento, tranquila para nutrición/ciencia, reflexiva para frases. Determinista por publicación."""
-    if e.get("audio") or e.get("sin_musica") or e["kind"] not in ("reel", "images", "trial"):
-        return e.get("audio")
+    if e.get("audio") or e.get("sin_musica") or e["kind"] not in ("reel", "trial"):
+        return e.get("audio")  # fotos/carruseles: Instagram no acepta música por la API (2207065); la app la sugiere
     animo = e.get("animo") or ("reflexivo" if e["kind"] == "images" else "energia")
     if animo not in _POOL:
         vistos, pool = set(), []
@@ -88,7 +102,8 @@ def musica(e):
                 continue
             for a in d.get("audio", [])[:8]:
                 t = (a.get("title") or "").lower()
-                if a["audio_id"] in vistos or any(x in t for x in FUERA + BALADAS) or a.get("duration_in_ms", 0) < 20000:
+                if a["audio_id"] in vistos or any(x in t for x in FUERA + BALADAS) or a.get("duration_in_ms", 0) < 20000 \
+                        or not sin_voz(a):
                     continue
                 vistos.add(a["audio_id"])
                 pool.append(a)
