@@ -5794,5 +5794,23 @@
   "origen": "g64770149211",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t82278126161_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t82278126161.mp4"
+  ],
+  "caption": "Te reto, a encontrar otra creatina con estas tres características y c...\n\n¿Te había pasado? 👇",
+  "when": "2026-11-29T13:46:57",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t82278126161.jpg",
+  "origen": "t82278126161",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
