@@ -271,42 +271,6 @@
   "first_comment": ""
  },
  {
-  "id": "7b10fa1e765f",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/53855b5ab7073c.mp4"
-  ],
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_53855b5ab7073c.jpg",
-  "audio": {
-   "audio_id": "1093060787857874",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "Tres series de trabajo. No tres series ahí más o menos, ni contando la del calentamiento.\n\nTres series en tu peso, donde ya tengas una cercanía suficiente al fallo para contarlo como un estímulo.\n\nAhora haz la cuenta: 3 a 4 series por ejercicio, por 3 a 4 ejercicios, son 12 series. Con frecuencia de 2 a la semana, estamos hablando de 24 series por grupo muscular. Dependiendo del músculo, eso puede ser bastante.\n\n✅ Recorta ejercicios: solamente necesitas de 2 a 3 por grupo muscular en cada sesión\n✅ Con 3 a 4 series, terminas en aproximadamente 9 a 12 series\n✅ Si entrenas el músculo 2 veces por semana: 6, 8, hasta 10 series por sesión\n\nGuárdalo para armar tu rutina y mándaselo al compa que hace 6 ejercicios de pecho. Comenta SERIES si tienes dudas.\n\n#gym #hipertrofia #entrenamiento #series #fuerza",
-  "when": "2026-11-24T20:00:00",
-  "first_comment": "¿Cuántos ejercicios le metes hoy a un solo grupo muscular? Escríbelo y te digo si te estás pasando de volumen."
- },
- {
-  "id": "7b10fa1e765f_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/53855b5ab7073c_story.mp4"
-  ],
-  "animo": "energia",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-24T20:00:00",
-  "first_comment": "",
-  "despues_de": "7b10fa1e765f",
-  "formato": "avance"
- },
- {
   "id": "4e2150502e8c",
   "net": "fb",
   "target": "564848600309988",
@@ -371,21 +335,6 @@
   "caption": "No todo tiene que ser cuatro series por ejercicio. Más series en lo que te importa y donde progresas rápido (el bench press, por ejemplo, aguanta cuatro, cinco, hasta seis series), y dos o tres series de trabajo en los aislados de músculos pequeñitos.",
   "when": "2026-11-30T15:59:10",
   "first_comment": ""
- },
- {
-  "id": "9ea02774918ef9_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/9ea02774918ef9.mp4"
-  ],
-  "caption": "Tres series de trabajo. No tres series ahí más o menos, ni contando la del calentamiento.\n\nTres series en tu peso, donde ya tengas una cercanía suficiente al fallo para contarlo como un estímulo.\n\nAhora haz la cuenta: 3 a 4 series por ejercicio, por 3 a 4 ejercicios, son 12 series. Con frecuencia de 2 a la semana, estamos hablando de 24 series por grupo muscular. Dependiendo del músculo, eso puede ser bastante.\n\n✅ Recorta ejercicios: solamente necesitas de 2 a 3 por grupo muscular en cada sesión\n✅ Con 3 a 4 series, terminas en aproximadamente 9 a 12 series\n✅ Si entrenas el músculo 2 veces por semana: 6, 8, hasta 10 series por sesión\n\nGuárdalo para armar tu rutina y mándaselo al compa que hace 6 ejercicios de pecho. Comenta SERIES si tienes dudas.\n\n#gym #hipertrofia #entrenamiento #series #fuerza",
-  "when": "2026-11-24T20:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "53855b5ab7073c"
  },
  {
   "id": "1ccf2919842781_trial",
@@ -5705,5 +5654,41 @@
   "origen": "ed6b1859a90b29",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "14ec1a599b94",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/3489f5edea54ff.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_3489f5edea54ff.jpg",
+  "audio": {
+   "audio_id": "1134458401703831",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "¿Cómo cargar más en piernas sin lastimarte? 🦵\n\nPrimero escoge una máquina que te dé estabilidad: el rango de movimiento ya está preestablecido y te puedes recargar. Acomódate bien y haz una prefuerza para sentir el ejercicio.\n\nPero ese no es el verdadero tip 👇\nSincroniza tu aire con el ejercicio: al bajar tomas aire y al subir lo sacas… sin aflojar el abdomen. Respiración diafragmática. Eso incrementa la estabilidad del ejercicio.\n\nGuárdalo para tu próximo día de pierna y mándaselo al compa que se truena en la prensa.\n\nComenta PIERNA si quieres el siguiente episodio 👇\n\n#pierna #gym #tecnica #entrenamiento #nutriologo",
+  "when": "2026-12-04T10:00:00",
+  "first_comment": "Sé honesto: ¿al empujar sueltas el aire y aflojas el abdomen? ¿En qué ejercicio de pierna te pasa más? 👇"
+ },
+ {
+  "id": "02f939977a90",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/3489f5edea54ff.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "El verdadero tip para cargar más en pierna sin lastimarte no es la máquina: es sincronizar tu aire. Al bajar tomas aire, al subir lo sacas, pero el abdomen se queda apretado. ¿Tú lo haces así o aflojas al empujar?",
+  "when": "2026-12-10T10:00:00",
+  "first_comment": ""
  }
 ]
