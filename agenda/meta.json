@@ -5726,5 +5726,23 @@
   "origen": "t32844700221",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g54282044661_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g54282044661.mp4"
+  ],
+  "caption": "@movewellnessmx\n¿Qué es ser fuerte de verdad?\n\nNo es solo levantar más peso.\nEs presentarte cuando nadie más lo haría.\nEs seguir, incluso cuando ya no puedes más.\n\nYo también he dudado. He caído. Me he roto.\nPero siempre vuelvo a intentarlo.\nPorque ser fuerte… no es ser invencible.\nEs ser constante. Es no rendirse.\nEs decidir que hoy tampoco te vas a rendir.\n\nEste video es para ti, que no te detienes.\nPara ti, que estás construyendo tu verdadera fuerza.\n#FuerzaMental #Disciplina #NoTeRindas #17de30 #EntrenaDuro",
+  "when": "2026-11-29T05:17:45",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g54282044661.jpg",
+  "origen": "g54282044661",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
