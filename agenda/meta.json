@@ -5744,5 +5744,23 @@
   "origen": "g54282044661",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t07730772531_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t07730772531.mp4"
+  ],
+  "caption": "Tus músculos se verán más grandes 💥\n\n¿Te había pasado? 👇",
+  "when": "2026-11-29T06:09:36",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t07730772531.jpg",
+  "origen": "t07730772531",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
