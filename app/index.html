@@ -225,6 +225,7 @@ async aprobar(){
      <div class="grow"><div class="small"><b style="font-size:18px">${esc(i.hora)}</b> <span class="tag">${etiqueta(i)}</span>${i.estado!=="programado"?`<span class="tag ${i.estado==="publicado"?"ok":"warn"}">${esc(i.estado)}</span>`:""}</div>
       <div style="margin-top:6px"><b>${esc(i.titulo||"")}</b></div>
       ${i.claims==="BLOCK"||i.claims==="REVIEW"?'<div style="margin-top:4px"><span class="tag warn">revisa un dato</span></div>':""}
+      ${i.cancion?`<div class="tiny" style="margin-top:6px">🎵 Ponle: <a href="${esc(i.cancion.url||"#")}" target="_blank" rel="noopener">${esc(i.cancion.t||"")} — ${esc(i.cancion.a||"")}</a><div class="mut">Instagram no deja ponerla automática en fotos</div></div>`:""}
       ${i.puede_detener?`<div style="margin-top:8px"><button class="btn no sm" onclick="detener(this,'${esc(i.pkg)}')">Detener</button></div>`:""}</div></div>
      <div class="prev"></div></div>`;
   el.innerHTML=`<div class="card hero"><h3 style="margin:0 0 8px">Hoy</h3>
