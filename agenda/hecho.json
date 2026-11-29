@@ -2505,9 +2505,9 @@
   "musica": "Personal (feat. Arnold & Lane) — Swell Sound (energia)"
  },
  "_tope_trials": {
-  "n": 14,
-  "ts": "2026-11-27T17:05:23",
-  "error": "aprendido del choque del 27-nov"
+  "n": 13,
+  "ts": "2026-11-29T17:03:14.271421",
+  "error": "400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207078,\"is_transient\":false,\"error_user_msg\":\"Y"
  },
  "b869f4a676f1r": {
   "ok": 1,
