@@ -5669,5 +5669,23 @@
   "origen": "ed6b1859a90b29",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "1a1384ec5c8d2a_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/1a1384ec5c8d2a.mp4"
+  ],
+  "caption": "Pero ¿qué es lo que realmente te va.\n\n🥩\n\nLos que saben qué grasas evitar, evitan las saturadas.\n\nPero no saben que las grasas saturadas, junto con el ejercicio de fuerza y el aeróbico, terminan elevando tus niveles de HDL.\n\nSí, el aceite de oliva, las nueces y las almendras te ayudan a conservarlo arriba y a mantener el LDL a raya.\n\nPero ¿qué es lo que realmente te va a exponenciar?\n\nConsumo de grasas saturadas, suficiente.\n\nNo te digo que tienes que consumir un chingo.\n\n¿Tú las evitas?\n\nComenta y lo platicamos 👇\n\n#colesterol #hdl #nutriologo #grasas #gym",
+  "when": "2026-12-02T14:00:00",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_1a1384ec5c8d2a.jpg",
+  "origen": "ed6b1859a90b29",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
