@@ -5834,5 +5834,23 @@
   "origen": "75b7f24450a81f",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "t27379192371_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t27379192371.mp4"
+  ],
+  "caption": "Necesito tu ayuda para saber cuál probar ahora 😱\n\n¿Te había pasado? 👇",
+  "when": "2026-11-29T10:34:25",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t27379192371.jpg",
+  "origen": "t27379192371",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
