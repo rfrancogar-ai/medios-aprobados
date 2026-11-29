@@ -5550,5 +5550,41 @@
   "caption": "\"El doctor me dijo que mi magnesio estaba bien.\" El magnesio en sangre casi nunca se dispara ni se baja: el cuerpo lo regula por homeostasis porque la sangre lleva los nutrientes a todo el cuerpo. ¿Te lo han medido alguna vez? ¿Qué te salió?",
   "when": "2026-12-09T10:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "bc52ec4dfcce",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/3d2cf63de64811.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_3d2cf63de64811.jpg",
+  "audio": {
+   "audio_id": "1088889455398380",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "¿El gluten es bueno o malo? 🍞\n\nLos enterocitos son las células que conforman las paredes del intestino: por ahí absorbemos todos los nutrientes. Están juntitos uno a otro para que no pasen cosas que no deben de pasar.\n\nCuando llega la glutenina, hace que se dilate el espacio entre enterocito y enterocito… y pasan proteínas que no deberían de pasar, empeorando procesos de inflamación y de oxidación.\n\nGuárdalo y mándaselo a quien dice que el gluten no le hace nada.\n\nComenta GLUTEN y lo seguimos resolviendo 👇\n\n#gluten #nutricion #intestino #nutriologo #salud",
+  "when": "2026-12-03T10:00:00",
+  "first_comment": "¿Has notado distensión abdominal después de comer pan o pasta? Cuéntame 👇"
+ },
+ {
+  "id": "880e4c69774f",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/3d2cf63de64811.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿El gluten es bueno o malo? Los enterocitos son las células de la pared del intestino y están juntitos para que no pase lo que no debe. Según explico, la glutenina dilata ese espacio. ¿Tú sientes algo cuando comes gluten?",
+  "when": "2026-12-09T12:00:00",
+  "first_comment": ""
  }
 ]
