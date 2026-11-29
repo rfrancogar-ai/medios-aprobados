@@ -284,9 +284,12 @@ async grabar(){
    <div class="card"><p class="small" style="margin:0">${(G.reglas_formato||[]).map(esc).join("<br>")}</p></div>
    ${G.formatos.map(fcard).join("")}`:""}`],
    ["camara","🎥 A cámara", `<h2>Guiones con evidencia (${otros.length})</h2>${otros.map(card).join("")||'<div class="empty">¡Grabaste todo!</div>'}`],
-   ["voz","🎙️ Solo voz", `${(G.guiones_voz||[]).length?`<h2>🎙️ Solo voz · el motor hace el video (motion graphics)</h2>
+   ["voz","🎙️ Solo voz", `<div class="card hero"><h3 style="margin:0 0 6px">🎙️ Graba aquí tu nota (cualquier tema)</h3>
+   <p class="small" style="margin:0 0 10px">Celular a un palmo de la boca, cuarto en silencio. Di tu gancho fuerte primero y explica UNA idea (30–90 s). Al detener se envía sola: la Mac la transcribe, el editor arma las escenas y el motion graphic aparece en Programado.</p>
+   <button class="btn" style="width:100%" onclick="grabar('libre',this)">🎙️ Grabar nota</button></div>
+   ${(G.guiones_voz||[]).length?`<h2>🎙️ Solo voz · el motor hace el video (motion graphics)</h2>
    <div class="card"><p class="small" style="margin:0">${esc(G.nota_voz||"")}<br><b>Cómo:</b> graba en la app <b>Notas de Voz</b> del iPhone (celular a un palmo de la boca, cuarto en silencio), luego aquí toca <b>Subir mi nota de voz</b> y elige el archivo (en Notas de Voz: ••• → Guardar en Archivos). El motor arma el video y te llega a Aprobar.</p></div>
-   ${G.guiones_voz.map(v=>`<div class="card"><h3>${esc(v.titulo)} ${v.estado==="recorded"?"✅":""}</h3><p class="tiny mut">~${v.duracion_s||60} s · SOLO VOZ</p>${(v.ganchos||[]).length?`<div class="why"><b>1) Di los 4 ganchos seguidos</b> (respira 1 s entre cada uno):${v.ganchos.map((h,i)=>`<p class="small">${i+1}. ${esc(h)}</p>`).join("")}<b>2) Luego el texto ↓</b></div>`:""}<details><summary>Texto para leer</summary><p class="small">${esc(v.texto)}</p></details><p class="tiny mut">Fuentes: ${v.fuentes.map(esc).join(" · ")}</p><label class="btn" style="display:block;text-align:center;margin-top:8px">🎙️ Subir mi nota de voz<input type="file" accept="audio/*,.m4a,.mp3,.wav,.aac,.caf" style="display:none" onchange="subirVoz('${esc(v.id)}',this)"></label></div>`).join("")}`:""}`],
+   ${G.guiones_voz.map(v=>`<div class="card"><h3>${esc(v.titulo)} ${v.estado==="recorded"?"✅":""}</h3><p class="tiny mut">~${v.duracion_s||60} s · SOLO VOZ</p>${(v.ganchos||[]).length?`<div class="why"><b>1) Di los 4 ganchos seguidos</b> (respira 1 s entre cada uno):${v.ganchos.map((h,i)=>`<p class="small">${i+1}. ${esc(h)}</p>`).join("")}<b>2) Luego el texto ↓</b></div>`:""}<details><summary>Texto para leer</summary><p class="small">${esc(v.texto)}</p></details><p class="tiny mut">Fuentes: ${v.fuentes.map(esc).join(" · ")}</p><button class="btn" style="width:100%;margin-top:8px" onclick="grabar('${esc(v.id)}',this)">🎙️ Grabar aquí este guion</button><label class="btn ghost" style="display:block;text-align:center;margin-top:8px">📁 Subir archivo de Notas de Voz<input type="file" accept="audio/*,.m4a,.mp3,.wav,.aac,.caf" style="display:none" onchange="subirVoz('${esc(v.id)}',this)"></label></div>`).join("")}`:""}`],
    ["ideas","💡 Ideas", `${(G.ideas||[]).length?`<h2>Ideas de la semana (analista)</h2>${G.ideas.map(icard).join("")}`:""}`],
    ["hechos","✅ Grabados", `${done.length?`<h2>Ya grabados (${done.length})</h2>${done.map(card).join("")}`:""}`],
   ];
@@ -448,6 +451,30 @@ function tp(id){const el=$("#tp");if(!id){el.classList.remove("on");return;}cons
 function addRange(){const f=$("#df").value,t=$("#dt").value||f;if(!f){toast("Elige al menos la fecha de inicio");return;}PR.date_ranges.push({from:f<=t?f:t,to:f<=t?t:f,label:$("#dl").value.trim()});savePr();}
 function addKw(){const v=$("#kwi").value.trim().toLowerCase();if(!v)return;PR.keywords.push(...v.split(",").map(x=>x.trim()).filter(Boolean));savePr();}
 async function savePr(btn){if(btn)btn.disabled=true;try{const r=await call("/api/priorities",{method:"POST",body:JSON.stringify(PR)});toast(`Guardado ✓ ${fmt(r.reordenados)} videos reordenados`);VIEWS.archivo();}catch(e){toast("No se pudo guardar: ¿la Mac está encendida?");if(btn)btn.disabled=false;}}
+let REC=null;
+async function grabar(gid,btn){  // grabadora dentro de la app (28-nov): tocar para empezar, tocar otra vez para enviar
+  if(REC&&REC.state==="recording"){REC.stop();return;}
+  let st;
+  try{st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:true}});}
+  catch(e){toast("Permite el micrófono para esta app (Ajustes → Safari → Micrófono)");return;}
+  const mime=window.MediaRecorder&&MediaRecorder.isTypeSupported("audio/mp4")?"audio/mp4":(window.MediaRecorder&&MediaRecorder.isTypeSupported("audio/webm")?"audio/webm":"");
+  REC=new MediaRecorder(st,mime?{mimeType:mime,audioBitsPerSecond:128000}:{});
+  const partes=[],t0=Date.now(),txt=btn.textContent;
+  REC.ondataavailable=e=>{if(e.data&&e.data.size)partes.push(e.data);};
+  REC.onstop=async()=>{st.getTracks().forEach(t=>t.stop());clearInterval(REC._t);btn.textContent=txt;btn.classList.remove("no");
+    if(Date.now()-t0<3000){toast("Muy corta: graba al menos unos segundos");return;}
+    const tipo=REC.mimeType||mime||"audio/mp4",ext=tipo.includes("webm")?"webm":"m4a";
+    await subirBlob(gid,new Blob(partes,{type:tipo}),"nota."+ext);};
+  REC.start(1000);btn.classList.add("no");
+  REC._t=setInterval(()=>{const s=Math.round((Date.now()-t0)/1000);btn.textContent=`⏹ Detener y enviar · ${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;},500);
+}
+async function subirBlob(gid,blob,name){
+  toast("Enviando tu nota…");
+  try{const fd=new FormData();fd.append("audio",blob,name);
+    const r=await fetch(API+"/api/voz/"+gid,{method:"POST",headers:{"Authorization":"Bearer "+store.get("key")},body:fd});
+    const d=await r.json();toast(r.ok?"✅ "+d.mensaje:"No se pudo: "+(d.detail||r.status));}
+  catch(e){toast("Sin conexión con la Mac; intenta en un momento");}
+}
 async function subirVoz(gid,input){
   const f=input.files&&input.files[0];if(!f)return;
   toast("Subiendo tu voz…");
