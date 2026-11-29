@@ -2660,5 +2660,11 @@
   "final": 1,
   "error": "vencido sin publicar",
   "ts": "2026-11-29T03:34:29.761187"
+ },
+ "t76012485181_trial": {
+  "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-11-29T03:59:38.170931"
  }
 }
