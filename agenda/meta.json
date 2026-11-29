@@ -5762,5 +5762,41 @@
   "origen": "t07730772531",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "0f81fbb8916b",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/75b7f24450a81f.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_75b7f24450a81f.jpg",
+  "audio": {
+   "audio_id": "523966117385305",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "Con 5 gramos de creatina no es suficiente para ti 👀\n\nA menos de que peses 50 kilos.\n\n• Si pesas 60 kilos → 6 gramos\n\n• Si pesas 80 kilos → 8 gramos\n\n• Si pesas 100 kilos, como yo → 10 gramos\n\nEs una fórmula muy sencilla.\n\nGuárdalo y mándaselo al compa que toma la misma cucharada que todo el mundo.\n\nComenta tu peso y te digo tu dosis 👇\n\n#creatina #suplementos #gym #nutriologo #fuerza",
+  "when": "2026-12-04T10:00:00",
+  "first_comment": "¿Cuánta creatina tomas hoy y cuánto pesas? Hagamos la cuenta aquí abajo 👇"
+ },
+ {
+  "id": "b16391382b27",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/75b7f24450a81f.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Un dato curioso de los suplementos: con 5 gramos de creatina no es suficiente para todos. ¿Cuánto tomas tú?",
+  "when": "2026-12-10T12:00:00",
+  "first_comment": ""
  }
 ]
