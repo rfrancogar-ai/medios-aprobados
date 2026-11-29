@@ -5798,5 +5798,23 @@
   "caption": "Un dato curioso de los suplementos: con 5 gramos de creatina no es suficiente para todos. ¿Cuánto tomas tú?",
   "when": "2026-12-10T12:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "t13811939901_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t13811939901.mp4"
+  ],
+  "caption": "Por esto te dicen que son libres las verduras 🥦\n\n¿Te había pasado? 👇",
+  "when": "2026-11-29T08:14:22",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t13811939901.jpg",
+  "origen": "t13811939901",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
