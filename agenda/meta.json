@@ -5514,5 +5514,41 @@
   "origen": "ed6b1859a90b29",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "3e227efdacab",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/5140ca7684d669.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_5140ca7684d669.jpg",
+  "audio": {
+   "audio_id": "1027188467068887",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "¿Cómo sé si soy deficiente en magnesio? 🤔\n\n\"Pero Robert, yo me saqué estudios de sangre y el doctor me dijo que mi magnesio estaba bien.\"\n\nEl laboratorio mide el magnesio en sangre. Así como el sodio, el potasio y el calcio, es muy difícil que se disparen o se disminuyan en sangre, porque el cuerpo cumple con la función de homeostasis: la sangre es la que lleva los nutrientes a todo el cuerpo.\n\nLa deficiencia la vas a encontrar donde no la puedes medir: intra y extracelularmente, en procesos como la construcción de masa muscular, la formación de hormonas y de neurotransmisores.\n\nGuárdalo y mándaselo a quien te dijo que su magnesio salió perfecto.\n\nComenta MAGNESIO y te digo qué revisar 👇\n\n#magnesio #nutricion #salud #nutriologo #suplementos",
+  "when": "2026-12-03T10:00:00",
+  "first_comment": "¿Alguna vez te midieron el magnesio en sangre? ¿Qué te dijo tu doctor? 👇"
+ },
+ {
+  "id": "308d4f8e55fe",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/5140ca7684d669.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "\"El doctor me dijo que mi magnesio estaba bien.\" El magnesio en sangre casi nunca se dispara ni se baja: el cuerpo lo regula por homeostasis porque la sangre lleva los nutrientes a todo el cuerpo. ¿Te lo han medido alguna vez? ¿Qué te salió?",
+  "when": "2026-12-09T10:00:00",
+  "first_comment": ""
  }
 ]
