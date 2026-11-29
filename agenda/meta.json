@@ -5812,5 +5812,23 @@
   "origen": "t82278126161",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "e58984af0bcc41_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/e58984af0bcc41.mp4"
+  ],
+  "caption": "Tanto mi padre como mi madre dudaron que yo pudiera terminar el maratón.\n\nNo necesitas que los demás crean en ti. Si tú lo crees posible, es posible. Es grato ir por la vida apoyado por tus seres queridos, pero habrá situaciones en las que no sientas que hay alguien de tu lado, y aun así tienes que lograr el objetivo.\n\nLograrlo por ti, para ti, contigo mismo. Eso me llevó a empujar más fuerte y demostrarme de lo que soy capaz.\n\nMándaselo a alguien que hoy necesita leer esto 👇\n\n#maraton #mentalidad #running #disciplina",
+  "when": "2026-12-05T12:00:00",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_e58984af0bcc41.jpg",
+  "origen": "c71a5265045c0d",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
