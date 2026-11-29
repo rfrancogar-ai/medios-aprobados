@@ -1,33 +1,5 @@
 [
  {
-  "id": "b3220791fb2a",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/vox4476026287.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "No necesitas 10,000 pasos\n\nLos diez mil pasos al día salieron de un anuncio, no de la ciencia. Te digo cuántos necesitas según tu edad. Un metaanálisis en The Lancet siguió a casi cuarenta y siete mil adultos.\n\nGuárdalo para tu próximo entrenamiento.",
-  "when": "2026-11-25T10:00:00",
-  "first_comment": ""
- },
- {
-  "id": "c9dbbfabe9b2",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/vox3703540618.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "El baño de hielo que te roba músculo\n\nEl baño de hielo que todos suben a redes puede estar frenando tu músculo. Hay un momento en el que sí te conviene, al final te lo digo.\n\nGuárdalo para tu próximo entrenamiento.",
-  "when": "2026-11-25T12:00:00",
-  "first_comment": ""
- },
- {
   "id": "33289abcc789",
   "net": "fb",
   "target": "564848600309988",
@@ -286,42 +258,6 @@
   "first_comment": ""
  },
  {
-  "id": "1a7ec38f5394",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/e6b80e645de7ab.mp4"
-  ],
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_e6b80e645de7ab.jpg",
-  "audio": {
-   "audio_id": "263896829897972",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "No todo tiene que ser cuatro series por ejercicio.\n\n¿En cuáles haces más series?\n\n✅ Ejercicios a los que les das prioridad porque quieres entrenar más esos grupos musculares\n\n✅ Ejercicios donde te sientas cómodo o donde tu progresión vaya siendo rápida\n\nPor ejemplo, el bench press: la gente es muy fan.\n\nPuedes hacer cuatro, cinco, hasta seis series sin ningún problema, ajustándolo a tu volumen por sesión y semanal.\n\n¿En cuáles haces menos?\n\nEjercicios aislados, músculos pequeñitos, donde la progresión no es tan rápida: dos, tres series de trabajo.\n\n#gym #entrenamiento #series #hipertrofia #fuerza",
-  "when": "2026-11-25T10:00:00",
-  "first_comment": "¿Cuál es el ejercicio al que tú le das más series? Te leo 👇"
- },
- {
-  "id": "1a7ec38f5394_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/e6b80e645de7ab_motion.mp4"
-  ],
-  "animo": "energia",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-25T10:00:00",
-  "first_comment": "",
-  "despues_de": "1a7ec38f5394",
-  "formato": "motion"
- },
- {
   "id": "ded7046f20ad",
   "net": "fb",
   "target": "564848600309988",
@@ -335,57 +271,6 @@
   "caption": "No todo tiene que ser cuatro series por ejercicio. Más series en lo que te importa y donde progresas rápido (el bench press, por ejemplo, aguanta cuatro, cinco, hasta seis series), y dos o tres series de trabajo en los aislados de músculos pequeñitos.",
   "when": "2026-11-30T15:59:10",
   "first_comment": ""
- },
- {
-  "id": "1ccf2919842781_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/1ccf2919842781.mp4"
-  ],
-  "caption": "No todo tiene que ser cuatro series por ejercicio.\n\n¿En cuáles haces más series?\n\n✅ Ejercicios a los que les das prioridad porque quieres entrenar más esos grupos musculares\n\n✅ Ejercicios donde te sientas cómodo o donde tu progresión vaya siendo rápida\n\nPor ejemplo, el bench press: la gente es muy fan.\n\nPuedes hacer cuatro, cinco, hasta seis series sin ningún problema, ajustándolo a tu volumen por sesión y semanal.\n\n¿En cuáles haces menos?\n\nEjercicios aislados, músculos pequeñitos, donde la progresión no es tan rápida: dos, tres series de trabajo.\n\n#gym #entrenamiento #series #hipertrofia #fuerza",
-  "when": "2026-11-25T10:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "e6b80e645de7ab"
- },
- {
-  "id": "986b830b47f3",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/a55bc4bb89d8eb.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_a55bc4bb89d8eb.jpg",
-  "audio": {
-   "audio_id": "25373412465646198",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "La proteína debe de ser lo primero en el día.\n\nY no por alguna razón metabólica específica: simplemente para que logres cumplir con la cantidad suficiente.\n\nEs muchísimo más fácil cuando le das prioridad desde el desayuno, desde la colación del mediodía, desde la comida, y no la dejas para el final. Cargar tantos gramos de proteína en las últimas comidas suele ser pesado para la digestión, sobre todo cerca de tu hora de descansar.\n\n✅ Desayunos altos en proteína\n✅ Colaciones altas en proteína\n✅ Que en tu comida nunca falte la porción de proteína\n\nCuentes o no cuentes tu proteína, de esta forma cualquiera se ve beneficiado: generalmente consumimos menos de lo que deberíamos.\n\nGuárdalo y mándaselo al compa que se come toda su proteína en la cena. Comenta DESAYUNO y dime qué desayunas hoy.\n\n#proteina #nutricion #nutriologo #gym #habitos",
-  "when": "2026-11-25T12:00:00",
-  "first_comment": "¿Cuánta proteína trae tu desayuno de hoy? Escríbelo y te digo si vas bien o la estás dejando para el final."
- },
- {
-  "id": "986b830b47f3_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/a55bc4bb89d8eb_motion.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-25T12:00:00",
-  "first_comment": "",
-  "despues_de": "986b830b47f3",
-  "formato": "motion"
  },
  {
   "id": "c9aa59501952",
@@ -452,21 +337,6 @@
   "caption": "No debes medir el progreso con tu peso. Kilos menos pueden ser de grasa, pero también de masa muscular, o simplemente agua. El peso fluctúa mucho y depende del estrés, la digestión y lo que comes. En una recomposición corporal lo que cambia es el porcentaje de grasa y de músculo. ¿Tú cómo mides tu progreso?",
   "when": "2026-11-30T20:29:24",
   "first_comment": ""
- },
- {
-  "id": "c67e32d82010c0_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/c67e32d82010c0.mp4"
-  ],
-  "caption": "La proteína debe de ser lo primero en el día.\n\nY no por alguna razón metabólica específica: simplemente para que logres cumplir con la cantidad suficiente.\n\nEs muchísimo más fácil cuando le das prioridad desde el desayuno, desde la colación del mediodía, desde la comida, y no la dejas para el final. Cargar tantos gramos de proteína en las últimas comidas suele ser pesado para la digestión, sobre todo cerca de tu hora de descansar.\n\n✅ Desayunos altos en proteína\n✅ Colaciones altas en proteína\n✅ Que en tu comida nunca falte la porción de proteína\n\nCuentes o no cuentes tu proteína, de esta forma cualquiera se ve beneficiado: generalmente consumimos menos de lo que deberíamos.\n\nGuárdalo y mándaselo al compa que se come toda su proteína en la cena. Comenta DESAYUNO y dime qué desayunas hoy.\n\n#proteina #nutricion #nutriologo #gym #habitos",
-  "when": "2026-11-25T12:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "a55bc4bb89d8eb"
  },
  {
   "id": "da14376d161b",
@@ -5870,5 +5740,41 @@
   "origen": "75b7f24450a81f",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "21c913886025",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/c71a5265045c0d.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_c71a5265045c0d.jpg",
+  "audio": {
+   "audio_id": "1899659390588984",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "Tanto mi padre como mi madre dudaron que yo pudiera terminar el maratón.\n\nNo necesitas que los demás crean en ti. Si tú lo crees posible, es posible. Es grato ir por la vida apoyado por tus seres queridos, pero habrá situaciones en las que no sientas que hay alguien de tu lado, y aun así tienes que lograr el objetivo.\n\nLograrlo por ti, para ti, contigo mismo. Eso me llevó a empujar más fuerte y demostrarme de lo que soy capaz.\n\nMándaselo a alguien que hoy necesita leer esto 👇\n\n#maraton #mentalidad #running #disciplina",
+  "when": "2026-12-05T10:00:00",
+  "first_comment": "¿Alguien dudó de ti y aun así lo lograste? Cuéntame qué fue 👇"
+ },
+ {
+  "id": "8801b406689c",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/c71a5265045c0d.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mis papás dudaron que yo pudiera terminar el maratón. No necesitas que los demás crean en ti: lógralo por ti, para ti, contigo mismo. ¿Alguna vez alguien dudó de ti y lo lograste?",
+  "when": "2026-12-11T10:00:00",
+  "first_comment": ""
  }
 ]
