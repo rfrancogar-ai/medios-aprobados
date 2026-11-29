@@ -5597,5 +5597,23 @@
   "caption": "¿El gluten es bueno o malo? Los enterocitos son las células de la pared del intestino y están juntitos para que no pase lo que no debe. Según explico, la glutenina dilata ese espacio. ¿Tú sientes algo cuando comes gluten?",
   "when": "2026-12-09T12:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "t65299612211_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t65299612211.mp4"
+  ],
+  "caption": "Resuelve tus problemas con este mineral 😱\n\n¿Te había pasado? 👇",
+  "when": "2026-11-28T20:24:20",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t65299612211.jpg",
+  "origen": "t65299612211",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
