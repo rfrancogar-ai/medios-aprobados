@@ -2757,10 +2757,10 @@
  },
  "g93271989951_trial": {
   "ok": 0,
-  "intentos": 1,
+  "intentos": 2,
   "final": 0,
-  "error": "500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"Aee7BOESdu7oySPBRvq8ufI\"}}",
-  "ts": "2026-11-29T16:57:12.490008"
+  "error": "500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AGaA_XiqVcnc4zy_u6hFlgN\"}}",
+  "ts": "2026-11-29T20:09:45.595256"
  },
  "856a597c6df5": {
   "ok": 1,
