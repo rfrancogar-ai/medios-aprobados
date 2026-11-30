@@ -6158,5 +6158,77 @@
   "origen": "0a70f1e8b03b2d",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "a02816ae5a15",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/f5094444ef416b.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_f5094444ef416b.jpg",
+  "audio": {
+   "audio_id": "604929829272591",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "No sirve mejor antes del gimnasio ni después.\n\nCuando consumes proteína, hay que saber acomodarla durante el día. Es un muy buen accesorio: si la pones como comida principal, no hay ningún problema, y la puedes tomar a cualquier hora.\n\nSu función es complementar, incrementar tu consumo proteico durante el día. Lo importante: ponla en colaciones para que tus comidas principales sigan siendo ricas en proteína y te dé un empujón adicional.\n\nGuárdalo y comenta HORA si pensabas que tenía que ser justo después de entrenar 👇\n\n#proteina #gym #nutricion #suplementos #nutriologo",
+  "when": "2026-12-07T10:00:00",
+  "first_comment": "¿Tú te tomas el shake corriendo al salir del gym? Cuéntame a qué hora la tomas 👇"
+ },
+ {
+  "id": "42f2da700652",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/33a1de2ccee86a.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_33a1de2ccee86a.jpg",
+  "audio": {
+   "audio_id": "851675914203948",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "Técnica infravalorada y poco conocida para levantar más en el gimnasio.\n\nEstaba en la prensa de pierna, le cargué muchos discos, lo más pesado que podía, y me imaginé que estaba subiendo a mi familia de un edificio que se estaba cayendo. Uno por uno, porque eran las reps.\n\nEn las últimas reps: falta mamá… falta mi abuelita… ¿cómo dejarla abajo? Y salió la última repetición.\n\nQué buena manera de sacar más repeticiones, qué buena forma de motivarse.\n\nPruébalo en tu próximo leg day y comenta FAMILIA si te funcionó 👇\n\n#gym #pierna #legday #entrenamiento #motivacion",
+  "when": "2026-12-07T12:00:00",
+  "first_comment": "Si tuvieras que subir a alguien en tu última rep, ¿a quién sería? 👇"
+ },
+ {
+  "id": "e941e793bbb8",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/f5094444ef416b.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Proteína antes o después del gym? No sirve mejor en ninguno de los dos: la puedes tomar a cualquier hora. Úsala en colaciones para que tus comidas principales sigan siendo ricas en proteína. ¿Tú cuándo la tomas?",
+  "when": "2026-12-14T10:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "e46063796d39",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/33a1de2ccee86a.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Técnica infravalorada para levantar más: en la prensa de pierna imaginé que subía a mi familia, uno por uno, en cada repetición. En las últimas reps salió una más. Qué buena forma de motivarse. ¿A quién subirías tú?",
+  "when": "2026-12-14T12:00:00",
+  "first_comment": ""
  }
 ]
