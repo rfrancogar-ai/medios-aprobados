@@ -2777,5 +2777,11 @@
   "final": 1,
   "error": "vencido sin publicar",
   "ts": "2026-11-29T22:25:51.725612"
+ },
+ "286b68aa1a2e": {
+  "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-11-30T03:48:02.159774"
  }
 }
