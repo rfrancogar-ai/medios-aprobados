@@ -1,19 +1,5 @@
 [
  {
-  "id": "5a283a9d94f7",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/vox5540416659.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "El mito de los 30 gramos de proteína\n\nTe dijeron que tu cuerpo solo aprovecha treinta gramos de proteína por comida. Un estudio de dos mil veintitrés lo rompió, y el número te va a sorprender.\n\nGuárdalo para tu próximo entrenamiento.",
-  "when": "2026-11-26T12:00:00",
-  "first_comment": ""
- },
- {
   "id": "949547a6536e",
   "net": "fb",
   "target": "564848600309988",
@@ -109,20 +95,6 @@
   "audio": null,
   "caption": "Me preguntaron el mejor consejo para sacar una marca de suplementos: innovar manteniéndote basado en evidencia, porque lo más importante es cuidar la salud de mis pacientes y de más de 25 mil clientes. ¿Qué le preguntarías tú?",
   "when": "2026-11-29T15:46:25",
-  "first_comment": ""
- },
- {
-  "id": "7ed105c195cd",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/1f69a029941e25.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "Como dueño de negocio, lo que más te debe asustar no es el SAT, ni las deudas, ni los permisos que no sacaste. La obsoletización de tu propuesta de valor puede ser el final de tu empresa. Innova, investiga, empápate. ¿Qué es lo que más te preocupa de tu negocio?",
-  "when": "2026-11-26T10:00:00",
   "first_comment": ""
  },
  {
@@ -304,42 +276,6 @@
   "first_comment": ""
  },
  {
-  "id": "734cc38da3c5",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/35ba14c2f6e3fe.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_35ba14c2f6e3fe.jpg",
-  "audio": {
-   "audio_id": "39217198467923603",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "La espirulina tiene mucha proteína… en el papel. 🧐\n\nAquí hay que revisar siempre de dónde proviene el resultado de la cantidad de proteína. Si lo mides mediante nitrógeno puedes llevarte muchas sorpresas: no siempre son proteínas tan completas ni con todos los aminoácidos.\n\nLa concentración de proteína de la espirulina es alta, pero lo que se absorbe no es de gran ayuda por el tipo de aminoácidos que la componen. Y ojo, no quiero decir que sea mala: la cantidad de polvo que tendrías que consumir para llegar a tu proteína es demasiado.\n\n📌 Guárdalo y mándaselo al que dice que la espirulina sustituye a la carne.\n\n#espirulina #proteina #nutricion #suplementos #lecturadeetiquetas",
-  "when": "2026-11-26T10:00:00",
-  "first_comment": "¿Tú has tomado espirulina pensando que era tu fuente de proteína? Cuéntame qué otro 'superalimento' quieres que revisemos 👇"
- },
- {
-  "id": "734cc38da3c5_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/35ba14c2f6e3fe_story.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-26T10:00:00",
-  "first_comment": "",
-  "despues_de": "734cc38da3c5",
-  "formato": "avance"
- },
- {
   "id": "06f54cc251a5",
   "net": "fb",
   "target": "564848600309988",
@@ -353,57 +289,6 @@
   "caption": "La espirulina tiene una concentración de proteína alta, pero no todo lo que dice el número es proteína que tu cuerpo aprovecha. Hay que revisar de dónde sale ese dato y cuánto polvo tendrías que consumir. ¿Tú la usas como fuente de proteína?",
   "when": "2026-12-01T05:19:23",
   "first_comment": ""
- },
- {
-  "id": "4c5f854112cfa0_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/4c5f854112cfa0.mp4"
-  ],
-  "caption": "La espirulina tiene mucha proteína… en el papel. 🧐\n\nAquí hay que revisar siempre de dónde proviene el resultado de la cantidad de proteína. Si lo mides mediante nitrógeno puedes llevarte muchas sorpresas: no siempre son proteínas tan completas ni con todos los aminoácidos.\n\nLa concentración de proteína de la espirulina es alta, pero lo que se absorbe no es de gran ayuda por el tipo de aminoácidos que la componen. Y ojo, no quiero decir que sea mala: la cantidad de polvo que tendrías que consumir para llegar a tu proteína es demasiado.\n\n📌 Guárdalo y mándaselo al que dice que la espirulina sustituye a la carne.\n\n#espirulina #proteina #nutricion #suplementos #lecturadeetiquetas",
-  "when": "2026-11-26T10:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "35ba14c2f6e3fe"
- },
- {
-  "id": "5d9221f26829",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/f316c932440235.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_f316c932440235.jpg",
-  "audio": {
-   "audio_id": "1607250466797248",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "No rey, es concentrado de la leche. 🥛\n\n¿Cómo se debe de ver una proteína de verdad? Suero de leche es todo: el WPI 90 es suero de leche.\n\nA lo que muchos hacen referencia es al concentrado de leche, que se parece mucho en la composición. Por eso lo utilizan y dicen: \"mira, mi proteína es suero de leche\". Y no.\n\n📌 Guárdalo para la próxima vez que compres proteína y mándaselo al compa que compra la más barata.\n\nComenta ETIQUETA y la revisamos juntos.\n\n#proteina #whey #suerodeleche #nutricion #etiquetas",
-  "when": "2026-11-26T12:00:00",
-  "first_comment": "Voltea tu bote: ¿dice suero de leche o concentrado de leche? Escríbeme qué dice la tuya 👇"
- },
- {
-  "id": "5d9221f26829_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/f316c932440235_story.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-26T12:00:00",
-  "first_comment": "",
-  "despues_de": "5d9221f26829",
-  "formato": "avance"
  },
  {
   "id": "e2c33aba2323",
@@ -5795,5 +5680,357 @@
   "cover": null,
   "animo": "reflexivo",
   "origen": "chatgpt"
+ },
+ {
+  "id": "3b26d88866a3",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Errores en el desayuno que te dan hambre todo el día:\n\nUn desayuno con proteína te ahorra la pelea con los antojos de la tarde.\n\nMándaselo al que desayuna solo café ☕",
+  "when": "2026-12-02T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "e34c9c01e081",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cosas que dejé de hacer y mejoré:\n\nA veces progresar es quitar, no agregar.\n\n¿Cuál te falta dejar? 👇",
+  "when": "2026-12-03T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "b3cd27474c17",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Así se ve una semana normal de entrenamiento que sí funciona:\n\nNo necesitas 6 días. Necesitas 3 o 4 que sí cumplas.\n\n¿Cuántos días entrenas? 👇",
+  "when": "2026-12-04T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "674ac729bf63",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Hábitos baratos que valen más que cualquier suplemento:\n\nLo caro casi nunca es lo que falta. Lo que falta es lo aburrido.\n\nGuárdalo 📌",
+  "when": "2026-12-05T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "1ef17e3bcecf",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que hago cuando no tengo ganas de entrenar:\n\nLas ganas llegan después de empezar, no antes.\n\nGuárdalo para el día que no quieras 📌",
+  "when": "2026-12-06T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "05837a22a07c",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc0a5dfc0559_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Errores en el desayuno que te dan hambre todo el día:\n\nUn desayuno con proteína te ahorra la pelea con los antojos de la tarde.\n\nMándaselo al que desayuna solo café ☕\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-06T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "8ebf0b1dd48f",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cómo sobrevivir a las posadas sin tirar el mes:\n\nDiciembre no se gana evitando las fiestas. Se gana no perdiendo el hábito.\n\nMándaselo a tu compa de posadas 👇",
+  "when": "2026-12-07T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "6b4ad7062824",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1e72f83781a_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cosas que dejé de hacer y mejoré:\n\nA veces progresar es quitar, no agregar.\n\n¿Cuál te falta dejar? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-07T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "7f21c96627c0",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Reglas que me funcionan para comer fuera sin culpa:\n\nComer bien no es dejar de vivir. Es saber pedir.\n\nMándaselo a tu compa de los tacos 🌮",
+  "when": "2026-12-08T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "388858aef9df",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbaa40199686_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Así se ve una semana normal de entrenamiento que sí funciona:\n\nNo necesitas 6 días. Necesitas 3 o 4 que sí cumplas.\n\n¿Cuántos días entrenas? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-08T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "e8b1318ce96b",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que la gente cree que necesita vs. lo que necesita:\n\nLo que necesitas casi nunca se vende.\n\nGuárdalo 📌",
+  "when": "2026-12-09T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "daedd6c6749f",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img2267e037f73_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Hábitos baratos que valen más que cualquier suplemento:\n\nLo caro casi nunca es lo que falta. Lo que falta es lo aburrido.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-09T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "0bf52764e36c",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7fdf0818421_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que hago cuando no tengo ganas de entrenar:\n\nLas ganas llegan después de empezar, no antes.\n\nGuárdalo para el día que no quieras 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-10T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "d63be2018772",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf13d164e638_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cómo sobrevivir a las posadas sin tirar el mes:\n\nDiciembre no se gana evitando las fiestas. Se gana no perdiendo el hábito.\n\nMándaselo a tu compa de posadas 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-11T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "7d9d9781e7cf",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img610ee3bcbc5_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Reglas que me funcionan para comer fuera sin culpa:\n\nComer bien no es dejar de vivir. Es saber pedir.\n\nMándaselo a tu compa de los tacos 🌮\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-12T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "f83f51357d52",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5c5ab17f34f_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que la gente cree que necesita vs. lo que necesita:\n\nLo que necesitas casi nunca se vende.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-13T14:00:00",
+  "first_comment": ""
  }
 ]
