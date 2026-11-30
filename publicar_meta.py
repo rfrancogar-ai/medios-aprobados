@@ -417,8 +417,10 @@ def main():
                 salidos = _trials_24h(agenda, hecho, ahora)  # ventana móvil de 24 h, como la cuenta Meta
                 tt = hecho.get("_tope_trials") or {}
                 tope = TOPE_TRIALS_DIA
-                if tt.get("n"):  # tope aprendido de Meta; cada 48 h sin choque se prueba uno más
-                    dias = (ahora - datetime.fromisoformat(tt["ts"][:19])).total_seconds() / 172800
+                if tt.get("n"):  # tope aprendido de Meta; 30-nov (Roberto: "sigue incrementando los trials todos los
+                    # días"): cada 24 h sin choque se prueba uno más (chocar solo devuelve "maximum number of trial
+                    # reels", no frena la cuenta)
+                    dias = (ahora - datetime.fromisoformat(tt["ts"][:19])).total_seconds() / 86400
                     tope = min(TOPE_TRIALS_DIA, int(tt["n"]) + max(0, int(dias)))
                 if len(salidos) >= tope:
                     continue
