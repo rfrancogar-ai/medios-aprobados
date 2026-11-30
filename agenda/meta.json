@@ -5779,5 +5779,21 @@
   "caption": "Me preguntaron el mejor consejo para sacar una marca de suplementos: innovar manteniéndote basado en evidencia, porque lo más importante es cuidar la salud de mis pacientes y de más de 25 mil clientes. ¿Qué le preguntarías tú?",
   "when": "2026-12-12T10:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "gpt_twn_32_febrero",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_32_febrero.jpg"
+  ],
+  "caption": "¿Llegas a febrero? 👇\n.\n#disciplina #enero #gym",
+  "when": "2027-01-31T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
  }
 ]
