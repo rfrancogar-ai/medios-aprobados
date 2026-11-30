@@ -6068,5 +6068,77 @@
   "caption": "Tu entrenador no sabe lo que está haciendo si pasa esto: entrenas al gusto, la rutina no tiene estructura y todo se ve siempre igual, con tus 40 minutos de cardio al final de rigor. Cuando todo es tan estandarizado, hay un error. ¿Te ha pasado alguna?",
   "when": "2026-12-12T12:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "5c57c8bdd5ba",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/0a70f1e8b03b2d.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_0a70f1e8b03b2d.jpg",
+  "audio": {
+   "audio_id": "4111362749091905",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "No necesitas descansar la proteína.\n\nTu cuerpo ya está acostumbrado a digerir proteínas: es un macronutriente esencial, tu cuerpo la necesita. A través de ella tenemos energía, producimos hormonas y, lo más importante, fabricamos todos nuestros tejidos.\n\nEs muy poco probable que te pases de proteína; es mucho más probable que te estés quedando corto.\n\nDescansar entre bote y bote sería como decir: esta semana no vamos a comprar pollo para descansarlo. Algo un poco absurdo.\n\nMándaselo a quien \"descansa\" su proteína y comenta POLLO si te pasaba 👇\n\n#proteina #nutricion #gym #suplementos #nutriologo",
+  "when": "2026-12-06T10:00:00",
+  "first_comment": "¿Alguien te dijo alguna vez que había que \"descansar\" la proteína? ¿Quién? 👇"
+ },
+ {
+  "id": "e67e047dc06d",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/63a6b7f6ee4aab.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_63a6b7f6ee4aab.jpg",
+  "audio": {
+   "audio_id": "4111362749091905",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "Vas años entrenando y no creces.\n\nRevisa estas tres cosas:\n\nSi no sabes cuánto levantabas hace dos meses, ¿cómo evalúas tu progreso?\n\nNecesitas continuidad para evaluar las adaptaciones.\n\nLa fatiga no es un indicador correcto del crecimiento muscular.\n\nEntrena con intención, progresa y recupera.\n\nNo necesitas sufrir más, necesitas entrenar mejor.\n\nMándaselo al compa que cambia de rutina cada lunes y comenta REGISTRO si ya anotas tus cargas 👇\n\n#gym #hipertrofia #entrenamiento #musculo #rutina",
+  "when": "2026-12-06T12:00:00",
+  "first_comment": "¿Sabes cuánto levantabas en sentadilla hace dos meses? Si no, ¿cómo sabes que vas progresando? 👇"
+ },
+ {
+  "id": "748c759c54c9",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/0a70f1e8b03b2d.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Descansas tu proteína entre bote y bote? No lo necesitas. Tu cuerpo está acostumbrado a digerirla y la usa para energía, hormonas y todos tus tejidos. Sería como no comprar pollo una semana para descansarlo. ¿Te lo habían dicho?",
+  "when": "2026-12-13T10:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "4a2f791e807c",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/63a6b7f6ee4aab.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Vas años entrenando y no creces? Revisa tres cosas: no registras tu entrenamiento, cambias de rutina cada semana y crees que terminar destruido es lo mejor. No necesitas sufrir más, necesitas entrenar mejor. ¿Cuál de las tres te pasa?",
+  "when": "2026-12-13T12:00:00",
+  "first_comment": ""
  }
 ]
