@@ -98,20 +98,6 @@
   "first_comment": ""
  },
  {
-  "id": "b1a610ebfbc7",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/278b159c9f6af9.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "¿Te puedes comer los huevos que tú quieras porque son un superalimento? No necesitamos tanta grasa, ni de la buena. Nuestra dieta debe ser equilibrada, proporcional, completa, inocua y suficiente. Eso no significa comer hasta saciarnos. ¿Cuántos huevos te comes al día?",
-  "when": "2026-11-26T17:00:00",
-  "first_comment": ""
- },
- {
   "id": "fdcddcee26c3",
   "net": "fb",
   "target": "564848600309988",
@@ -306,42 +292,6 @@
   "first_comment": ""
  },
  {
-  "id": "d51e585365e0",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/5487335b1543a6.mp4"
-  ],
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_5487335b1543a6.jpg",
-  "audio": {
-   "audio_id": "1668904424802271",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "No es como que comas el pollo solo cuando vas al gym.\n\n🍗\n\nGrasas, proteínas, azúcares: son macronutrientes esenciales.\n\nLa proteína no es un suplemento de gimnasio; si no vas al gym, realmente la puedes tomar.\n\nEse mito ya le pueden echar a la basura.\n\n¿Cuánta consumir?\n\n📌 Guárdalo y mándaselo a quien cree que la proteína es solo para los que entrenan.\n\nComenta PROTEÍNA y te digo cómo calcular la tuya.\n\n#proteina #nutricion #nutriologo #masamuscular #mitos",
-  "when": "2026-11-26T17:00:00",
-  "first_comment": "¿Cuántos gramos te salieron y cuántos crees que comes hoy? 👇"
- },
- {
-  "id": "d51e585365e0_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/5487335b1543a6_motion.mp4"
-  ],
-  "animo": "energia",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-26T17:00:00",
-  "first_comment": "",
-  "despues_de": "d51e585365e0",
-  "formato": "motion"
- },
- {
   "id": "b4b303d217e0",
   "net": "fb",
   "target": "564848600309988",
@@ -421,21 +371,6 @@
   "audio": null,
   "cover": null,
   "origen": "35ea290acc5ca4"
- },
- {
-  "id": "dcf112c4398130_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/dcf112c4398130.mp4"
-  ],
-  "caption": "No es como que comas el pollo solo cuando vas al gym.\n\n🍗\n\nGrasas, proteínas, azúcares: son macronutrientes esenciales.\n\nLa proteína no es un suplemento de gimnasio; si no vas al gym, realmente la puedes tomar.\n\nEse mito ya le pueden echar a la basura.\n\n¿Cuánta consumir?\n\n📌 Guárdalo y mándaselo a quien cree que la proteína es solo para los que entrenan.\n\nComenta PROTEÍNA y te digo cómo calcular la tuya.\n\n#proteina #nutricion #nutriologo #masamuscular #mitos",
-  "when": "2026-11-26T17:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "5487335b1543a6"
  },
  {
   "id": "1c35c292dd57",
@@ -6302,5 +6237,433 @@
   "origen": "bc1c384c32eaed",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "cfd5834d14aa",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/05bdae95b8312e.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_05bdae95b8312e.jpg",
+  "audio": {
+   "audio_id": "1899659390588984",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "Tropezar, tropezar, tropezar y tropezar antes de lograr. La mayoría de las historias se ve así.\n\n¿Por qué creerías que la tuya es diferente?\n¿Por qué creerías que te va a salir a la primera?\n¿Por qué creerías que no habrá fricción, dolor, batalla, duelo, inclusive tristeza en el proceso?\n\n¿Por qué te estás dando por vencido tan pronto?\n\nMándaselo a esa persona que está a punto de rendirse y comenta SIGO si tú tampoco te vas a rendir 👇\n\n#mentalidad #disciplina #emprendimiento #proceso",
+  "when": "2026-12-08T10:00:00",
+  "first_comment": "¿Cuántas veces has tropezado con eso que hoy sigues intentando? Te leo 👇"
+ },
+ {
+  "id": "89e241502628",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/e409b326c87b52.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_e409b326c87b52.jpg",
+  "audio": {
+   "audio_id": "111592121784382",
+   "audio_volume": 15,
+   "video_volume": 100
+  },
+  "caption": "No necesitas vivir en el gimnasio.\n\nNi para ponerte mamado, ni para tener resultados.\n\nInclusive podrías venir tres veces a la semana: un split de tres días funciona perfecto cuando es full body.\n\nCon el tiempo vas subiendo de nivel: más cargas, un poco más de repeticiones, un poco más de peso.\n\nTu rutina puede verse igual; vas modificando esos factores.\n\nNo es hate, pero el gimnasio se viene a entrenar.\n\n#gym #fullbody #entrenamiento #hipertrofia #rutina",
+  "when": "2026-12-09T10:00:00",
+  "first_comment": "Pregunta honesta: ¿cuántos días entrenas hoy y cuántos de esos de verdad das lo máximo en cada serie?"
+ },
+ {
+  "id": "31910cd7681e",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que hace la gente constante que los demás no:\n\nLa constancia no es fuerza de voluntad. Es un sistema.\n\nGuárdalo 📌",
+  "when": "2026-12-10T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "8cf4e468efd5",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Señales de que estás entrenando de más:\n\nMás no siempre es mejor. A veces el progreso está en el descanso.\n\nMándaselo al que no descansa 👇",
+  "when": "2026-12-11T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "8a5d95039a53",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cómo armar un plato sin contar calorías:\n\nNo necesitas una app para comer mejor. Necesitas un plato bien armado.\n\nGuárdalo 📌",
+  "when": "2026-12-12T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "04d4dcd6ee10",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Excusas que todos usamos (y su respuesta):\n\nTodos tenemos excusas. La diferencia es cuánto les hacemos caso.\n\n¿Cuál es la tuya? 👇",
+  "when": "2026-12-13T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "46ddbc12b467",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que le diría a mi yo de 18 años en el gym:\n\nSi tuviera que empezar otra vez, empezaría por aquí.\n\n¿Qué le dirías tú a tu yo de 18? 👇",
+  "when": "2026-12-14T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "f6f440296b13",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img29f3b6e7d36_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que hace la gente constante que los demás no:\n\nLa constancia no es fuerza de voluntad. Es un sistema.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-14T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "9c0e0ba248ca",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/05bdae95b8312e.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Tropezar, tropezar, tropezar y tropezar antes de lograr. La mayoría de las historias se ve así. ¿Por qué creerías que la tuya es diferente? ¿Por qué te estás dando por vencido tan pronto? ¿Qué es eso que estás a punto de soltar?",
+  "when": "2026-12-15T12:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "3fb32218bcb1",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Qué hacer si se te fue el fin de semana:\n\nUn fin de semana no arruina nada. Lo que arruina es rendirte el lunes.\n\nMándaselo a quien lo necesite hoy 👇",
+  "when": "2026-12-15T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "258e7c715f8a",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img95501affc11_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Señales de que estás entrenando de más:\n\nMás no siempre es mejor. A veces el progreso está en el descanso.\n\nMándaselo al que no descansa 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-15T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "9faf9e83f4ec",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/e409b326c87b52.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "No necesitas vivir en el gimnasio para tener resultados. Inclusive podrías venir tres veces a la semana: un full body de tres días funciona perfecto, y con el tiempo vas subiendo cargas, repeticiones y peso. No es hate, pero el gimnasio se viene a entrenar. ¿Tú cuántos días vas a la semana?",
+  "when": "2026-12-16T10:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "59ac66dc1fc0",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_6.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_7.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_8.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mi lista del súper base (se repite cada semana):\n\nComer bien es más fácil cuando no decides todo desde cero.\n\nGuárdala para tu próxima compra 📌",
+  "when": "2026-12-16T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "c03b8bb2b173",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img83bd2ee9fc4_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cómo armar un plato sin contar calorías:\n\nNo necesitas una app para comer mejor. Necesitas un plato bien armado.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-16T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "59ff473041fb",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que nadie te dice de bajar de grasa:\n\nSi nadie te lo dijo: no estás fallando, así se ve el proceso.\n\nGuárdalo 📌",
+  "when": "2026-12-17T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "5bbd8242fabd",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img8b58c2e32dd_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Excusas que todos usamos (y su respuesta):\n\nTodos tenemos excusas. La diferencia es cuánto les hacemos caso.\n\n¿Cuál es la tuya? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-17T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "47c375c092d6",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img046e4d1cac2_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que le diría a mi yo de 18 años en el gym:\n\nSi tuviera que empezar otra vez, empezaría por aquí.\n\n¿Qué le dirías tú a tu yo de 18? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-18T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "01181107ab9c",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img078166bebdb_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Qué hacer si se te fue el fin de semana:\n\nUn fin de semana no arruina nada. Lo que arruina es rendirte el lunes.\n\nMándaselo a quien lo necesite hoy 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-19T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "4c1c7e994afe",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_6.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_7.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgab0a372bb7c_8.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mi lista del súper base (se repite cada semana):\n\nComer bien es más fácil cuando no decides todo desde cero.\n\nGuárdala para tu próxima compra 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-20T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "2fc4ec9a8606",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1a2e2775e8e_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que nadie te dice de bajar de grasa:\n\nSi nadie te lo dijo: no estás fallando, así se ve el proceso.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-21T14:00:00",
+  "first_comment": ""
  }
 ]
