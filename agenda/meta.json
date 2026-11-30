@@ -6284,5 +6284,23 @@
   "caption": "No logras bajar de peso porque quieres hacerlo perfecto en lugar de simplemente hacerlo. Regresa a los hábitos que tenías: calditos de verduras, frutas, colores y sabores que se fueron perdiendo por las prisas o el estrés. ¿Qué hábito perdiste tú?",
   "when": "2026-12-15T10:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "5f638c43fd489d_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/5f638c43fd489d.mp4"
+  ],
+  "caption": "Tu entrenador no sabe lo que está haciendo…\n\ny estas son tres señales claras.\n\n3️⃣ Todas las rutinas se ven iguales: mismas repeticiones, misma intensidad, nada nuevo en meses…\n\ny tus 40 minutos de cardio al final, de rigor.\n\nCuando todo se ve tan estandarizado y tan poco personalizado, ahí hay un error.\n\nMándaselo al compa que lleva meses con la misma rutina y comenta ROJA si te pasó alguna 👇\n\n#gym #entrenador #rutina #entrenamiento #hipertrofia",
+  "when": "2026-12-05T12:00:00",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_5f638c43fd489d.jpg",
+  "origen": "bc1c384c32eaed",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
