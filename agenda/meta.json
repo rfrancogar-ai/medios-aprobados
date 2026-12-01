@@ -7146,5 +7146,21 @@
   "origen": "e1c44b06aa4d46",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "69c79d381dabr",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/9c1c4104c2d72d.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "A pegarle .55 en la primera o segunda repetición. Así trabajamos midiendo la velocidad de la barra: la segunda puede salir más rápida que la primera, pero la tercera sería rarísimo. ¿Tú has entrenado midiendo velocidad o todo a ojo?",
+  "when": "2026-12-17T10:00:00",
+  "first_comment": ""
  }
 ]
