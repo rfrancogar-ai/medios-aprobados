@@ -6741,5 +6741,23 @@
   "origen": "33a1de2ccee86a",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "4e83693305b466_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/4e83693305b466.mp4"
+  ],
+  "caption": "Número dos, cambias de rutina cada semana.\n\nRevisa estas tres cosas:\n\nSi no sabes cuánto levantabas hace dos meses, ¿cómo evalúas tu progreso?\n\nNecesitas continuidad para evaluar las adaptaciones.\n\nLa fatiga no es un indicador correcto del crecimiento muscular.\n\nEntrena con intención, progresa y recupera.\n\nNo necesitas sufrir más, necesitas entrenar mejor.\n\nMándaselo al compa que cambia de rutina cada lunes y comenta REGISTRO si ya anotas tus cargas 👇\n\n#gym #hipertrofia #entrenamiento #musculo #rutina",
+  "when": "2026-12-06T20:40:00",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_4e83693305b466.jpg",
+  "origen": "63a6b7f6ee4aab",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
