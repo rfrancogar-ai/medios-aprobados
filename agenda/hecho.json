@@ -2834,5 +2834,11 @@
   "final": 1,
   "error": "vencido sin publicar",
   "ts": "2026-12-01T02:31:50.949007"
+ },
+ "b86e2a74ec64": {
+  "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-12-01T02:52:09.384660"
  }
 }
