@@ -7986,5 +7986,21 @@
   "origen": "33a1de2ccee86a",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "ded7046f20adr",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/e6b80e645de7ab.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "No todo tiene que ser cuatro series por ejercicio. Más series en lo que te importa y donde progresas rápido (el bench press, por ejemplo, aguanta cuatro, cinco, hasta seis series), y dos o tres series de trabajo en los aislados de músculos pequeñitos.",
+  "when": "2026-12-19T10:00:00",
+  "first_comment": ""
  }
 ]
