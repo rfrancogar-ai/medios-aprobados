@@ -1,33 +1,5 @@
 [
  {
-  "id": "949547a6536e",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/05233115c72d93.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "Mientras más ocupados mantengas tus días, más energía vas a sentir. Estar tirado sabiendo que hay pendientes te drena. ¿Qué haces tú para no quedarte en la cama?",
-  "when": "2026-11-27T10:00:00",
-  "first_comment": ""
- },
- {
-  "id": "fa7a5fca4ee2",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/0c8840d385b51b.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "Nadie me dijo cómo hacerlo: levantarme temprano, entrenar, hacer pedidos, cuidar el negocio. Te tropiezas y vas entendiendo. Pero son decisiones que tú tomas día a día, y hacerse víctima del proceso solo te estanca. ¿Qué decisión estás posponiendo?",
-  "when": "2026-11-27T12:00:00",
-  "first_comment": ""
- },
- {
   "id": "b40e40a9e887",
   "net": "fb",
   "target": "564848600309988",
@@ -320,72 +292,6 @@
   "caption": "¿Te pica la cara cuando te tomas el pre-entreno? Es la beta-alanina. Sirve para la resistencia a la fatiga, ideal para un corredor o alguien de HYROX, pero hay que consumirla todos los días, como la creatina. Como viene en el pre, casi nadie lo hace así. ¿Tú la tomas diario o solo cuando entrenas?",
   "when": "2026-12-01T09:19:34",
   "first_comment": ""
- },
- {
-  "id": "1c35c292dd57",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/6a5137ec647412.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_6a5137ec647412.jpg",
-  "audio": {
-   "audio_id": "2172813549435530",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "“Tómatelo, igual no te hace daño.” No, familia: igual sí te hace daño.\n\nLa carnitina es súper famosa para la grasa… y para eso no funciona. Tribulus terrestris, potenciadores de testosterona, multivitamínicos: cero los recomiendo. Poco de todo es nada; mejor nada, como dicen.\n\nAlgunos suplementos, si no sabes lo que tomas, pueden ser un problema. Y aparte estás gastando.\n\nGuarda este video y mándaselo al compa que se toma todo lo que le recomiendan en el gym. Comenta cuál de estos tomas y te digo qué opino.\n\n#suplementos #nutricion #nutriologo #mitosdelgym #carnitina",
-  "when": "2026-11-27T10:00:00",
-  "first_comment": "¿Cuál de estos has tomado: carnitina, tribulus, potenciador de testosterona o multivitamínico? Te leo 👇"
- },
- {
-  "id": "1c35c292dd57_story",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "story",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/6a5137ec647412_story.mp4"
-  ],
-  "animo": "tranquilo",
-  "cover": null,
-  "audio": null,
-  "caption": "",
-  "when": "2026-11-27T10:00:00",
-  "first_comment": "",
-  "despues_de": "1c35c292dd57",
-  "formato": "avance"
- },
- {
-  "id": "19761d3e2cc5ed_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/19761d3e2cc5ed.mp4"
-  ],
-  "caption": "A lo mejor no te lo habían presentado así: la cafeína es un nootrópico.\n\nY otros nootrópicos como la L-teanina o la colina también ayudan a mejorar el rendimiento cerebral.\n\nGuárdalo y mándaselo al compa que vive de café en la oficina.\n\nComenta CAFÉ y te cuento por qué cafeína + L-teanina van juntas.\n\n#cafeina #nootropicos #ltheanina #nutriologo #rendimiento",
-  "when": "2026-11-27T12:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "0bc042572fb823"
- },
- {
-  "id": "eacc6a22b0155c_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/eacc6a22b0155c.mp4"
-  ],
-  "caption": "“Tómatelo, igual no te hace daño.” No, familia: igual sí te hace daño.\n\nLa carnitina es súper famosa para la grasa… y para eso no funciona. Tribulus terrestris, potenciadores de testosterona, multivitamínicos: cero los recomiendo. Poco de todo es nada; mejor nada, como dicen.\n\nAlgunos suplementos, si no sabes lo que tomas, pueden ser un problema. Y aparte estás gastando.\n\nGuarda este video y mándaselo al compa que se toma todo lo que le recomiendan en el gym. Comenta cuál de estos tomas y te digo qué opino.\n\n#suplementos #nutricion #nutriologo #mitosdelgym #carnitina",
-  "when": "2026-11-27T10:00:00",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "6a5137ec647412"
  },
  {
   "id": "d7edd5b8baf4",
@@ -8626,5 +8532,37 @@
   "origen": "e1c44b06aa4d46",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "8e90c1556b38",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgcb632f7214c_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Todos te dicen que el glicinato se absorbe mucho mejor que el óxido. El estudio dice otra cosa.\n\nUna revisión sistemática de 2021 encontró que, en general, las formas orgánicas de magnesio se absorben mejor que las inorgánicas como el óxido. Hasta ahí, bien.\n\nFuente: Pardo MR et al. 2021, Nutrition (revisión sistemática, 14 estudios); Schuette SA et al. 1994, JPEN (ECA cruzado, n=12, resección ileal)",
+  "when": "2027-01-26T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "af3d99818a7f",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgcb632f7214c_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Todos te dicen que el glicinato se absorbe mucho mejor que el óxido. El estudio dice otra cosa.\n\nUna revisión sistemática de 2021 encontró que, en general, las formas orgánicas de magnesio se absorben mejor que las inorgánicas como el óxido. Hasta ahí, bien.\n\nGuárdalo 📌 y mándaselo a quien lo necesita.\nFuente: Pardo MR et al. 2021, Nutrition (revisión sistemática, 14 estudios); Schuette SA et al. 1994, JPEN (ECA cruzado, n=12, resección ileal)\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-30T14:00:00",
+  "first_comment": ""
  }
 ]
