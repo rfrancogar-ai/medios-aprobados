@@ -70,20 +70,6 @@
   "first_comment": ""
  },
  {
-  "id": "fdcddcee26c3",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/9b929a6f7e55fa.mp4"
-  ],
-  "cover": null,
-  "audio": null,
-  "caption": "SUPLEMENTOS\n\nUn pre-entreno clínico no lo vas a detectar en el sabor, pero lo puedes detectar desde quién lo formula, cómo está formulado y a qué dosis.\n\n¿Qué otra duda tienes? Te respondo en video.",
-  "when": "2026-11-27T17:00:00",
-  "first_comment": ""
- },
- {
   "id": "69c79d381dab",
   "net": "fb",
   "target": "564848600309988",
@@ -617,96 +603,6 @@
   "caption": "Si entrenas pierna intenso de verdad, seguro ya lo sentiste: un dolor casi insoportable de 3 a 5 minutos. No me gusta llamarlo infarto de pierna. Yo pongo las piernas arriba para ayudar a que la sangre regrese; lo hice dos minutos y no me dio el dolor. ¿A ti te ha pasado?",
   "when": "2026-12-07T12:00:00",
   "first_comment": ""
- },
- {
-  "id": "voxt9cd61014c8_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt9cd61014c8.mp4"
-  ],
-  "caption": "Entonces: diez o más series por músculo a la semana, repartidas en dos días.\nEl error de volumen que te deja sin músculo",
-  "when": "2026-11-27T16:47:53",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt9cd61014c8"
- },
- {
-  "id": "voxt73d24c488f_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt73d24c488f.mp4"
-  ],
-  "caption": "Si te obsesionas con cargar pesado, hay algo más importante que se te está escapando.\nPesado o ligero: cuál da más músculo",
-  "when": "2026-11-27T16:38:19",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt73d24c488f"
- },
- {
-  "id": "voxt5c4a1992fd_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt5c4a1992fd.mp4"
-  ],
-  "caption": "Los metaanálisis comparan cargas ligeras contra pesadas.\nPesado o ligero: cuál da más músculo",
-  "when": "2026-11-27T17:18:29",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt5c4a1992fd"
- },
- {
-  "id": "voxt5205bf6ef0_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt5205bf6ef0.mp4"
-  ],
-  "caption": "Una sola noche sin dormir y tu cuerpo empieza a construir menos músculo.\nUna noche sin dormir y tu músculo lo paga",
-  "when": "2026-11-27T16:38:14",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt5205bf6ef0"
- },
- {
-  "id": "voxt7a64287c34_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt7a64287c34.mp4"
-  ],
-  "caption": "Una noche sin dormir: dieciocho por ciento menos construcción de músculo.\nUna noche sin dormir y tu músculo lo paga",
-  "when": "2026-11-27T17:18:25",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt7a64287c34"
- },
- {
-  "id": "voxta5301fbe19_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxta5301fbe19.mp4"
-  ],
-  "caption": "¿Baño de hielo después del gym? Antes de meterte, mira esto.\nEl baño de hielo que te roba músculo",
-  "when": "2026-11-27T17:00:58",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxta5301fbe19"
  },
  {
   "id": "gpt_5am",
@@ -8415,6 +8311,22 @@
   "audio": null,
   "caption": "Mándaselo a alguien que hoy lo necesite.\n.\n#nutricion #suplementos #gym #ciencia",
   "when": "2027-01-31T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "06f54cc251a5r",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/35ba14c2f6e3fe.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "La espirulina tiene una concentración de proteína alta, pero no todo lo que dice el número es proteína que tu cuerpo aprovecha. Hay que revisar de dónde sale ese dato y cuánto polvo tendrías que consumir. ¿Tú la usas como fuente de proteína?",
+  "when": "2026-12-20T10:00:00",
   "first_comment": ""
  }
 ]
