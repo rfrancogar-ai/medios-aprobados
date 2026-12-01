@@ -8038,5 +8038,285 @@
   "origen": "e1c44b06aa4d46",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "2a490855c884",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgd4d0c613471_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Decir la verdad te va a costar algunos clientes. Y te va a dejar justo con los que valen la pena.\n\n¿Estás de acuerdo? Dímelo en comentarios 👇",
+  "when": "2027-01-10T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "8902bcf8356c",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img08f69ebf407_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Descansar en vacaciones está bien. La disciplina se mide el lunes que regresas.\n\n¿Te pasa? Cuéntame 👇",
+  "when": "2027-01-11T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "19e88e9a24b3",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf7ca213f0a6_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Un entrenamiento épico no cambia nada. Cien entrenamientos normales lo cambian todo.\n\n¿Lo aplicas o te cuesta? Te leo 👇",
+  "when": "2027-01-12T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "dd9240ca1121",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgfa5e636c10d_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "La seguridad para dar una consulta no se inventa. Se gana paciente por paciente, aunque al principio te tiemble la voz.\n\n¿A quién se la mandarías? Etiquétalo 👇",
+  "when": "2027-01-13T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "09957977a4d9",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imga42beeb230e_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Las mejores marcas no las construye quien publica más. Las construye quien cumple siempre, aunque nadie lo esté grabando.\n\n¿Estás de acuerdo? Dímelo en comentarios 👇",
+  "when": "2027-01-14T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "55bb42810bea",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgd4d0c613471_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿A quién se la mandarías? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-14T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "1a5d4ba4a7ab",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img695ef5dc306_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Entrenar de viaje con lo que hay en el hotel no es un entrenamiento a medias. Es no romper la cadena.\n\n¿Te pasa? Cuéntame 👇",
+  "when": "2027-01-15T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "3367dfd02ac8",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img08f69ebf407_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿A quién se la mandarías? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-15T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "1efef2fc6ad0",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que te diría tu cuerpo si hablara:\n\nEscúchalo antes de exigirle.\n\nMándaselo a quien lo necesite 👇",
+  "when": "2027-01-16T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "8b61fd47b590",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf7ca213f0a6_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mándaselo a alguien que hoy lo necesite.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-16T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "52f530ce25b8",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Hábitos que me ayudan a no perder la motivación:\n\nLa motivación se va. Los hábitos se quedan.\n\nGuárdalo 📌",
+  "when": "2027-01-17T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "575f32ad21d8",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgfa5e636c10d_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mándaselo a alguien que hoy lo necesite.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-17T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "ef27170f9285",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imga42beeb230e_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿A quién se la mandarías? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-18T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "f1d41bb6b052",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img695ef5dc306_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mándaselo a alguien que hoy lo necesite.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-19T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "27f41c71a463",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img1aea339adf1_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Lo que te diría tu cuerpo si hablara:\n\nEscúchalo antes de exigirle.\n\nMándaselo a quien lo necesite 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-20T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "2b0c4f8edd41",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5ac0520c4a4_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Hábitos que me ayudan a no perder la motivación:\n\nLa motivación se va. Los hábitos se quedan.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-21T14:00:00",
+  "first_comment": ""
  }
 ]
