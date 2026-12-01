@@ -7568,5 +7568,21 @@
   "origen": "e1c44b06aa4d46",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "ed6c435c6306r",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/1796e4029ed843.mp4"
+  ],
+  "animo": "energia",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mucha gente busca el bombeo muscular en la citrulina, los nitratos o los suplementos que vasodilatan… pero los carbohidratos pre-entreno también te ayudan a tener mejor bombeo. Carbohidratos simples, 30 a 60 minutos antes, por lo menos un gramo por kilo de peso: si pesas 100 kilos, unos 100 gramos. ¿Tú comes carbohidratos antes de entrenar?",
+  "when": "2026-12-17T12:00:00",
+  "first_comment": ""
  }
 ]
