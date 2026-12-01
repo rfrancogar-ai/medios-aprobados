@@ -6723,5 +6723,23 @@
   "origen": "05bdae95b8312e",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "c006caa6cc6570_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/c006caa6cc6570.mp4"
+  ],
+  "caption": "Técnica infravalorada y poco conocida para levantar más en el gimnasio.\n\nEstaba en la prensa de pierna, le cargué muchos discos, lo más pesado que podía, y me imaginé que estaba subiendo a mi familia de un edificio que se estaba cayendo. Uno por uno, porque eran las reps.\n\nEn las últimas reps: falta mamá… falta mi abuelita… ¿cómo dejarla abajo? Y salió la última repetición.\n\nQué buena manera de sacar más repeticiones, qué buena forma de motivarse.\n\nPruébalo en tu próximo leg day y comenta FAMILIA si te funcionó 👇\n\n#gym #pierna #legday #entrenamiento #motivacion",
+  "when": "2026-12-07T20:00:00",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_c006caa6cc6570.jpg",
+  "origen": "33a1de2ccee86a",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
