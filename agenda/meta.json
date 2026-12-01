@@ -396,36 +396,6 @@
   "first_comment": ""
  },
  {
-  "id": "bb1fcf872bef",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "images",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img652eb8a8cc2t_0.jpg"
-  ],
-  "animo": "reflexivo",
-  "cover": null,
-  "audio": null,
-  "caption": "Liderar no es dar un discurso inspirador. Es explicar, revisar y corregir una y otra vez, sin cansarte.\n\n¿Lo aplicas o te cuesta? Te leo 👇\n\nGuárdala para el día que la necesites 📌\n.\n#nutricion #suplementos #gym #ciencia",
-  "when": "2026-11-27T16:00:00",
-  "first_comment": ""
- },
- {
-  "id": "d7045fad1fda",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "images",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img652eb8a8cc2t_0.jpg"
-  ],
-  "animo": "reflexivo",
-  "cover": null,
-  "audio": null,
-  "caption": "Liderar no es dar un discurso inspirador. Es explicar, revisar y corregir una y otra vez, sin cansarte.\n\n¿Lo aplicas o te cuesta? Te leo 👇",
-  "when": "2026-11-27T15:00:00",
-  "first_comment": ""
- },
- {
   "id": "b869f4a676f1r",
   "net": "ig",
   "target": "17841400277954990",
@@ -649,141 +619,6 @@
   "first_comment": ""
  },
  {
-  "id": "voxt7da40dee25_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt7da40dee25.mp4"
-  ],
-  "caption": "Esto es lo que la creatina le hace a tu memoria, según los ensayos clínicos.\nLa creatina también es para tu cerebro",
-  "when": "2026-11-27T13:39:20",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt7da40dee25"
- },
- {
-  "id": "voxtea5ec708b8_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxtea5ec708b8.mp4"
-  ],
-  "caption": "Si solo piensas en la creatina para el gym, te falta una parte de la historia.\nLa creatina también es para tu cerebro",
-  "when": "2026-11-27T14:19:30",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxtea5ec708b8"
- },
- {
-  "id": "voxt7012bc1bd3_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt7012bc1bd3.mp4"
-  ],
-  "caption": "¿Y si la creatina también le sirviera a tu cerebro?\nLa creatina también es para tu cerebro",
-  "when": "2026-11-27T14:59:40",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt7012bc1bd3"
- },
- {
-  "id": "voxt3e5a1b56b8_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt3e5a1b56b8.mp4"
-  ],
-  "caption": "Crees que la creatina es solo para el gimnasio.\nLa creatina también es para tu cerebro",
-  "when": "2026-11-27T15:39:51",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt3e5a1b56b8"
- },
- {
-  "id": "voxt7d965e35af_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt7d965e35af.mp4"
-  ],
-  "caption": "Crees que la creatina es solo para el gimnasio.\nLa creatina también es para tu cerebro",
-  "when": "2026-11-27T16:20:01",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt7d965e35af"
- },
- {
-  "id": "voxt8d8705383e_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt8d8705383e.mp4"
-  ],
-  "caption": "Diez series por semana. Abajo de eso, el músculo crece menos.\nEl error de volumen que te deja sin músculo",
-  "when": "2026-11-27T14:07:10",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt8d8705383e"
- },
- {
-  "id": "voxtc2600491d9_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxtc2600491d9.mp4"
-  ],
-  "caption": "Si entrenas cada músculo una sola vez por semana, estás dejando músculo en la mesa.\nEl error de volumen que te deja sin músculo",
-  "when": "2026-11-27T14:47:21",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxtc2600491d9"
- },
- {
-  "id": "voxt3905727283_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxt3905727283.mp4"
-  ],
-  "caption": "¿Cuántas series por semana necesita un músculo para crecer?\nEl error de volumen que te deja sin músculo",
-  "when": "2026-11-27T15:27:32",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxt3905727283"
- },
- {
-  "id": "voxtbda3e450df_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxtbda3e450df.mp4"
-  ],
-  "caption": "Destruirte una vez por semana no es la mejor forma de crecer.\nEl error de volumen que te deja sin músculo",
-  "when": "2026-11-27T16:07:43",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxtbda3e450df"
- },
- {
   "id": "voxt9cd61014c8_trial",
   "net": "ig",
   "target": "17841400277954990",
@@ -797,21 +632,6 @@
   "audio": null,
   "cover": null,
   "origen": "voxt9cd61014c8"
- },
- {
-  "id": "voxtcf3873ccbb_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/voxtcf3873ccbb.mp4"
-  ],
-  "caption": "Treinta repeticiones contra ocho: el músculo creció muy parecido.\nPesado o ligero: cuál da más músculo",
-  "when": "2026-11-27T15:58:10",
-  "first_comment": "",
-  "audio": null,
-  "cover": null,
-  "origen": "voxtcf3873ccbb"
  },
  {
   "id": "voxt73d24c488f_trial",
@@ -8563,6 +8383,38 @@
   "audio": null,
   "caption": "Todos te dicen que el glicinato se absorbe mucho mejor que el óxido. El estudio dice otra cosa.\n\nUna revisión sistemática de 2021 encontró que, en general, las formas orgánicas de magnesio se absorben mejor que las inorgánicas como el óxido. Hasta ahí, bien.\n\nGuárdalo 📌 y mándaselo a quien lo necesita.\nFuente: Pardo MR et al. 2021, Nutrition (revisión sistemática, 14 estudios); Schuette SA et al. 1994, JPEN (ECA cruzado, n=12, resección ileal)\n.\n#nutricion #suplementos #gym #ciencia",
   "when": "2027-01-30T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "c70d3b08d57b",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbc30777c0cc_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cuando el plan deja de funcionar, ajústalo. Cuando solo deja de ser cómodo, sigue. Confundir las dos es la razón por la que casi todos renuncian.\n\n¿A quién se la mandarías? Etiquétalo 👇",
+  "when": "2027-01-27T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "8dadef0c02c0",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgbc30777c0cc_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mándaselo a alguien que hoy lo necesite.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-31T14:00:00",
   "first_comment": ""
  }
 ]
