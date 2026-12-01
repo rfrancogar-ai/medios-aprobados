@@ -7128,5 +7128,23 @@
   "origen": "63a6b7f6ee4aab",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "da7b7b1216989e_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/da7b7b1216989e.mp4"
+  ],
+  "caption": "Soy nutriólogo, tengo una tienda de suplementos y estas son tres cosas que nunca haría al comprar un suplemento:\n\nLo importante son los ingredientes, sus dosis y la sinergia entre ellos.\n\nLa sensación intensa no está relacionada con la funcionalidad.\n\nAntes de comprar, hazte dos preguntas: ¿qué resultado busco?\n\ny ¿qué evidencia hay que sostenga este producto?\n\nGuárdalo para tu próxima compra y comenta ETIQUETA si quieres que lea la de tu suplemento 👇\n\n#suplementos #nutriologo #etiquetas #fitness #gym",
+  "when": "2026-12-10T20:00:00",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_da7b7b1216989e.jpg",
+  "origen": "e1c44b06aa4d46",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
