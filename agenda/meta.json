@@ -8336,5 +8336,21 @@
   "origen": "e1c44b06aa4d46",
   "audio_volume": 18,
   "sin_musica": false
+ },
+ {
+  "id": "6290cc0b9d28r",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/98208ccf10f456.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "No debes medir el progreso con tu peso. Kilos menos pueden ser de grasa, pero también de masa muscular, o simplemente agua. El peso fluctúa mucho y depende del estrés, la digestión y lo que comes. En una recomposición corporal lo que cambia es el porcentaje de grasa y de músculo. ¿Tú cómo mides tu progreso?",
+  "when": "2026-12-19T12:00:00",
+  "first_comment": ""
  }
 ]
