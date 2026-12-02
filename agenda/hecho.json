@@ -2927,5 +2927,16 @@
   "ext": "18108863792370998",
   "ts": "2026-12-01T20:06:04-06:00",
   "musica": "Cinematic Journey — Global Genius (energia)"
+ },
+ "b4b303d217e0": {
+  "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-12-01T21:01:25.945809"
+ },
+ "gpt_twn_01_deja": {
+  "ok": 1,
+  "ext": "18129199178314171",
+  "ts": "2026-12-01T21:01:47-06:00"
  }
 }
