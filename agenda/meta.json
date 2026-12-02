@@ -8145,41 +8145,5 @@
   "caption": "\"Mira, mi proteína es suero de leche.\" No rey, es concentrado de la leche. El WPI 90 sí es suero de leche; el concentrado de leche se parece en la composición y por eso lo usan. ¿Tú ya revisaste qué dice la etiqueta de tu proteína?",
   "when": "2026-12-20T12:00:00",
   "first_comment": ""
- },
- {
-  "id": "75a28ba901ca",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/97aedf1c02038e.mp4"
-  ],
-  "animo": "energia",
-  "audio_volume": 18,
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_97aedf1c02038e.jpg",
-  "audio": {
-   "audio_id": "1345970516420465",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "Llevas años comiendo proteína y no ves el músculo que esperas.\n\nMás proteína sí ayudó a ganar músculo…\n\nEl error: muchos se quedan muy abajo o se van mucho más arriba pensando que más es mejor.\n\nSi pesas 70 kilos, son unos 112 gramos al día, repartidos en tus comidas.\n\nY sin entrenamiento de fuerza, la proteína sola no construye músculo.\n\nGuárdalo y mándaselo a quien sigue comiendo proteína sin resultados 📌\n\n#proteina #nutricion #musculo #hipertrofia #nutriologo",
-  "when": "2026-12-11T12:00:00",
-  "first_comment": "¿Te quedas abajo o te pasas? Dime tu número 👇"
- },
- {
-  "id": "dd3053bc3fbb",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/97aedf1c02038e.mp4"
-  ],
-  "animo": "energia",
-  "audio_volume": 18,
-  "cover": null,
-  "audio": null,
-  "caption": "Llevas años comiendo proteína y no ves el músculo que esperas. Y sin entrenar fuerza, la proteína sola no construye músculo. ¿Tú cuánta comes?",
-  "when": "2026-12-21T10:00:00",
-  "first_comment": ""
  }
 ]
