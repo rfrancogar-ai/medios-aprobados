@@ -8073,5 +8073,23 @@
   "caption": "\"Mira, mi proteína es suero de leche.\" No rey, es concentrado de la leche. El WPI 90 sí es suero de leche; el concentrado de leche se parece en la composición y por eso lo usan. ¿Tú ya revisaste qué dice la etiqueta de tu proteína?",
   "when": "2026-12-20T12:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "1ffbf73d9d33f9_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/1ffbf73d9d33f9.mp4"
+  ],
+  "caption": "Aquí está el error.\n\nMás proteína sí ayudó a ganar músculo…\n\nEl error: muchos se quedan muy abajo o se van mucho más arriba pensando que más es mejor.\n\nSi pesas 70 kilos, son unos 112 gramos al día, repartidos en tus comidas.\n\nY sin entrenamiento de fuerza, la proteína sola no construye músculo.\n\nGuárdalo y mándaselo a quien sigue comiendo proteína sin resultados 📌\n\n#proteina #nutricion #musculo #hipertrofia #nutriologo",
+  "when": "2026-12-02T15:23:28",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_1ffbf73d9d33f9.jpg",
+  "origen": "97aedf1c02038e",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
