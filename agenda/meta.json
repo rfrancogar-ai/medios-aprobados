@@ -8328,5 +8328,21 @@
   "caption": "La espirulina tiene una concentración de proteína alta, pero no todo lo que dice el número es proteína que tu cuerpo aprovecha. Hay que revisar de dónde sale ese dato y cuánto polvo tendrías que consumir. ¿Tú la usas como fuente de proteína?",
   "when": "2026-12-20T10:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "e2c33aba2323r",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/f316c932440235.mp4"
+  ],
+  "animo": "tranquilo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "\"Mira, mi proteína es suero de leche.\" No rey, es concentrado de la leche. El WPI 90 sí es suero de leche; el concentrado de leche se parece en la composición y por eso lo usan. ¿Tú ya revisaste qué dice la etiqueta de tu proteína?",
+  "when": "2026-12-20T12:00:00",
+  "first_comment": ""
  }
 ]
