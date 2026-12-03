@@ -8127,5 +8127,2853 @@
   "origen": "g16941758582",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "fb_gpt_m2_03_carta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_03_carta.jpg"
+  ],
+  "caption": "Léela otra vez. Ya llegaste más lejos de lo que crees.",
+  "when": "2026-12-04T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_04_dymo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_04_dymo.jpg"
+  ],
+  "caption": "Etiqueta al que entrena callado 👇",
+  "when": "2026-12-05T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_05_invitacion",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_05_invitacion.jpg"
+  ],
+  "caption": "Mándaselo a quien se está queriendo bonito.",
+  "when": "2026-12-06T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_06_marmol",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_06_marmol.jpg"
+  ],
+  "caption": "Súbele un poquito hoy.",
+  "when": "2026-12-07T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_07_imanes",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_07_imanes.jpg"
+  ],
+  "caption": "Mándaselo al que asalta el refri en la noche 🌙",
+  "when": "2026-12-08T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_08_cianotipia",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_08_cianotipia.jpg"
+  ],
+  "caption": "Duérmete temprano. También es entrenar.",
+  "when": "2026-12-09T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_09_fonda",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_09_fonda.jpg"
+  ],
+  "caption": "Guárdala para tu próxima comida.",
+  "when": "2026-12-10T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_10_bonsai",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_10_bonsai.jpg"
+  ],
+  "caption": "Poquito. Pero hoy también.",
+  "when": "2026-12-11T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_11_marcador",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_11_marcador.jpg"
+  ],
+  "caption": "¿Hoy fue de récord o de presentarte? 👇",
+  "when": "2026-12-12T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_12_espejo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_12_espejo.jpg"
+  ],
+  "caption": "Mándaselo a quien ya se quiere rendir porque no se ve distinto.",
+  "when": "2026-12-13T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_13_contrato",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_13_contrato.jpg"
+  ],
+  "caption": "Cuida a tu socio.",
+  "when": "2026-12-14T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_14_arcade",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_14_arcade.jpg"
+  ],
+  "caption": "Una más. Siempre una más 🕹️",
+  "when": "2026-12-15T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_15_cinturon",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_15_cinturon.jpg"
+  ],
+  "caption": "¿En qué repetición vas tú? 👇",
+  "when": "2026-12-16T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_16_cine",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_16_cine.jpg"
+  ],
+  "caption": "Etiqueta a tu compa de cita en el gym 🎬",
+  "when": "2026-12-17T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_17_libreta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_17_libreta.jpg"
+  ],
+  "caption": "Guárdala para el día que sientas que no avanzas.",
+  "when": "2026-12-18T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_18_boleta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_18_boleta.jpg"
+  ],
+  "caption": "¿Por quién votaste hoy? 👇",
+  "when": "2026-12-19T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_19_teatro",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_19_teatro.jpg"
+  ],
+  "caption": "Mándaselo a quien entrena aunque nadie lo vea.",
+  "when": "2026-12-20T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_20_boleto",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_20_boleto.jpg"
+  ],
+  "caption": "Mañana también.",
+  "when": "2026-12-21T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_21_acciones",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_21_acciones.jpg"
+  ],
+  "caption": "Tu mejor inversión no está en el banco.",
+  "when": "2026-12-22T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_22_bascula",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_22_bascula.jpg"
+  ],
+  "caption": "Guárdala para cuando quieras saltarte el entreno.",
+  "when": "2026-12-23T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_23_botica",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_23_botica.jpg"
+  ],
+  "caption": "La receta que nadie te quiere vender 📌",
+  "when": "2026-12-24T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_24_reloj",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_24_reloj.jpg"
+  ],
+  "caption": "Mándaselo a quien siente que va tarde.",
+  "when": "2026-12-25T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_25_estatua",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_25_estatua.jpg"
+  ],
+  "caption": "Primero el carácter.",
+  "when": "2026-12-26T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_26_tablero",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_26_tablero.jpg"
+  ],
+  "caption": "Mándaselo a quien hoy viene con medio tanque.",
+  "when": "2026-12-27T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_27_ficha",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_27_ficha.jpg"
+  ],
+  "caption": "Guárdala. Tu cuerpo lee todo lo que comes.",
+  "when": "2026-12-28T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_28_trofeo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_28_trofeo.jpg"
+  ],
+  "caption": "Nadie. Gánatelo.",
+  "when": "2026-12-29T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_29_postal",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_29_postal.jpg"
+  ],
+  "caption": "Descansa sin culpa 🌴",
+  "when": "2026-12-30T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m2_30_talavera",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m2_30_talavera.jpg"
+  ],
+  "caption": "Mándaselo a quien está en su día aburrido.",
+  "when": "2026-12-31T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_02_caminadora",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_02_caminadora.jpg"
+  ],
+  "caption": "Etiqueta al que tiene una en casa.",
+  "when": "2026-12-03T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_03_extintor",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_03_extintor.jpg"
+  ],
+  "caption": "Mándaselo a quien lo necesita hoy.",
+  "when": "2026-12-05T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_04_exvoto",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_04_exvoto.jpg"
+  ],
+  "caption": "¿A poco no se siente así? 🙏",
+  "when": "2026-12-07T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_05_aeropuerto",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_05_aeropuerto.jpg"
+  ],
+  "caption": "Mándaselo a quien sigue en sala de espera.",
+  "when": "2026-12-09T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_06_ticket",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_06_ticket.jpg"
+  ],
+  "caption": "Etiqueta a quien hace donativos al gym.",
+  "when": "2026-12-11T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_09_sebusca",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_09_sebusca.jpg"
+  ],
+  "caption": "Etiqueta al que siempre dice \"nomás una\" 👇",
+  "when": "2026-12-13T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_10_fonda",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_10_fonda.jpg"
+  ],
+  "caption": "¿Cuál pides tú? 👇",
+  "when": "2026-12-15T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_11_comic",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_11_comic.jpg"
+  ],
+  "caption": "Guárdala para el día que se te olvide.",
+  "when": "2026-12-17T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_13_wod",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_13_wod.jpg"
+  ],
+  "caption": "Mándaselo a quien hoy no quiere ir.",
+  "when": "2026-12-19T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_14_estreno",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_14_estreno.jpg"
+  ],
+  "caption": "¿Quién más está en cartelera? 🎬",
+  "when": "2026-12-21T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_21_examen",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_21_examen.jpg"
+  ],
+  "caption": "Mándaselo al que le tiene miedo a las tortillas.",
+  "when": "2026-12-23T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_23_botella",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_23_botella.jpg"
+  ],
+  "caption": "Etiqueta a quien nunca toma agua.",
+  "when": "2026-12-25T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_24_senal",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_24_senal.jpg"
+  ],
+  "caption": "Mándaselo a quien anda a dieta y de malas.",
+  "when": "2026-12-27T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_27_nomolestar",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_27_nomolestar.jpg"
+  ],
+  "caption": "Etiqueta a quien no suelta el celular en el gym.",
+  "when": "2026-12-29T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_29_neon",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_29_neon.jpg"
+  ],
+  "caption": "¿A poco tú no? 🌮",
+  "when": "2026-12-31T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_02_habito",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_02_habito.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2026-12-04T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_03_paga",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_03_paga.jpg"
+  ],
+  "caption": "Mándaselo a quien dice que no tiene tiempo.",
+  "when": "2026-12-06T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_04_aburrido",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_04_aburrido.jpg"
+  ],
+  "caption": "¿Qué comes casi diario? 👇",
+  "when": "2026-12-08T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_05_serie",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_05_serie.jpg"
+  ],
+  "caption": "Hoy también.",
+  "when": "2026-12-10T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_06_promedios",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_06_promedios.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2026-12-12T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_07_martes",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_07_martes.jpg"
+  ],
+  "caption": "¿A qué hora se te complica a ti? 👇",
+  "when": "2026-12-14T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_08_voluntad",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_08_voluntad.jpg"
+  ],
+  "caption": "Hazlo fácil. Mándaselo a quien vive peleando con su dieta.",
+  "when": "2026-12-16T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_09_anio",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_09_anio.jpg"
+  ],
+  "caption": "Guárdalo para febrero 📌",
+  "when": "2026-12-18T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_10_version",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_10_version.jpg"
+  ],
+  "caption": "¿Qué haría? 👇",
+  "when": "2026-12-20T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_11_sueno",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_11_sueno.jpg"
+  ],
+  "caption": "Mándaselo al que se duerme a la 1 am.",
+  "when": "2026-12-22T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_12_informacion",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_12_informacion.jpg"
+  ],
+  "caption": "Ya sabes qué hacer.",
+  "when": "2026-12-24T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_13_cocina",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_13_cocina.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2026-12-26T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_14_manana",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_14_manana.jpg"
+  ],
+  "caption": "Mándaselo a quien empieza el lunes.",
+  "when": "2026-12-28T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_15_basico",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_15_basico.jpg"
+  ],
+  "caption": "¿Cuánto llevas repitiendo lo tuyo? 👇",
+  "when": "2026-12-30T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_16_rutina",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_16_rutina.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2027-01-02T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_17_prioridad",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_17_prioridad.jpg"
+  ],
+  "caption": "¿Coinciden? 👇",
+  "when": "2027-01-04T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_18_tenis",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_18_tenis.jpg"
+  ],
+  "caption": "Truco simple. Pruébalo mañana.",
+  "when": "2027-01-06T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_19_admiras",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_19_admiras.jpg"
+  ],
+  "caption": "Mándaselo a quien busca el secreto.",
+  "when": "2027-01-08T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_20_proteina",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_20_proteina.jpg"
+  ],
+  "caption": "¿Cuánta proteína desayunaste hoy? 👇",
+  "when": "2027-01-10T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_21_peor",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_21_peor.jpg"
+  ],
+  "caption": "Ve aunque sea a medias.",
+  "when": "2027-01-12T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_22_rapido",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_22_rapido.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2027-01-14T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_23_mide",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_23_mide.jpg"
+  ],
+  "caption": "¿Te animas? 👇",
+  "when": "2027-01-16T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_24_elegir",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_24_elegir.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2027-01-18T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_25_anota",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_25_anota.jpg"
+  ],
+  "caption": "Mándaselo a tu compa del gym.",
+  "when": "2027-01-20T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_26_motivacion",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_26_motivacion.jpg"
+  ],
+  "caption": "Hoy se entrena.",
+  "when": "2027-01-22T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_27_ganas",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_27_ganas.jpg"
+  ],
+  "caption": "¿Hoy tienes ganas? 👇",
+  "when": "2027-01-24T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_28_celular",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_28_celular.jpg"
+  ],
+  "caption": "Mándaselo al que duerme 5 horas.",
+  "when": "2027-01-26T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_29_semanas",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_29_semanas.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2027-01-28T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_tw_30_ejercicio",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_tw_30_ejercicio.jpg"
+  ],
+  "caption": "¿Cuál es el tuyo? 👇",
+  "when": "2027-01-30T10:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_12_estrellita",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_12_estrellita.jpg"
+  ],
+  "caption": "Hoy te la ganaste ⭐",
+  "when": "2026-12-04T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_15_tarot",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_15_tarot.jpg"
+  ],
+  "caption": "Esta carta te salió por algo.",
+  "when": "2026-12-06T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_16_placa",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_16_placa.jpg"
+  ],
+  "caption": "Que hoy sea ese día.",
+  "when": "2026-12-08T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_18_galleta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_18_galleta.jpg"
+  ],
+  "caption": "Mándaselo a quien anda buscando atajos.",
+  "when": "2026-12-10T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_08_postit",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_08_postit.jpg"
+  ],
+  "caption": "Mándaselo a tu compa de los antojos.",
+  "when": "2026-12-12T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_17_disco",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_17_disco.jpg"
+  ],
+  "caption": "¿Cuál canta tu compa del gym? 👇",
+  "when": "2026-12-14T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_20_manual",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_20_manual.jpg"
+  ],
+  "caption": "Guárdalo. No trae atajos.",
+  "when": "2026-12-16T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_22_mapa",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_22_mapa.jpg"
+  ],
+  "caption": "¿En cuál vas tú? 👇",
+  "when": "2026-12-18T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_25_etiqueta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_25_etiqueta.jpg"
+  ],
+  "caption": "¿Así va tu día? 👇",
+  "when": "2026-12-20T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_26_merolico",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_26_merolico.jpg"
+  ],
+  "caption": "Mándaselo a quien sigue buscando la pastilla.",
+  "when": "2026-12-22T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_19_recetario",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_19_recetario.jpg"
+  ],
+  "caption": "Etiqueta a quien te cuida así 👇",
+  "when": "2026-12-24T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_28_fotomaton",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_28_fotomaton.jpg"
+  ],
+  "caption": "Etiqueta a tu relación más estable 👇",
+  "when": "2026-12-26T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m1a_30_biblioteca",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m1a_30_biblioteca.jpg"
+  ],
+  "caption": "Solo te dan uno. Cuídalo.",
+  "when": "2026-12-28T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_02_cama",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_02_cama.jpg"
+  ],
+  "caption": "Buenas noches 🌙",
+  "when": "2026-12-03T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_03_revisa",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_03_revisa.jpg"
+  ],
+  "caption": "Sé honesto 👇",
+  "when": "2026-12-05T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_04_celular",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_04_celular.jpg"
+  ],
+  "caption": "Déjalo lejos hoy.",
+  "when": "2026-12-07T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_05_perdiste",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_05_perdiste.jpg"
+  ],
+  "caption": "Mañana se empieza igual.",
+  "when": "2026-12-09T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_06_noche",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_06_noche.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2026-12-11T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_07_cena",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_07_cena.jpg"
+  ],
+  "caption": "¿Qué cenaste hoy? 👇",
+  "when": "2026-12-13T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_08_oscuro",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_08_oscuro.jpg"
+  ],
+  "caption": "Pruébalo hoy 🌙",
+  "when": "2026-12-15T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_09_manana",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_09_manana.jpg"
+  ],
+  "caption": "Hazlo y duérmete.",
+  "when": "2026-12-17T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_10_gane",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_10_gane.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2026-12-19T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_11_horas",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_11_horas.jpg"
+  ],
+  "caption": "Mándaselo al que entrena a medianoche.",
+  "when": "2026-12-21T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_12_antojo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_12_antojo.jpg"
+  ],
+  "caption": "¿Te pasa? 👇",
+  "when": "2026-12-23T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_13_cierre",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_13_cierre.jpg"
+  ],
+  "caption": "Buenas noches.",
+  "when": "2026-12-25T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_14_pantalla",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_14_pantalla.jpg"
+  ],
+  "caption": "Apágala 20 minutos antes.",
+  "when": "2026-12-27T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_15_agradece",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_15_agradece.jpg"
+  ],
+  "caption": "Mañana otra vez 🌙",
+  "when": "2026-12-29T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_16_lista",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_16_lista.jpg"
+  ],
+  "caption": "¿Qué toca mañana? 👇",
+  "when": "2026-12-31T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_17_sueno",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_17_sueno.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2027-01-01T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_18_vino",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_18_vino.jpg"
+  ],
+  "caption": "Tú decides.",
+  "when": "2027-01-03T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_19_silencio",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_19_silencio.jpg"
+  ],
+  "caption": "Buenas noches.",
+  "when": "2027-01-05T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_20_hambre",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_20_hambre.jpg"
+  ],
+  "caption": "A dormir 🌙",
+  "when": "2027-01-07T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_21_alarma",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_21_alarma.jpg"
+  ],
+  "caption": "Truco simple.",
+  "when": "2027-01-09T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_22_semana",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_22_semana.jpg"
+  ],
+  "caption": "¿Cómo te fue? 👇",
+  "when": "2027-01-11T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_23_cafe",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_23_cafe.jpg"
+  ],
+  "caption": "Mándaselo al que toma café a las 6 pm.",
+  "when": "2027-01-13T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_24_calma",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_24_calma.jpg"
+  ],
+  "caption": "Buenas noches 🌙",
+  "when": "2027-01-15T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_25_tienes",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_25_tienes.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2027-01-17T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_26_orgullo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_26_orgullo.jpg"
+  ],
+  "caption": "¿Cuál fue? 👇",
+  "when": "2027-01-19T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_27_ducha",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_27_ducha.jpg"
+  ],
+  "caption": "Pruébalo hoy.",
+  "when": "2027-01-21T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_28_repite",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_28_repite.jpg"
+  ],
+  "caption": "Buenas noches.",
+  "when": "2027-01-23T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_29_cuerpo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_29_cuerpo.jpg"
+  ],
+  "caption": "A dormir 🌙",
+  "when": "2027-01-25T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_30_plan",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_30_plan.jpg"
+  ],
+  "caption": "Guárdalo 📌",
+  "when": "2027-01-27T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_31_fin",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_31_fin.jpg"
+  ],
+  "caption": "Mañana otra vez 💪",
+  "when": "2027-01-29T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_01_calendario",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_01_calendario.jpg"
+  ],
+  "caption": "Año nuevo, mismo tú… a menos que hoy hagas algo distinto. Guárdala 📌",
+  "when": "2027-01-01T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_02_confeti",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_02_confeti.jpg"
+  ],
+  "caption": "365 días nuevos. Empieza con uno.",
+  "when": "2027-01-02T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_03_agenda",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_03_agenda.jpg"
+  ],
+  "caption": "Lo que no tiene horario, no pasa. ¿A qué hora entrenas tú? 👇",
+  "when": "2027-01-03T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_04_registro",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_04_registro.jpg"
+  ],
+  "caption": "Nos vemos en febrero. Mándaselo a tu compa del gym 💪",
+  "when": "2027-01-04T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_05_pista",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_05_pista.jpg"
+  ],
+  "caption": "Pequeño, pero sin parar.",
+  "when": "2027-01-05T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_06_rosca",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_06_rosca.jpg"
+  ],
+  "caption": "Disfruta tu rosca. Mañana, normal. Feliz Día de Reyes 👑",
+  "when": "2027-01-06T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_07_cuesta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_07_cuesta.jpg"
+  ],
+  "caption": "Gratis y funciona: caminar. Mándaselo a quien anda en la cuesta.",
+  "when": "2027-01-07T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_08_dorsal",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_08_dorsal.jpg"
+  ],
+  "caption": "Hoy muchos tiran la toalla. Tú no. Guárdala para hoy 📌",
+  "when": "2027-01-08T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_09_turnos",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_09_turnos.jpg"
+  ],
+  "caption": "Las ganas no llegan. Llegas tú.",
+  "when": "2027-01-09T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_10_corcho",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_10_corcho.jpg"
+  ],
+  "caption": "No necesitas otro lunes. Necesitas repetir.",
+  "when": "2027-01-10T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_11_maleta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_11_maleta.jpg"
+  ],
+  "caption": "Prepara la mochila hoy. Mañana ya no lo negocias.",
+  "when": "2027-01-11T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_12_credencial",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_12_credencial.jpg"
+  ],
+  "caption": "Cambia la meta: de un número a una identidad 👇",
+  "when": "2027-01-12T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_13_ventana",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_13_ventana.jpg"
+  ],
+  "caption": "Hace frío. Igual se entrena. ¿Quién va hoy? 🥶",
+  "when": "2027-01-13T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_14_tuppers",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_14_tuppers.jpg"
+  ],
+  "caption": "Lo de entre semana manda. Guárdala 📌",
+  "when": "2027-01-14T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_15_libros",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_15_libros.jpg"
+  ],
+  "caption": "Ya sabes qué hacer. Mándaselo a quien sigue investigando.",
+  "when": "2027-01-15T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_16_globo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_16_globo.jpg"
+  ],
+  "caption": "La emoción se fue. Tú sigues.",
+  "when": "2027-01-16T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_17_fortuna",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_17_fortuna.jpg"
+  ],
+  "caption": "Tu rutina es tu horóscopo.",
+  "when": "2027-01-17T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_18_taza",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_18_taza.jpg"
+  ],
+  "caption": "Blue Monday: 20 minutos de movimiento. Mándaselo a quien hoy anda bajoneado 💙",
+  "when": "2027-01-18T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_19_gradas",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_19_gradas.jpg"
+  ],
+  "caption": "Nadie lo ve. Ahí se gana.",
+  "when": "2027-01-19T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_20_cinta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_20_cinta.jpg"
+  ],
+  "caption": "Mide, ajusta, repite. ¿Qué mides tú? 👇",
+  "when": "2027-01-20T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_21_mercado",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_21_mercado.jpg"
+  ],
+  "caption": "Repetible le gana a perfecto. Guárdala 📌",
+  "when": "2027-01-21T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_22_pasaje",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_22_pasaje.jpg"
+  ],
+  "caption": "Cuando se acaba la emoción, empieza el hábito.",
+  "when": "2027-01-22T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_23_claqueta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_23_claqueta.jpg"
+  ],
+  "caption": "Toma 2. Sigue.",
+  "when": "2027-01-23T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_24_espejo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_24_espejo.jpg"
+  ],
+  "caption": "Mira hacia adelante. Mándaselo a quien vive comparándose.",
+  "when": "2027-01-24T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_25_fotomaton",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_25_fotomaton.jpg"
+  ],
+  "caption": "¿Cómo vas contra tu yo del 1 de enero? 👇",
+  "when": "2027-01-25T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_26_magnesia",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_26_magnesia.jpg"
+  ],
+  "caption": "Peso y descanso. Las dos cosas.",
+  "when": "2027-01-26T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_27_plano",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_27_plano.jpg"
+  ],
+  "caption": "El mejor plan es el que no dejas.",
+  "when": "2027-01-27T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_28_toalla",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_28_toalla.jpg"
+  ],
+  "caption": "Hoy cansa. En marzo se nota.",
+  "when": "2027-01-28T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_29_febrero",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_29_febrero.jpg"
+  ],
+  "caption": "Que febrero te encuentre entrenando. Guárdala 📌",
+  "when": "2027-01-29T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_30_telegrama",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_30_telegrama.jpg"
+  ],
+  "caption": "Tarde, pero llegan. No te bajes.",
+  "when": "2027-01-30T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m3_31_medalla",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m3_31_medalla.jpg"
+  ],
+  "caption": "Enero, completado. Ahora repítelo en febrero 🏅",
+  "when": "2027-01-31T08:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_01_puerta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_01_puerta.jpg"
+  ],
+  "caption": "Talento abre. Repetición sostiene. Guárdala 📌",
+  "when": "2027-01-01T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_02_etiqueta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_02_etiqueta.jpg"
+  ],
+  "caption": "¿Cuánto te está costando tu excusa favorita? 👇",
+  "when": "2027-01-02T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_03_album",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_03_album.jpg"
+  ],
+  "caption": "Un año de fotos. Empieza la primera hoy.",
+  "when": "2027-01-03T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_04_tipos",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_04_tipos.jpg"
+  ],
+  "caption": "Ignóralas. Te hacen más fuerte.",
+  "when": "2027-01-04T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_05_asistencia",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_05_asistencia.jpg"
+  ],
+  "caption": "Presente. Hoy también ✔️",
+  "when": "2027-01-05T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_06_checador",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_06_checador.jpg"
+  ],
+  "caption": "Mándaselo al que siempre llega.",
+  "when": "2027-01-06T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_07_casita",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_07_casita.jpg"
+  ],
+  "caption": "Bonita tu zona de confort. ¿Sales hoy? 👇",
+  "when": "2027-01-07T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_08_reloj_arena",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_08_reloj_arena.jpg"
+  ],
+  "caption": "El tiempo pasa igual. Úsalo.",
+  "when": "2027-01-08T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_09_leche",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_09_leche.jpg"
+  ],
+  "caption": "Paciencia y proteína. Guárdala 📌",
+  "when": "2027-01-09T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_10_sello",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_10_sello.jpg"
+  ],
+  "caption": "Menos queja, más series. Mándaselo a tu compa del gym 💪",
+  "when": "2027-01-10T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_11_manometro",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_11_manometro.jpg"
+  ],
+  "caption": "Si cuesta, funciona.",
+  "when": "2027-01-11T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_12_plato",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_12_plato.jpg"
+  ],
+  "caption": "Un plato a la vez. Así se cambia.",
+  "when": "2027-01-12T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_13_guante",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_13_guante.jpg"
+  ],
+  "caption": "El cansancio se va. El orgullo se queda 🥊",
+  "when": "2027-01-13T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_14_alberca",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_14_alberca.jpg"
+  ],
+  "caption": "Duda menos. Repite más.",
+  "when": "2027-01-14T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_15_sendero",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_15_sendero.jpg"
+  ],
+  "caption": "Solo el siguiente paso. Guárdala 📌",
+  "when": "2027-01-15T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_16_cochinito",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_16_cochinito.jpg"
+  ],
+  "caption": "Tu mejor ahorro para los 70: la fuerza.",
+  "when": "2027-01-16T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_17_precios",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_17_precios.jpg"
+  ],
+  "caption": "Tu sudor no sube de precio.",
+  "when": "2027-01-17T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_18_maleta",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_18_maleta.jpg"
+  ],
+  "caption": "Cargar peso te aligera. ¿A ti también? 👇",
+  "when": "2027-01-18T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_19_relevo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_19_relevo.jpg"
+  ],
+  "caption": "Nadie llega solo. Nadie llega por ti.",
+  "when": "2027-01-19T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_20_pausa",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_20_pausa.jpg"
+  ],
+  "caption": "Descansa. No te rindas.",
+  "when": "2027-01-20T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_21_bidon",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_21_bidon.jpg"
+  ],
+  "caption": "Combustible. Ni premio ni castigo. Guárdala 📌",
+  "when": "2027-01-21T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_22_ajedrez",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_22_ajedrez.jpg"
+  ],
+  "caption": "Tu progreso no necesita público ♟️",
+  "when": "2027-01-22T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_23_timer",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_23_timer.jpg"
+  ],
+  "caption": "5 minutos. Empieza ya.",
+  "when": "2027-01-23T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_24_cerillos",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_24_cerillos.jpg"
+  ],
+  "caption": "Las excusas no queman nada 🔥",
+  "when": "2027-01-24T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_25_almohada",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_25_almohada.jpg"
+  ],
+  "caption": "Primero duerme. Mándaselo al desvelado.",
+  "when": "2027-01-25T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_26_lupa",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_26_lupa.jpg"
+  ],
+  "caption": "De cerca el éxito es aburrido. Por eso pocos lo ven.",
+  "when": "2027-01-26T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_27_abaco",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_27_abaco.jpg"
+  ],
+  "caption": "Una buena decisión al día. Haz la cuenta.",
+  "when": "2027-01-27T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_28_escalada",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_28_escalada.jpg"
+  ],
+  "caption": "Lo difícil te está entrenando.",
+  "when": "2027-01-28T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_29_metronomo",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_29_metronomo.jpg"
+  ],
+  "caption": "Sin prisa, pero sin pausa.",
+  "when": "2027-01-29T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_30_telefono",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_30_telefono.jpg"
+  ],
+  "caption": "Deja de negociar con tu alarma ⏰",
+  "when": "2027-01-30T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_m4_31_reloj_sol",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_m4_31_reloj_sol.jpg"
+  ],
+  "caption": "El segundo mejor momento es hoy. Guárdala 📌",
+  "when": "2027-01-31T18:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
+ },
+ {
+  "id": "fb_gpt_twn_32_febrero",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/motor_gpt_twn_32_febrero.jpg"
+  ],
+  "caption": "¿Llegas a febrero? 👇",
+  "when": "2027-01-31T21:00:00",
+  "first_comment": "",
+  "audio": null,
+  "cover": null,
+  "animo": "reflexivo",
+  "origen": "chatgpt"
  }
 ]
