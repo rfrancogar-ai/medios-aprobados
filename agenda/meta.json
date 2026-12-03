@@ -11119,5 +11119,23 @@
   "origen": "g60949884232",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t63925895731_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t63925895731.mp4"
+  ],
+  "caption": "Tu como tomas tu preworkout? 🔥\n\n¿Te había pasado? 👇",
+  "when": "2026-12-03T17:41:01",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t63925895731.jpg",
+  "origen": "t63925895731",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
