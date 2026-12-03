@@ -11029,5 +11029,23 @@
   "origen": "g75921554602",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t31679623731_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t31679623731.mp4"
+  ],
+  "caption": "Rhodiola Rosea cuenta con respaldo de la evidencia cientifica, tu que...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-03T16:10:30",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t31679623731.jpg",
+  "origen": "t31679623731",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
