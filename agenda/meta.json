@@ -8109,5 +8109,23 @@
   "origen": "t16783444534",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g16941758582_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g16941758582.mp4"
+  ],
+  "caption": "👉 La ecdisterona demostró en humanos aumento real de masa muscular y fuerza (más que el grupo placebo) sin afectar tus hormonas ni tu salud.\n¿Ecdisterona o Turkesterona? ¿Funcionan o puro humo? 🧪🔥\n\n¿Buscas ganar músculo SIN usar esteroides?\n\n💥 Actúa por vías naturales (ERβ, PI3K/Akt), no por receptores androgénicos.\n💊 En ratas, fue más anabólica que la metandienona.\n✅ Sin efectos secundarios registrados.\n\n¿Y la turkesterona? Prometedora, pero con menos evidencia en humanos (hasta ahora).\nNo es magia, pero sí un posible plus para quien ya entrena fuerte, come bien y no quiere jugar con su salud.\n\n📌 ¿La clave? Entrena. Come. Duerme. Luego suplementa con ciencia.\n\n#Ecdisterona #Turkesterona #GanarMúsculo #Biohacking #Suplementación #FitnessConCiencia #EntrenaConCerebro",
+  "when": "2026-12-03T14:19:33",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g16941758582.jpg",
+  "origen": "g16941758582",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
