@@ -11281,5 +11281,23 @@
   "origen": "g09893108711",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g20712420191_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g20712420191.mp4"
+  ],
+  "caption": "No lo intentes 👀\n50g de proteína en 12 segundos 😱\n",
+  "when": "2026-12-04T06:03:24",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g20712420191.jpg",
+  "origen": "g20712420191",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
