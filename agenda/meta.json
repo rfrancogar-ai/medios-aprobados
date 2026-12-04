@@ -8573,5 +8573,23 @@
   "origen": "t10713530931",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g30856957781_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g30856957781.mp4"
+  ],
+  "caption": "Pocos saben lo que realmente significa.\nTodos dicen “basado en ciencia”.\n\nLa mayoría de las fórmulas allá afuera usan nombres bonitos…\ny dosis que no sirven para nada.\n\nLa ciencia no es un eslogan.\nEs un estándar.\nUn compromiso.\nUna responsabilidad.\n\nEn Epic Labs® lo hacemos como debe ser:\nestudios reales, dosis reales, ingredientes reales.\nNo promesas.\nResultados.\n\nSi vas a invertir en tu cuerpo,\nexige la verdad detrás de la etiqueta.\nLo que viene va a cambiar todo.",
+  "when": "2026-12-04T11:11:14",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g30856957781.jpg",
+  "origen": "g30856957781",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
