@@ -11299,5 +11299,23 @@
   "origen": "g20712420191",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g41872885781_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g41872885781.mp4"
+  ],
+  "caption": "Agrega estas 10 cosas a tu estilo de vida para un fisico definido 🔥🚲♥️",
+  "when": "2026-12-04T06:35:10",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g41872885781.jpg",
+  "origen": "g41872885781",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
