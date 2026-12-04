@@ -8627,5 +8627,23 @@
   "origen": "g16841116481",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g45761746961_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g45761746961.mp4"
+  ],
+  "caption": "Cúmplete todos los dias y verás… 👀",
+  "when": "2026-12-04T17:09:53",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g45761746961.jpg",
+  "origen": "g45761746961",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
