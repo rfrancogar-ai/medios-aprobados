@@ -11353,5 +11353,23 @@
   "origen": "t71960803902",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t70167288371_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t70167288371.mp4"
+  ],
+  "caption": "Pt.1 CBUM Thuper Thavage 🔥 . . . .\n\n¿Te había pasado? 👇",
+  "when": "2026-12-04T09:31:04",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t70167288371.jpg",
+  "origen": "t70167288371",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
