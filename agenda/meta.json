@@ -11173,5 +11173,23 @@
   "origen": "g54282044662",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g67732647471_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g67732647471.mp4"
+  ],
+  "caption": "@movewellnessmx\n¡Transforma tu espalda con este ejercicio! 💪🔥\n\n¿Quieres una espalda más grande y fuerte? Este ejercicio es la clave. 🤩 Te muestro cómo hacerlo correctamente para maximizar tus resultados y evitar lesiones. 🚀 \n\n\n🛒 Encuentra los mejores suplementos en mi tienda en línea. Link en mi perfil. 🌐\n\n¡No olvides guardar y compartir este reel para que todos tus amigos también se pongan mamados! 💥💯\n \n#FitnessExpert #EspaldaGrande #Entrenamiento #GymTips #ViralWorkout #FitnessGoals #SaludYBienestar",
+  "when": "2026-12-03T22:02:37",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g67732647471.jpg",
+  "origen": "g67732647471",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
