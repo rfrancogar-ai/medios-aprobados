@@ -11227,5 +11227,23 @@
   "origen": "g93271989952",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t93228372542_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t93228372542.mp4"
+  ],
+  "caption": "A que no sabias esto del Omega 3 😲\n\n¿Te había pasado? 👇",
+  "when": "2026-12-04T04:27:35",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t93228372542.jpg",
+  "origen": "t93228372542",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
