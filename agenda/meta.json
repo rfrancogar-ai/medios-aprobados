@@ -8609,5 +8609,23 @@
   "origen": "g04717129161",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g16841116481_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g16841116481.mp4"
+  ],
+  "caption": "y empecé a construir lo que siempre supe que era mi camino.\nEste año dejé de pensar en lo que “algún día” iba a hacer…\n\nNo fue un salto.\nFue una decisión:\ndejar de avanzar por inercia\ny empezar a crear con propósito.\n\nLa industria cambió demasiado rápido.\nY entre tanto ruido, una verdad quedó clara:\nla gente no necesita motivación; necesita ciencia que transforme su vida.\n\nPor eso nació Epic Labs®.\nNo como un negocio,\nsino como la evolución natural de todo lo que he aprendido,\nlo que he vivido\ny lo que sé que todavía falta por hacer.\n\nEstamos construyendo algo que no se vende con hype,\nsino con resultados.\nAlgo creado para quienes no buscan rendir más…\nsino evolucionar distinto.\n\nEsto apenas empieza.\nY si estás aquí, es porque ya formas parte del cambio.\n\nepiclabs.mx\n#EpicLabs #EpicProtocol #RendimientoÉpico",
+  "when": "2026-12-04T15:50:33",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g16841116481.jpg",
+  "origen": "g16841116481",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
