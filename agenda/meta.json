@@ -8555,5 +8555,23 @@
   "origen": "t70167288371",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t10713530931_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t10713530931.mp4"
+  ],
+  "caption": "Ese es el secreto de las comidas pre y post entreno 🤩… Saber manipula...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-04T11:09:42",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t10713530931.jpg",
+  "origen": "t10713530931",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
