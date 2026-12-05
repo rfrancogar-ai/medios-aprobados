@@ -8807,5 +8807,23 @@
   "origen": "g80595877281",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g80788854731_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g80788854731.mp4"
+  ],
+  "caption": "Que lo hagas por el simple hecho de qué te hace una mejor persona, todos los días\nSerá un camino difícil\n\nSobre todo por la longitud del mismo, debe saber que los resultados en el gimnasio, siendo lo más tardado en la vida, y que si te decepciones desde el principio, probablemente pasarás un mal rato\n\nPor eso vengo a decirte que lo hagas por salud que no importa cuánto tiempo pase, ella es importante que vayas y te demuestras a ti mismo que puedes estar ahí para ti \n\n\nQue lo hagas para darte vitalidad, calidad de vida, y que a los 80 años pueda seguir moviéndote como hoy \n\nEres responsable de conservar todas tus capacidades físicas, y también completamente capaz",
+  "when": "2026-12-05T05:42:51",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g80788854731.jpg",
+  "origen": "g80788854731",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
