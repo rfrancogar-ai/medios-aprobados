@@ -8663,5 +8663,23 @@
   "origen": "g04272124271",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t32844700222_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t32844700222.mp4"
+  ],
+  "caption": "El video MÁS esperado de proteínas 🔥\n\n¿Te había pasado? 👇",
+  "when": "2026-12-04T19:41:31",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t32844700222.jpg",
+  "origen": "t32844700222",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
