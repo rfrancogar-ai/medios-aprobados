@@ -9005,5 +9005,23 @@
   "origen": "t16783444535",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t50354147891_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t50354147891.mp4"
+  ],
+  "caption": "¿Suplemento de magnesio? 🧐 Se ha vuelto de vital importancia un adecu...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-05T17:40:51",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t50354147891.jpg",
+  "origen": "t50354147891",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
