@@ -8861,5 +8861,23 @@
   "origen": "t37423393341",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g27422767801_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g27422767801.mp4"
+  ],
+  "caption": "✨ Aprende cómo tomarlo correctamente y por cuánto tiempo para maximizar sus beneficios. 👇\n¿Sabías que el MAGNESIO es fundamental para tu salud? 💪\n\n\n🔹 Beneficios del magnesio:\n- Mejora la función muscular 🏋️\n- Regula el azúcar en sangre 🍭\n- Controla la presión arterial 💓\n\n🔹 Cómo tomarlo:\n1. Dosis diaria: 600-1000 mg, según tu edad y contexto.\n2. Cuándo: Antes de dormir para un sueño reparador 😴\n3. Dónde encontrarlo: En alimentos como espinacas, almendras y aguacates, o en suplementos de calidad.\n\n🔹 ¿Cuánto tiempo? TODA LA VIDA\nPara notar resultados, toma magnesio diariamente durante 2-3 meses. ¡La constancia es clave!\n\n¿Listo para sentirte mejor? 💥 Encuentra los mejores suplementos de magnesio en mi tienda en línea Getfit.mx ¡Enlace en mi perfil! 🔗✨\n\n#Magnesio #Salud #Bienestar #TipsSaludables #GetFit",
+  "when": "2026-12-05T08:20:56",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g27422767801.jpg",
+  "origen": "g27422767801",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
