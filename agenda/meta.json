@@ -8717,5 +8717,23 @@
   "origen": "g91811958981",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t79572359742_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t79572359742.mp4"
+  ],
+  "caption": "Un secreto para controlar tu diabetes 😎\n\n¿Te había pasado? 👇",
+  "when": "2026-12-04T23:20:19",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t79572359742.jpg",
+  "origen": "t79572359742",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
