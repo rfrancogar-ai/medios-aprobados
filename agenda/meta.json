@@ -8735,5 +8735,23 @@
   "origen": "t79572359742",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t22455503411_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t22455503411.mp4"
+  ],
+  "caption": "Pre entrenos CBUM 🇲🇽 @Get Fit Mexico . . . . ...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-05T00:40:49",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t22455503411.jpg",
+  "origen": "t22455503411",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
