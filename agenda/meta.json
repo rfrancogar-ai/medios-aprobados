@@ -8933,5 +8933,23 @@
   "origen": "g36562571551",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t94588930621_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t94588930621.mp4"
+  ],
+  "caption": "En esta ocasión te traigo una selección de pre entrenos con formulaci...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-05T13:01:35",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t94588930621.jpg",
+  "origen": "t94588930621",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
