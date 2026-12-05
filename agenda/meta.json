@@ -8915,5 +8915,23 @@
   "origen": "t84895429181",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t14612953651_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t14612953651.mp4"
+  ],
+  "caption": "La proteina de CBUM 💥🤯🧇 - getfit.mx\n\n¿Te había pasado? 👇",
+  "when": "2026-12-05T11:53:48",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t14612953651.jpg",
+  "origen": "t14612953651",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
