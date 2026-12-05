@@ -8645,5 +8645,23 @@
   "origen": "g45761746961",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g04272124271_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g04272124271.mp4"
+  ],
+  "caption": "Respuesta: Proteína de calidad, buena hidratación, consumo elevado de frutas y verduras, manejo del estres e higiene personal son mas principales areas a cuidar cuando habalmos de acné 👀",
+  "when": "2026-12-04T18:37:36",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g04272124271.jpg",
+  "origen": "g04272124271",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
