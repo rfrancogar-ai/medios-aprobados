@@ -8933,5 +8933,23 @@
   "origen": "t14612953651",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g36562571551_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g36562571551.mp4"
+  ],
+  "caption": "⚡ Gold Standard 100% Whey:\nNo todas las proteínas son iguales… y aquí te explico por qué.” 💥🥇\n\n\t•\tWhey aislado + concentrado\n\t•\t24 g proteína, 5.5 g BCAAs por scoop\n\t•\tExcelente calidad-precio\n\t•\tPerfecta para post-entreno, smoothies, uso diario\n\t•\tTop ventas mundial por una razón: cumple siempre\n\n⚡ Platinum HYDROwhey:\n\t•\t100% hidrolizado (predigerido)\n\t•\tAbsorción ultra rápida → recuperación exprés\n\t•\t+9 g BCAAs por scoop\n\t•\tCasi sin lactosa, menos inflamación\n\t•\tDiseñada para atletas que buscan pureza máxima y resultados al límite\n\n💣 La diferencia clave:\nGold = balance.\nHydro = velocidad + pureza premium.\n\nAmbas están respaldadas por ciencia, calidad certificada y millones de usuarios… la pregunta no es cuál es mejor, sino para qué nivel juegas tú.\n\n@optimumnutritionmx \n\n#GoldStandard #HydroWhey #OptimumNutrition #AminoEnergyON #SuplementaciónInteligente #NutriciónCientífica #Maximizate #FitnessConCerebro #DesbloqueaMásDeTi #publicidadpagada",
+  "when": "2026-12-05T11:57:34",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g36562571551.jpg",
+  "origen": "g36562571551",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
