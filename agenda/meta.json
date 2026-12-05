@@ -8951,5 +8951,23 @@
   "origen": "t94588930621",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g67244143451_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g67244143451.mp4"
+  ],
+  "caption": "En mi tienda en línea getfit.mx, encontrarás la mejor creatina del mercado, garantizando calidad y efectividad. 🌟\n🚀 Hoy te hablo de: ¡LA CREATINA! 💥\n\nLa creatina es perfecta para aumentar tu fuerza y potencia muscular, mejorando tu rendimiento en el gym. 🏋️‍♀️ Este suplemento, respaldado por la ciencia, es un must en tu rutina de entrenamiento y salud si buscas resultados\n\n\nSi quieres saber más, dale like y comparte este reel. ¡Y no olvides visitar el link en mi perfil para descubrir todas nuestras promociones! 💪 #Fitness #Creatina #Suplementos #GetFit #Entrenamiento",
+  "when": "2026-12-05T14:24:02",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g67244143451.jpg",
+  "origen": "g67244143451",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
