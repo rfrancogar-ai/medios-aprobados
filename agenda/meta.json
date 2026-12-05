@@ -8843,5 +8843,23 @@
   "origen": "t67725929021",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t37423393341_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t37423393341.mp4"
+  ],
+  "caption": "Magnesio citrato, link en mi perfil. Cual crees que sea el numero 2?...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-05T08:01:33",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t37423393341.jpg",
+  "origen": "t37423393341",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
