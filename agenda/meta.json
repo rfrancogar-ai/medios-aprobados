@@ -9401,5 +9401,23 @@
   "origen": "t76012485183",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g46060237822_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g46060237822.mp4"
+  ],
+  "caption": "¿Qué quieres ver en la próxima visita al gimnasio? 👇\nDel entrenamiento a los detalles que lo acompañan. 🥊\n\nBryan Ulises López, peleador profesional de MMA, conoce EPIC LABS® y prueba nuestros productos. Preparación, primer sorbo y una reacción que habla por sí sola.\n\nSeguimos construyendo EPIC cerca de quienes entrenan en serio.\n\n\n#SoyEpic #EPICLabs #BryanUlisesLopez #MMAMexico #MFL",
+  "when": "2026-12-06T16:21:59",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g46060237822.jpg",
+  "origen": "g46060237822",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
