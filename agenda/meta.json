@@ -9113,5 +9113,23 @@
   "origen": "t49457072692",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t81275906623_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t81275906623.mp4"
+  ],
+  "caption": "No te atasques de agua 😱\n\n¿Te había pasado? 👇",
+  "when": "2026-12-06T00:21:49",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t81275906623.jpg",
+  "origen": "t81275906623",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
