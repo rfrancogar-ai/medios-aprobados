@@ -9419,5 +9419,23 @@
   "origen": "g46060237822",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t20036467251_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t20036467251.mp4"
+  ],
+  "caption": "Mejora tu digestion y absorcion para aprovechar más tus nutrientes 🥩 ...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-06T17:21:27",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t20036467251.jpg",
+  "origen": "t20036467251",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
