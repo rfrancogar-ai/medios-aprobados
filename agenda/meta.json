@@ -9149,5 +9149,23 @@
   "origen": "g43273248573",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t24626516541_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t24626516541.mp4"
+  ],
+  "caption": "No te dejes engañar 👀\n\n¿Te había pasado? 👇",
+  "when": "2026-12-06T02:34:16",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t24626516541.jpg",
+  "origen": "t24626516541",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
