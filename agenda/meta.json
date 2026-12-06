@@ -9257,5 +9257,23 @@
   "origen": "g54282044663",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g03589954351_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g03589954351.mp4"
+  ],
+  "caption": "Necesitas avanzar no importa que, no dejes el miedo atrás, deja que te acompañe 😈🫵",
+  "when": "2026-12-06T09:12:29",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g03589954351.jpg",
+  "origen": "g03589954351",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
