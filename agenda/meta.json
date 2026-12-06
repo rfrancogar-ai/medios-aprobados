@@ -9023,5 +9023,23 @@
   "origen": "t50354147891",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g22600162841_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g22600162841.mp4"
+  ],
+  "caption": "De la tormenta nace la fuerza.\nEl inicio de algo Épico…\n\nDespués de pasar momentos difíciles en mi vida hace un par de años tuve que tomar decisiones importantes que me llevaron a donde estoy el día de hoy\n\nCompleta dedicación y compromiso con el fitness, mis pacientes y la familia que he crecido en mis redes sociales para ayudar a la mayor cantidad de personas que me sea posible me ha permitido crecer, conectar y generar experiencia de más de 11 años en la industria como consumidor y también dueño de negocio \n\nCon un gran esfuerzo estoy orgulloso de poder contarte paso a paso algo que desde el corazón viene a cambiar por completo el fitness \n\nNo es para todos, pero es para esos pocos que buscan algo diferente, algo mejor… algo épico\n\nLos veo en el siguiente nivel, familia (1/30)",
+  "when": "2026-12-05T19:04:01",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g22600162841.jpg",
+  "origen": "g22600162841",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
