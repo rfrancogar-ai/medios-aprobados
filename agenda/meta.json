@@ -9095,5 +9095,23 @@
   "origen": "g75921554603",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t49457072692_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t49457072692.mp4"
+  ],
+  "caption": "Sabias que la miel de abeja no solo es azucar? 😱 Antioxidantes, vitam...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-06T00:01:09",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t49457072692.jpg",
+  "origen": "t49457072692",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
