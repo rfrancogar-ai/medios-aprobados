@@ -9455,5 +9455,23 @@
   "origen": "g10376890041",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t89366510131_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t89366510131.mp4"
+  ],
+  "caption": "Master hack proteina 🫡🤑\n\n¿Te había pasado? 👇",
+  "when": "2026-12-07T15:24:23",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t89366510131.jpg",
+  "origen": "t89366510131",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
