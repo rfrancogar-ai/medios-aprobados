@@ -3597,5 +3597,11 @@
   "final": 1,
   "error": "vencido sin publicar",
   "ts": "2026-12-07T07:26:21.313213"
+ },
+ "t32844700223_trial": {
+  "ok": 1,
+  "ext": "18080154857603995",
+  "ts": "2026-12-07T08:01:36-06:00",
+  "nota": "ya estaba en Instagram (no se duplicó)"
  }
 }
