@@ -9203,5 +9203,23 @@
   "origen": "t65739113022",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g48669811861_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g48669811861.mp4"
+  ],
+  "caption": "Hoy lo probamos… y la energía en el aire era distinta.\nA veces, un solo detalle cambia por completo la forma en la que entrenas.\nNo puedo decir todavía qué es, pero sí puedo decirte esto:\nlo que pasó en este entrenamiento fue solo una probadita de lo que viene.\n\nFuerza. Risa. Intensidad.\nCuando juntas la ciencia con las ganas de romper tus propios límites… pasan cosas como esta.\n\nY en menos de 60 días, vas a entender por qué este momento fue tan importante.\n\n#RendimientoMáximo #TrainingDay #NextLevel #Performance #SinLímites #MaximizeEverything #FOMO",
+  "when": "2026-12-07T01:18:02",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g48669811861.jpg",
+  "origen": "g48669811861",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
