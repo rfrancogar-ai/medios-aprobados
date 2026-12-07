@@ -9311,5 +9311,23 @@
   "origen": "g80595877282",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t62720729652_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t62720729652.mp4"
+  ],
+  "caption": "No te compliques 🥱\n\n¿Te había pasado? 👇",
+  "when": "2026-12-07T07:43:10",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t62720729652.jpg",
+  "origen": "t62720729652",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
