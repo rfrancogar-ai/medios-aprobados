@@ -9473,5 +9473,23 @@
   "origen": "t89366510131",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g60406874661_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g60406874661.mp4"
+  ],
+  "caption": "Familia ha costado más que dinero. Entender que lo que necesitan las personas no es que les vendas si o que les ayudes\nEs tan complicado ser transparente? \n\n\nEntender también que no todos los productos son para todos los clientes y en la medida en la que sepas escuchar a tu audiencia podrás entender lo que en realidad necesitan \n\nYo tengo la fortuna de estar rodeado de lo que me gusta, el fitness, los suplementos, el gimnasio y la comida. \n\nSoy mi público objetivo!! El wey que consume suplementos desde los 14 años buscando maneras de mejorar cada vez más no solo física sino mentalmente y se que para eso no existe nada bien diseñado… aún \n\nGenuinamente puedo, no solo entender tu proceso psiconutricional y metabólico, sino ayudarte a mejorarlo de manera permanente y significativa \n \nBueno nos vemos mañana gracias siempre por tu apoyo te quiero mucho y te mando saludos",
+  "when": "2026-12-07T16:36:45",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g60406874661.jpg",
+  "origen": "g60406874661",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
