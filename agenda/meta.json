@@ -9401,5 +9401,23 @@
   "origen": "g30856957782",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t84895429182_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t84895429182.mp4"
+  ],
+  "caption": "El krill es de lo mas novedoso en suplementación 🌎‼️\n\n¿Te había pasado? 👇",
+  "when": "2026-12-07T13:24:21",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t84895429182.jpg",
+  "origen": "t84895429182",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
