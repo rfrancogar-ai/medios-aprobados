@@ -3591,5 +3591,11 @@
   "final": 1,
   "error": "vencido sin publicar",
   "ts": "2026-12-07T06:26:01.219255"
+ },
+ "g73150230631_trial": {
+  "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-12-07T07:26:21.313213"
  }
 }
