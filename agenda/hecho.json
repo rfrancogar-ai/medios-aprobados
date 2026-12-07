@@ -3537,5 +3537,11 @@
   "ext": "17884034658553397",
   "ts": "2026-12-06T22:27:56-06:00",
   "nota": "ya estaba en Instagram (no se duplicó)"
+ },
+ "g04061576041_trial": {
+  "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-12-06T23:43:25.331431"
  }
 }
