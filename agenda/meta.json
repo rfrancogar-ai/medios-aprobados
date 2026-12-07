@@ -9437,5 +9437,23 @@
   "origen": "g48264697761",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g10376890041_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g10376890041.mp4"
+  ],
+  "caption": "✅ La bola de tu pie (abajo del dedo gordo) es tu mayor soporte\nY el regreso es muy, muy importante. ¿Por qué?\n\nPorque ahí tienes tendones y ligamentos muy fuertes: tienes que permitir que se estire por completo la pantorrilla y quedarte un segundo abajo para transferirle realmente la fuerza al músculo.\n\n✅ Contrae lo más arriba que puedas\n✅ La bajada siempre es lenta: 2, 3 segunditos estirando\n✅ Reps: 6 a 8 pesadas y 12 a 20 un poquito más ligeras\n\nDale variedad.\n\n👉 Guárdalo para tu próximo día de pierna y mándaselo a tu compa de gym.\n\n#pantorrillas #gym #entrenamiento #hipertrofia #pierna",
+  "when": "2026-12-07T14:35:11",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g10376890041.jpg",
+  "origen": "g10376890041",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
