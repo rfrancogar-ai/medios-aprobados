@@ -9419,5 +9419,23 @@
   "origen": "t84895429182",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g48264697761_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g48264697761.mp4"
+  ],
+  "caption": "Más de 2–3 horas solo eleva tu cortisol, aplaza resultados y te acostumbra a prolongar el esfuerzo en vez de subir la intensidad.\nNo tienes nada que hacer 2 horas en el gimnasio.\n\nTampoco es necesario entrenar 5 veces a la semana. El entrenamiento de fuerza debería durar máximo 45 a 55 minutos. Si llegas a la hora o hora y media es porque metiste cardio después.\n\n\nAcorta el entrenamiento (no solo los descansos), no hagas más volumen del prescrito y revisa si ese volumen es el que realmente necesitas.\n\nFamilia: nada que hacer 2 horas en el gym. Con todo y cardio. Les mando saludos.\n\n#gym #entrenamiento #fuerza #fitness #nutricion",
+  "when": "2026-12-07T14:05:46",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g48264697761.jpg",
+  "origen": "g48264697761",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
