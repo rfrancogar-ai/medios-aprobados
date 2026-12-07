@@ -9221,5 +9221,23 @@
   "origen": "g48669811861",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t95881894452_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t95881894452.mp4"
+  ],
+  "caption": "Llevo tiempo queriendo hacer la reseña de este pre entreno 🥳 La razón...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-07T02:03:47",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t95881894452.jpg",
+  "origen": "t95881894452",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
