@@ -9347,5 +9347,23 @@
   "origen": "g64591352181",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t67733434931_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t67733434931.mp4"
+  ],
+  "caption": "Dudas en los comentarios, link en mi perfil 😎\n\n¿Te había pasado? 👇",
+  "when": "2026-12-07T12:14:30",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t67733434931.jpg",
+  "origen": "t67733434931",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
