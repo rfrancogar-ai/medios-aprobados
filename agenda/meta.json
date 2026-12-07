@@ -9455,5 +9455,23 @@
   "origen": "t80686400062",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g73150230631_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g73150230631.mp4"
+  ],
+  "caption": "Como experto en ciencias te lo digo:\n¿Amino Energy si hace algo? 💥\n\n✅ Cafeína natural = +energía, +foco, +rendimiento (estudios: +11% en performance)\n✅ Beta-alanina = más repeticiones, más intensidad, menos fatiga\n✅ Taurina = +resistencia, +hidratación, +potencia\n✅ BCAAs = protegen tu músculo, retrasan el cansancio\n✅ Glutamina = recupera + rápido, cuida tu sistema inmune e intestino \n\n👉 Lo uso como:\n⚡ Preentreno: energía limpia, listo para romperla\n💪 Intraentreno: sostengo potencia, menos dolor\n🔥 Diario: foco mental, sin azúcares ni crashes\n\nLo mejor: funciona porque tiene respaldo científico, no humo de marketing. Claro es algo ligero pensado en darte un empujón de energía para tu día \n\nNo importa si eres atleta, gymrat, ciclista o solo quieres rendir más en el día:\n💡 Esto desbloquea más de ti.\n\n#AminoEnergyON #OptimumNutrition #SuplementaciónInteligente #NutriciónCientífica #publicidadpagada #Maximizate #FitnessConCerebro #DesbloqueaMásDeTi",
+  "when": "2026-12-06T19:23:11",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g73150230631.jpg",
+  "origen": "g73150230631",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
