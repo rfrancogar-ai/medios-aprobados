@@ -9239,5 +9239,23 @@
   "origen": "t95881894452",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g18057247151_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g18057247151.mp4"
+  ],
+  "caption": "Es muy difícil calcularlo, porque a veces la barra se va moviendo lento. Por eso tomo los segundos en consideración.\nSi la repetición hacia arriba dura más de dos segundos con un peso muy desafiante, hay que sacar al personaje. Siempre, siempre, siempre.\n\n¿Por qué? En el excéntrico somos más fuertes y para bajar algo podemos frenar más fácil. Pero cuando estamos tratando de subirlo y ya no hay movimiento, ya te pausaste.\n\n\nMándaselo a tu compa de entrenamiento 🤝\n\n#gym #fuerza #pressbanca #entrenamiento #spotter",
+  "when": "2026-12-07T03:12:41",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g18057247151.jpg",
+  "origen": "g18057247151",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
