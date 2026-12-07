@@ -9149,5 +9149,23 @@
   "origen": "t32844700223",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t37994283582_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t37994283582.mp4"
+  ],
+  "caption": "Para que te pongas mamade y saludable 😉\n\n¿Te había pasado? 👇",
+  "when": "2026-12-06T23:55:36",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t37994283582.jpg",
+  "origen": "t37994283582",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
