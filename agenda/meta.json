@@ -9329,5 +9329,23 @@
   "origen": "t37423393342",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g64591352181_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g64591352181.mp4"
+  ],
+  "caption": "No lo dudes ni un segundo ☝️\nInvierte dinero, energía y tiempo en tus proyectos personales❤️‍🔥",
+  "when": "2026-12-07T12:10:59",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g64591352181.jpg",
+  "origen": "g64591352181",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
