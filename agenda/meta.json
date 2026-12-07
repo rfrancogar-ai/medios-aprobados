@@ -9365,5 +9365,23 @@
   "origen": "t67733434931",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t94305088061_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t94305088061.mp4"
+  ],
+  "caption": "Tip creatina 💧\n\n¿Te había pasado? 👇",
+  "when": "2026-12-07T12:16:19",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t94305088061.jpg",
+  "origen": "t94305088061",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
