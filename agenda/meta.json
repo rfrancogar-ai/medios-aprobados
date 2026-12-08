@@ -7035,5 +7035,23 @@
   "origen": "t69472310321",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t54618882611_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t54618882611.mp4"
+  ],
+  "caption": "¿Cómo tomar creatina? 😱\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T00:33:10",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t54618882611.jpg",
+  "origen": "t54618882611",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
