@@ -7431,5 +7431,23 @@
   "origen": "t76012485184",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g34819548041_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g34819548041.mp4"
+  ],
+  "caption": "Y las piernas: las retraigo un poquito, donde siento solidez para empujar. Uno, dos, y empujo desde mis piernas y el abdomen.\nLa fuerza es de transferencia.\n\nNo me gusta dejarme caer justo en medio. Yo mido con la costura del dedo y lo pongo donde empieza lo rugoso de la barra: es lo que me acomoda sin ser un agarre muy cerrado.\n\n\nGuárdalo para tu próximo día de pecho.\n\n#pressbanca #tecnica #gym #fuerza",
+  "when": "2026-12-08T15:39:40",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g34819548041.jpg",
+  "origen": "g34819548041",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
