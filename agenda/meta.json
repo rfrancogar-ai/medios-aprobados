@@ -7143,5 +7143,23 @@
   "origen": "g16841116482",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t38929195591_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t38929195591.mp4"
+  ],
+  "caption": "Respuesta a @Alexander zinc va con comida siempre salu2\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T03:32:20",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t38929195591.jpg",
+  "origen": "t38929195591",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
