@@ -7197,5 +7197,23 @@
   "origen": "g60949884234",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g07423947411_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g07423947411.mp4"
+  ],
+  "caption": "Guárdalo para tu próximo entrenamiento.\nNo hagas seis, haz veinte repeticiones\n\nEl control es lo más importante en este ejercicio, el control y el volumen de repeticiones. No hagas seis, no hagas ocho, haz quince, haz veinte repeticiones.\n\n.\n#hipertrofia #gym #musculo",
+  "when": "2026-12-08T17:38:01",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g07423947411.jpg",
+  "origen": "g07423947411",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
