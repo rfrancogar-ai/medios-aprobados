@@ -7395,5 +7395,23 @@
   "origen": "t71960803904",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g09893108713_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g09893108713.mp4"
+  ],
+  "caption": "Va justo debajo de la última costilla, donde se genera la mayor transferencia de fuerza entre el core y la columna.\n🎯 La faja NO se usa para “verte más fuerte”.\nSe usa para proteger tu zona media y optimizar la presión intraabdominal.\n\nY no, no va en la cintura ni sobre el ombligo.\n\n🧠 Estudios recientes en biomecánica (2021-2024) confirman que:\n\t•\tColocar la faja demasiado abajo disminuye la activación del transverso abdominal.\n\t•\tAjustarla en el punto correcto mejora la estabilidad lumbopélvica y el rendimiento en sentadillas y peso muerto.\n\t•\tNo sustituye al core: lo potencia si se usa bien.\n\n💬 Usarla mal puede restarte fuerza.\nUsarla bien puede salvarte la espalda.\n\n#EntrenamientoInteligente #BiomecánicaAplicada #CienciasDelDeporte #FajaCorrecta #RendimientoHumano #RobertoFranco",
+  "when": "2026-12-08T15:00:42",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g09893108713.jpg",
+  "origen": "g09893108713",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
