@@ -7017,5 +7017,23 @@
   "origen": "g22600162842",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t69472310321_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t69472310321.mp4"
+  ],
+  "caption": "Ya sabes que mi tienda es tu casa ❤️🤌\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T00:12:43",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t69472310321.jpg",
+  "origen": "t69472310321",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
