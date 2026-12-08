@@ -7269,5 +7269,23 @@
   "origen": "t93228372544",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t03466457651_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t03466457651.mp4"
+  ],
+  "caption": "Imagina empezar el día con el sabor de un pastel de cumpleaños 🎂… Ah...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T10:35:07",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t03466457651.jpg",
+  "origen": "t03466457651",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
