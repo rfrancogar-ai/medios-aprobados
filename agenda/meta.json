@@ -7287,5 +7287,23 @@
   "origen": "t03466457651",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g17381727331_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g17381727331.mp4"
+  ],
+  "caption": "Son el resultado de microinflamación por daño muscular, no de crecimiento o progreso real.\nLas agujetas no significan que entrenaste bien 👇 \n\n\nDe hecho, conforme tu cuerpo se adapta, las sentirás menos… y eso es exactamente lo que debe pasar. \n\nDeja de buscar el dolor como señal de éxito y empieza a medir lo que realmente importa: tu rendimiento. 📊",
+  "when": "2026-12-08T11:18:44",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g17381727331.jpg",
+  "origen": "g17381727331",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
