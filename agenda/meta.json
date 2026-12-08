@@ -9527,5 +9527,23 @@
   "origen": "g83795763254",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t76591034931_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t76591034931.mp4"
+  ],
+  "caption": "Respuesta a @Juls Espero quede más claro 🧂#fyp\n\n¿Te había pasado? 👇",
+  "when": "2026-12-07T19:34:58",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t76591034931.jpg",
+  "origen": "t76591034931",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
