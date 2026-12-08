@@ -7071,5 +7071,23 @@
   "origen": "g67273204641",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t66816258621_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t66816258621.mp4"
+  ],
+  "caption": "Ya los estás tomando? 👁\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T01:47:28",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t66816258621.jpg",
+  "origen": "t66816258621",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
