@@ -7377,5 +7377,23 @@
   "origen": "t10602150464",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t71960803904_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t71960803904.mp4"
+  ],
+  "caption": "Así te empedas sin vomitar y te da menos cruda 🍷🤣\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T14:26:55",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t71960803904.jpg",
+  "origen": "t71960803904",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
