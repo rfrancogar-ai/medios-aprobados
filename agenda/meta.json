@@ -7089,5 +7089,23 @@
   "origen": "t66816258621",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g43273248574_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g43273248574.mp4"
+  ],
+  "caption": "Mi aniversario 11\n\nNo siempre consumí calidad ni selección premium basada en ciencia. Muchas veces era lo que había o para lo que tenía. Engañado por muchas marcas a lo largo de mis años deportivos decidí tomar acción estudiando y ofreciendo SOLO lo mejor del mercado.\n\nTambién ya pasé por todas las etapas del gymbro y del atleta. Selección Jalisco en natación, Karate y basquetbol. Probando MMA, bici de todo tipo, patines y patinetas. 11 años de gimnasio tratando de construir cada onza de masa muscular extra que pudiera\n\nPara eso busqué hasta el cansancio los mejores ejercicios, suplementos, dietas y modas!\n\nCaí como todos lo hemos hecho en el MARKETING de las empresas de suplementos que no están dispuestas a entregarte algo de provecho \n\nHoy te ofrezco un lugar seguro, que te dará el poder que necesitas para tomar decisiones informadas acerca de lo que consumes y te unas a una comunidad de miles de personas que están buscando lo mejor para su rendimiento deportivo y personal \n\nEsto no es una simple declaración, es el inicio de la revolución, de algo ÈPICO",
+  "when": "2026-12-08T02:16:12",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g43273248574.jpg",
+  "origen": "g43273248574",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
