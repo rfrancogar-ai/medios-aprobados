@@ -7233,5 +7233,23 @@
   "origen": "t81275906624",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g73802223641_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g73802223641.mp4"
+  ],
+  "caption": "Cada vez que estudio, no lo hago por un título.\nDía 1: NASM – Porque ser bueno no es suficiente.\nLo hago por las personas que confían en mí.\nPor cada paciente, cada atleta, cada vida que he tocado o voy a tocar.\n\nLa ciencia avanza, y yo con ella.\nEsto no es un curso más, es otro paso en mi misión de profesionalizar el fitness y la salud en Latinoamérica.\n\nGracias por acompañarme desde el día uno.\nNos vemos en la cima.\n\n#NASM #FitnessConCiencia #EntrenadorProfesional #AprenderParaTransformar #RendimientoHumano #SiempreEstudiando #NASMCPT #Maximizate #FitnessInteligente #MovimientoConPropósito",
+  "when": "2026-12-08T08:16:46",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g73802223641.jpg",
+  "origen": "g73802223641",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
