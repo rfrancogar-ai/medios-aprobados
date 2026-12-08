@@ -7197,5 +7197,23 @@
   "origen": "g60949884234",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t36267051574_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t36267051574.mp4"
+  ],
+  "caption": "Siempre lee tus etiquetas 😱\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T06:53:55",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t36267051574.jpg",
+  "origen": "t36267051574",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
