@@ -7323,5 +7323,23 @@
   "origen": "t92935344694",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g64770149214_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g64770149214.mp4"
+  ],
+  "caption": "✅ estiramiento\nDía de aprendizaje entrenando con mi bro Rito 🏋️‍♂️🔥\nDe esos entrenos donde no solo vas a darle, sino a absorber conocimiento y también aportar lo tuyo.\n\nNos enfocamos full en lo que muchas veces la gente salta:\n✅ preparación\n✅ calentamiento\n\nEl cuerpo no solo necesita fuerza, necesita respeto.\nCada detalle antes de entrenar marca la diferencia cuando quieres progresar, prevenir lesiones y sacar tu mejor versión.\n\nGracias, Rito, por compartir tanto y por dejarme también sumar al proceso.\nAsí es como se crece: juntándote con gente que te reta, te enseña y te impulsa.\n\n#EntrenamientoInteligente #AprenderYCompartir #Preparación #Estiramiento #Calentamiento #Culturismo #FitnessConCerebro #SiempreSumando #MejorVersión",
+  "when": "2026-12-08T12:59:03",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g64770149214.jpg",
+  "origen": "g64770149214",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
