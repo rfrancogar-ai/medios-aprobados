@@ -7665,5 +7665,23 @@
   "origen": "t68081594951",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g58865338411_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g58865338411.mp4"
+  ],
+  "caption": "Ciencia + brutalidad = ?\nBienvenido al lado Épico\n",
+  "when": "2026-12-09T11:08:10",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g58865338411.jpg",
+  "origen": "g58865338411",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
