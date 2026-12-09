@@ -7377,5 +7377,23 @@
   "origen": "t42086965841",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g54354937461_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g54354937461.mp4"
+  ],
+  "caption": "Sígueme para más ciencia aplicada.\nParece de espalda, pero es de glúteo\n\nEl ejercicio que parece de pierna o de espalda pero en realidad es de glúteo: espalda curva, empujas la cadera hacia adelante apretando los glúteos.\n\n.\n#gym #entrenamiento #fitness",
+  "when": "2026-12-08T23:50:59",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g54354937461.jpg",
+  "origen": "g54354937461",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
