@@ -7233,5 +7233,23 @@
   "origen": "t12357184051",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g40635323811_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g40635323811.mp4"
+  ],
+  "caption": "Llega un punto donde solo hay dos caminos:\nA veces, pensar demasiado es la forma más elegante de sabotearte.\n\nseguir soñando…\no construir lo que soñabas.\n\nYo me tardé años.\nAños en entender que nadie iba a hacerlo por mí.\n\nDetrás de Epic hay insomnio, fórmulas rotas, fracasos, pruebas que dolieron más que el gimnasio.\n\nHubo momentos en los que dudé.\nPero nunca detuve el proceso.\n\nY hoy, todo ese caos… tiene nombre.\n\nEPIC LABS®\n\nNo es una marca.\nEs todo lo que tuve que convertirme para crearla.\n\nSi estás aquí, es porque también sentiste eso.\n\nBienvenido al siguiente nivel.\n\n#EpicLabs\n#RendimientoÉpico\n#EpicProtocol",
+  "when": "2026-12-08T18:30:06",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g40635323811.jpg",
+  "origen": "g40635323811",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
