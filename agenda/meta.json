@@ -7611,5 +7611,23 @@
   "origen": "g80595877285",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g56729235212_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g56729235212.mp4"
+  ],
+  "caption": "Y el día que te quedas abajo y te ayudan a levantarla, te das cuenta de que no era lo peor que te podía pasar.\nPonerse abajo de una barra de 100 kilos da miedo. Y hay que ser transparentes.\n\nNo sabes cómo te va a ir… hasta que llega alguien, te dice \"aquí estamos, para eso estamos\" y te empuja.\n\n\nEtiqueta a tu compa de gym.\n\n#gym #mentalidad #pressbanca #entrenamiento",
+  "when": "2026-12-09T10:12:36",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g56729235212.jpg",
+  "origen": "g56729235212",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
