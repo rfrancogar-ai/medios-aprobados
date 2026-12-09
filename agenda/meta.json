@@ -7521,5 +7521,23 @@
   "origen": "t81611706931",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t96009423411_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t96009423411.mp4"
+  ],
+  "caption": "Ashwaghanda en mujeres ⚠️‼️#beneficiosashwagandha ...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T04:00:31",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t96009423411.jpg",
+  "origen": "t96009423411",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
