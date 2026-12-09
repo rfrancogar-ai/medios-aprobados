@@ -7431,5 +7431,23 @@
   "origen": "g79307723841",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t38006254261_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t38006254261.mp4"
+  ],
+  "caption": "HOTSALE LIVE SHOPPING 🚨\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T00:32:03",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t38006254261.jpg",
+  "origen": "t38006254261",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
