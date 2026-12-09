@@ -7557,5 +7557,23 @@
   "origen": "t25013373501",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g63425091261_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g63425091261.mp4"
+  ],
+  "caption": "✅ Una pierna y luego la otra\nEsto le va a dar mucho tamaño a tu pierna.\n\nEn la máquina de femoral lo hacemos UNILATERAL, porque luego estas máquinas se enchuecan del brazo. Siempre fíjate que los ejes estén bien; si no, vas a terminar haciendo más fuerza en una pierna que en otra.\n\n✅ Deja que estire por completo\n✅ Arriba, jalón fuerte hacia abajo\n✅ No te subestimes: sube el peso y dale volumen de repeticiones\n\nGuárdalo para tu próximo día de pierna y mándaselo al compa que siempre lo hace con las dos.\n\n#entrenamiento #pierna #isquiosurales #gym #hipertrofia",
+  "when": "2026-12-09T05:27:14",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g63425091261.jpg",
+  "origen": "g63425091261",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
