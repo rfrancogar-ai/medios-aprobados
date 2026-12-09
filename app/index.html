@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0f0f12">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Motor">
@@ -107,11 +107,66 @@ h1{background:linear-gradient(90deg,var(--ink),var(--acc));-webkit-background-cl
 .dt{width:8px;height:8px;border-radius:50%}.dt.reel{background:var(--reel)}.dt.post{background:var(--post)}.dt.falta{background:transparent;border:1.5px solid var(--reel)}.dt.ok{box-shadow:0 0 0 2px var(--okbg)}
 .cd .tr{font-size:9px;color:var(--mut);font-weight:700}
 .ley{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin:10px 2px 0}.ley span{display:inline-flex;align-items:center;gap:5px}
-.seg{display:flex;background:var(--soft);border-radius:12px;padding:3px;margin:0 0 12px}.seg button{flex:1;border:0;background:none;padding:8px;border-radius:10px;font-weight:700;color:var(--mut);font-size:14px}.seg button.on{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+.segc{display:flex;background:var(--soft);border-radius:14px;padding:4px;margin:0 0 14px}.segc button{flex:1;border:0;background:none;min-height:40px;border-radius:11px;font-weight:700;color:var(--mut);font-size:14px;transition:background .2s,color .2s}.segc button.on{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
 .garan{display:inline-flex;gap:6px;align-items:center;background:var(--okbg);color:var(--ok);border-radius:8px;padding:3px 9px;font-size:12px;font-weight:800}
+/* ============ 8-dic · DISEÑO v2: premium, espaciado, animado, accesible ============ */
+:root{--bg:#f7f5f0;--card:#fff;--ink:#121214;--mut:#6a6871;--line:rgba(20,18,12,.08);--soft:#f0ede6;--acc:#a8790f;--acc2:#fbf1d6;
+ --gold:linear-gradient(135deg,#f6de96 0%,#d9ad4f 45%,#b0802a 100%);--nav:rgba(247,245,240,.72);--r:22px;--ease:cubic-bezier(.2,.8,.2,1);
+ --sh:0 1px 1px rgba(0,0,0,.03),0 6px 18px rgba(20,16,8,.06),0 18px 48px rgba(20,16,8,.05)}
+@media (prefers-color-scheme:dark){:root{--bg:#09090b;--card:#131316;--ink:#f4f2ee;--mut:#9d9ba5;--line:rgba(255,255,255,.07);--soft:#1c1c20;--acc:#e3bd62;--acc2:#2a2214;
+ --nav:rgba(14,14,17,.66);--sh:0 1px 0 rgba(255,255,255,.04) inset,0 12px 36px rgba(0,0,0,.45)}}
+html,body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{background:radial-gradient(120% 60% at 50% -10%,var(--acc2),transparent 60%),var(--bg);background-attachment:fixed;min-height:100vh}
+header{padding:calc(env(safe-area-inset-top) + 14px) 22px 12px;background:var(--nav);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+h1{font:800 28px/1.1 -apple-system,"SF Pro Display",sans-serif;letter-spacing:-.03em;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+#status{font-weight:600}
+main{padding:10px 20px calc(118px + env(safe-area-inset-bottom));max-width:760px}
+h2{font-size:12px;letter-spacing:.12em;margin:30px 6px 12px;display:flex;align-items:center;gap:8px}
+h2:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+h3{font:700 18px/1.3 -apple-system,"SF Pro Display",sans-serif;letter-spacing:-.01em}
+.card,.kpi{border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:0 0 14px;box-shadow:var(--sh);background:linear-gradient(180deg,rgba(255,255,255,.02),transparent 40%),var(--card)}
+.hero{background:radial-gradient(140% 120% at 0% 0%,var(--acc2) 0%,var(--card) 62%);border-color:color-mix(in srgb,var(--acc) 22%,var(--line))}
+.big{font:800 40px/1.05 -apple-system,"SF Pro Display",sans-serif;letter-spacing:-.03em}
+.btn{min-height:48px;border-radius:16px;font-weight:700;letter-spacing:-.01em;background:var(--ink);color:var(--bg);transition:transform .12s var(--ease),filter .2s}
+.btn.go,.hero .btn:not(.ghost):not(.no){background:var(--gold);color:#1b1305}
+.btn.ghost{background:var(--soft);color:var(--ink);box-shadow:none}.btn.sm{min-height:40px;border-radius:12px}
+.btn:active{transform:scale(.96)}.btn:hover{filter:brightness(1.05)}
+.chip{min-height:38px;padding:7px 14px}.tag{border-radius:8px;padding:3px 9px}
+.why{background:var(--soft);border-radius:14px;padding:12px 14px}
+.item{padding:12px 0}.ico{border-radius:12px}
+.kpi .n{font:800 26px/1.1 -apple-system,"SF Pro Display",sans-serif}
+.thumb{border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+video{border-radius:18px}
+/* barra inferior flotante tipo cápsula */
+nav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));border:1px solid var(--line);border-radius:26px;padding:6px;background:var(--nav);backdrop-filter:saturate(180%) blur(22px);-webkit-backdrop-filter:saturate(180%) blur(22px);box-shadow:0 10px 40px rgba(0,0,0,.25);max-width:560px;margin:0 auto}
+nav button{min-height:52px;border-radius:20px;font-size:10.5px;font-weight:600;transition:color .2s,background .25s var(--ease)}
+nav button.on{background:var(--acc2);color:var(--acc)}nav button.on svg{transform:translateY(-1px) scale(1.06)}nav svg{transition:transform .25s var(--ease);width:23px;height:23px}
+#toast{bottom:calc(96px + env(safe-area-inset-bottom));border-radius:16px;box-shadow:var(--sh)}
+/* animaciones de entrada (escalonadas) */
+@keyframes rise{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+section.on>*{animation:rise .5s var(--ease) both}
+section.on>*:nth-child(2){animation-delay:.04s}section.on>*:nth-child(3){animation-delay:.08s}section.on>*:nth-child(4){animation-delay:.12s}
+section.on>*:nth-child(5){animation-delay:.16s}section.on>*:nth-child(n+6){animation-delay:.2s}
+.cd{transition:transform .15s var(--ease),background .2s}.cd:active{transform:scale(.92)}
+/* accesibilidad */
+:focus-visible{outline:2.5px solid var(--acc);outline-offset:3px;border-radius:10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/* TELÓN de entrada */
+#telon{position:fixed;inset:0;z-index:100;pointer-events:none}
+#telon .p{position:absolute;top:0;bottom:0;width:50.5%;background:radial-gradient(140% 90% at 50% 40%,#1d1710 0%,#09090b 70%);transition:transform 1s cubic-bezier(.77,0,.18,1)}
+#telon .p.l{left:0;box-shadow:inset -1px 0 0 rgba(227,189,98,.35)}#telon .p.r{right:0;box-shadow:inset 1px 0 0 rgba(227,189,98,.35)}
+#telon .logo{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .45s,transform .6s var(--ease)}
+#telon .logo svg{width:116px;height:116px;filter:drop-shadow(0 8px 30px rgba(227,189,98,.35))}
+#telon .logo b{font:800 15px -apple-system,sans-serif;letter-spacing:.42em;color:#e3bd62;padding-left:.42em}
+#telon .logo small{font:500 12px -apple-system,sans-serif;letter-spacing:.2em;color:#8f8a7e;text-transform:uppercase}
+#telon .aguja{transform-origin:60px 60px;animation:aguja 1.1s cubic-bezier(.3,1.4,.4,1) both}
+@keyframes aguja{from{transform:rotate(-200deg)}to{transform:rotate(0)}}
+#telon.abre .p.l{transform:translateX(-101%)}#telon.abre .p.r{transform:translateX(101%)}#telon.abre .logo{opacity:0;transform:scale(1.08)}
 </style>
 </head>
 <body>
+<div id="telon" aria-hidden="true"><div class="p l"></div><div class="p r"></div><div class="logo"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6de96"/><stop offset=".5" stop-color="#d9ad4f"/><stop offset="1" stop-color="#b0802a"/></linearGradient></defs><path d="M27 93A46 46 0 1 1 93 93" fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/><g class="aguja"><line x1="60" y1="60" x2="92" y2="50" stroke="url(#g)" stroke-width="5" stroke-linecap="round"/></g><circle cx="60" cy="60" r="7" fill="url(#g)"/><text x="60" y="92" text-anchor="middle" font-family="Helvetica Neue,Arial" font-weight="800" font-size="22" fill="url(#g)">RF</text></svg><b>MOTOR</b><small>Roberto Franco</small></div></div>
 <header><h1 id="ttl">Motor</h1><span id="status">…</span></header>
 <main>
   <section id="login"><div class="card hero"><h3>Entrar</h3>
@@ -121,9 +176,9 @@ h1{background:linear-gradient(90deg,var(--ink),var(--acc));-webkit-background-cl
   <section id="inicio"></section><section id="aprobar"></section><section id="grabar"></section>
   <section id="flujo"></section><section id="archivo"></section><section id="mas"></section>
 </main>
-<div id="toast"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 <div id="tp"><button class="close" onclick="tp(false)">Cerrar</button><div id="tpbody"></div></div>
-<nav id="nav" hidden>
+<nav id="nav" hidden aria-label="Secciones">
   <button data-t="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
   <button data-t="aprobar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 7v5l3 2"/></svg>Programado<span class="badge" id="bdg" hidden></span></button>
   <button data-t="grabar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg>Grabar</button>
@@ -166,7 +221,7 @@ function setStatus(on){const s=$("#status");s.textContent=on?"Mac conectada":"Ma
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),2800);}
 function saveKey(){const v=$("#keyin").value.trim();if(!v)return;store.set("key",v);boot();}
 function show(id){document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===id));
-  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===id));
+  document.querySelectorAll("nav button").forEach(b=>{b.classList.toggle("on",b.dataset.t===id);if(b.dataset.t===id)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
   $("#nav").hidden=id==="login";$("#ttl").textContent=TITLES[id]||"Motor";if(id!=="login")store.set("tab",id);scrollTo(0,0);}
 function go(t){show(t);VIEWS[t]().catch(()=>{});}
 $("#nav").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.t);};
@@ -224,7 +279,7 @@ function calHTML(C){CAL=C;const hoy=C.hoy,L=C.lleno,HI=C.hoy_info,P=C.plan;
   const hoyTxt=HI.personal?`Hoy es <b>día tuyo</b>: el motor no pone posts. Sube tu carrusel cuando quieras.`
    :HI.piezas?`Hoy ya ${HI.piezas===1?"va 1 pieza":"van "+HI.piezas+" piezas"} del motor (la última a las ${esc(HI.ultima)}). <b>Sí puedes subir tu carrusel</b>: mejor desde las <b>${esc(HI.libre_desde)}</b>, para no competir con lo que ya salió.`
    :`Hoy no hay nada del motor: <b>sube tu carrusel</b> cuando quieras (mejor de 13:00 a 20:00).`;
-  return `<div class="seg"><button class="on" onclick="progVista('cal',this)">Calendario</button><button onclick="progVista('lista',this)">Lista con videos</button></div>
+  return `<div class="segc"><button class="on" onclick="progVista('cal',this)">Calendario</button><button onclick="progVista('lista',this)">Lista con videos</button></div>
    <div class="card hero"><div class="small">📱 ${hoyTxt}</div></div>
    <div class="kpis"><div class="kpi"><div class="l">Reels listos</div><div class="n">${r14}/${t14}</div><div class="tiny mut">días de reel de las 2 próximas semanas${L.reels_hasta?" · seguido hasta "+fcorta(L.reels_hasta):""}</div></div>
    <div class="kpi"><div class="l">Posts listos hasta</div><div class="n">${fcorta(L.posts_hasta)}</div><div class="tiny mut">carrusel lun/mié/sáb · foto mar/vie</div></div></div>
@@ -232,7 +287,7 @@ function calHTML(C){CAL=C;const hoy=C.hoy,L=C.lleno,HI=C.hoy_info,P=C.plan;
    <div class="ley"><span><i class="dt reel"></i>Reel</span><span><i class="dt post"></i>Post</span><span><i class="dt falta"></i>Falta reel</span><span><i class="dt" style="border:1.5px dashed var(--pers)"></i>Día tuyo (jue/dom)</span><span>+Nt trials</span></div>
    <p class="tiny mut" style="margin:8px 2px 0">Ritmo actual: ${P.reels_por_dia} reel${P.reels_por_dia>1?"s":""} al día (${P.horas_reel.map(h=>h+":00").join(", ")}), lun–jue y sáb. Se ajusta solo cada semana según tus vistas${P.motivo_frecuencia?": "+esc(P.motivo_frecuencia):""}.</p></div>
    <div id="caldet">${calDetalle(hoy)}</div>`;}
-function progVista(v,b){store.set("progVista",v);document.querySelectorAll(".seg button").forEach(x=>x.classList.toggle("on",(x.getAttribute("onclick")||"").includes("'"+v+"'")));
+function progVista(v,b){store.set("progVista",v);document.querySelectorAll(".segc button").forEach(x=>x.classList.toggle("on",(x.getAttribute("onclick")||"").includes("'"+v+"'")));
   const c=$("#vcal"),l=$("#vlista");if(c)c.style.display=v==="cal"?"":"none";if(l)l.style.display=v==="lista"?"":"none";}
 const VIEWS={
 async inicio(){
@@ -294,7 +349,7 @@ async aprobar(){
       ${i.puede_detener?`<div style="margin-top:8px"><button class="btn no sm" onclick="detener(this,'${esc(i.pkg)}')">Detener</button></div>`:""}</div></div>
      <div class="prev"></div></div>`;
   const vista=C?(store.get("progVista")||"cal"):"lista";
-  el.innerHTML=(C?`<div id="vcal" ${vista==="cal"?"":'style="display:none"'}>${calHTML(C)}</div>`:"")+`<div id="vlista" ${vista==="lista"?"":'style="display:none"'}>${C?`<div class="seg"><button onclick="progVista('cal',this)">Calendario</button><button class="on" onclick="progVista('lista',this)">Lista con videos</button></div>`:""}`+`<div class="card hero"><h3 style="margin:0 0 8px">Hoy</h3>
+  el.innerHTML=(C?`<div id="vcal" ${vista==="cal"?"":'style="display:none"'}>${calHTML(C)}</div>`:"")+`<div id="vlista" ${vista==="lista"?"":'style="display:none"'}>${C?`<div class="segc"><button onclick="progVista('cal',this)">Calendario</button><button class="on" onclick="progVista('lista',this)">Lista con videos</button></div>`:""}`+`<div class="card hero"><h3 style="margin:0 0 8px">Hoy</h3>
      <div class="small">Reels <b>${H.reel}/${M.reel}</b></div>${bar(H.reel,M.reel)}
      <div class="small">Posts <b>${H.post}/${M.post}</b></div>${bar(H.post,M.post)}
      <p class="tiny mut" style="margin:0">${pub} publicados hoy. Todo se aprueba solo; si algo no te gusta, tócale <b>Detener</b> y otro toma su lugar.</p></div>`
@@ -583,6 +638,13 @@ async function boot(){
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&store.get("key")){const t=store.get("tab");if(t==="inicio"||t==="aprobar")VIEWS[t]().catch(()=>{});}});
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 boot();
+</script>
+<script>
+(function(){const t=document.getElementById("telon");if(!t)return;
+ let visto=false;try{visto=sessionStorage.getItem("telon")==="1";sessionStorage.setItem("telon","1");}catch(e){}
+ if(visto||matchMedia("(prefers-reduced-motion: reduce)").matches){t.remove();return;}
+ const abrir=()=>{t.classList.add("abre");setTimeout(()=>t.remove(),1100);};
+ setTimeout(abrir,1250);})();
 </script>
 </body>
 </html>
