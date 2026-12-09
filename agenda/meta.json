@@ -7305,5 +7305,23 @@
   "origen": "t32113420981",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t77058787901_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t77058787901.mp4"
+  ],
+  "caption": "¡Prepárate para el mejor desayuno que existe! 🧇🔥 Te cuento por qué l...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T20:51:00",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t77058787901.jpg",
+  "origen": "t77058787901",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
