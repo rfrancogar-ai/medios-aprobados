@@ -7791,5 +7791,23 @@
   "origen": "t57621475891",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t08013181501_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t08013181501.mp4"
+  ],
+  "caption": "Te deje un CÓDIGO de descuento en mi perfil 🤫\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T17:43:46",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t08013181501.jpg",
+  "origen": "t08013181501",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
