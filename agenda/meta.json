@@ -7539,5 +7539,23 @@
   "origen": "t96009423411",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t25013373501_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t25013373501.mp4"
+  ],
+  "caption": "¿Les platico que tan fuerte esta? ⚠️\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T04:28:08",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t25013373501.jpg",
+  "origen": "t25013373501",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
