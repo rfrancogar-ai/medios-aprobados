@@ -7413,5 +7413,23 @@
   "origen": "t37994283583",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g79307723841_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g79307723841.mp4"
+  ],
+  "caption": "El lugar donde cada sabor, cada ingrediente y cada microgramo pasan por un proceso que pocas marcas están dispuestas a hacer.\nUn vistazo al origen.\n\n\nNo estoy construyendo una línea de suplementos.\nEstoy construyendo un estándar.\nUn antes y un después para quienes entienden que el rendimiento real nace en el laboratorio, no en el marketing.\n\nEsto es EPIC LABS®.\nY lo que viene… va a cambiar la industria.\n\nSi quieres ser de los primeros en activarlo, el enlace está en mi perfil.\nBienvenido al camino del rendimiento que pocos alcanzan.\n\n#EpicLabs #FounderSeries #HechoEnLaboratorio #RendimientoCientífico #Lanzamiento2025",
+  "when": "2026-12-09T00:29:41",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g79307723841.jpg",
+  "origen": "g79307723841",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
