@@ -7467,5 +7467,23 @@
   "origen": "t13660490291",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t14769564231_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t14769564231.mp4"
+  ],
+  "caption": "Respuesta a @Donatello\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T01:52:31",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t14769564231.jpg",
+  "origen": "t14769564231",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
