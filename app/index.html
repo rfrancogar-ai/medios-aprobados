@@ -87,6 +87,28 @@ a{color:var(--acc)}
 .strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:10px}
 .strip img{height:170px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;flex:none;scroll-snap-align:start;background:var(--soft);cursor:pointer}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+/* 8-dic: look premium (vidrio, dorado, sombras suaves) + calendario */
+:root{--r:20px;--sh:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.06);--reel:#7c5cff;--post:#d9a21b;--pers:#19a974}
+@media (prefers-color-scheme:dark){:root{--sh:0 1px 0 rgba(255,255,255,.04) inset,0 10px 30px rgba(0,0,0,.35)}}
+.card{border-radius:var(--r);box-shadow:var(--sh)}
+.hero{background:radial-gradient(120% 140% at 0% 0%,var(--acc2) 0%,var(--card) 60%);border:1px solid var(--line)}
+h1{background:linear-gradient(90deg,var(--ink),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 4px 14px rgba(0,0,0,.12);transition:transform .08s}.btn:active{transform:scale(.97)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--sh)}
+.kpi .n{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.15}.kpi .l{font-size:12px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal .h{font-size:11px;color:var(--mut);text-align:center;font-weight:700;padding-bottom:2px}
+.cal .m{grid-column:1/-1;font-size:13px;font-weight:800;margin:10px 2px 2px}
+.cd{min-width:0;aspect-ratio:1/1.12;border-radius:11px;background:var(--soft);padding:5px 4px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;border:1.5px solid transparent;position:relative}
+.cd.pers{background:transparent;border:1.5px dashed var(--pers)}.cd.hoy{border:1.5px solid var(--acc)}.cd.sel{background:var(--acc2);border-color:var(--acc)}
+.cd.past{opacity:.35}.cd.vacio{background:transparent}
+.cd b{font-size:13px}.dots{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}
+.dt{width:8px;height:8px;border-radius:50%}.dt.reel{background:var(--reel)}.dt.post{background:var(--post)}.dt.falta{background:transparent;border:1.5px solid var(--reel)}.dt.ok{box-shadow:0 0 0 2px var(--okbg)}
+.cd .tr{font-size:9px;color:var(--mut);font-weight:700}
+.ley{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin:10px 2px 0}.ley span{display:inline-flex;align-items:center;gap:5px}
+.seg{display:flex;background:var(--soft);border-radius:12px;padding:3px;margin:0 0 12px}.seg button{flex:1;border:0;background:none;padding:8px;border-radius:10px;font-weight:700;color:var(--mut);font-size:14px}.seg button.on{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+.garan{display:inline-flex;gap:6px;align-items:center;background:var(--okbg);color:var(--ok);border-radius:8px;padding:3px 9px;font-size:12px;font-weight:800}
 </style>
 </head>
 <body>
@@ -170,6 +192,48 @@ async function vivo(){
   ${(V.hecho||[]).length?`<div class="tiny mut" style="margin:12px 0 4px">Lo último que terminó</div>${V.hecho.slice(0,8).map(h=>`<div class="tiny" style="margin:3px 0">✓ ${esc(h.que)}${h.detalle?` <span class="mut">· ${esc(h.detalle.slice(0,70))}</span>`:""} <span class="mut">· hace ${hace(V.ts-h.hasta)} (${hace(h.hasta-h.desde)})</span></div>`).join("")}`:""}`;
 }
 function vivoOn(){vivo();if(!VIVO_T)VIVO_T=setInterval(vivo,5000);}
+// 8-dic: CALENDARIO de lo programado (hasta fin de febrero): cuánto contenido ya está lleno y qué falta.
+let CAL=null,CALSEL=null;
+const DN=["L","M","M","J","V","S","D"];
+const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const fdia=x=>cap(new Date(x+"T12:00").toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"long"}));
+const fcorta=x=>x?cap(new Date(x+"T12:00").toLocaleDateString("es-MX",{weekday:"short",day:"numeric",month:"short"})):"–";
+function calDetalle(x){const C=CAL;if(!C)return"";const D=C.dias[x]||{items:[],trials:0},wd=(new Date(x+"T12:00").getDay()+6)%7;
+  const pers=C.plan.dias_personales.includes(wd),pr=C.plan.posts[String(wd)],tocaReel=C.plan.dias_reel.includes(wd);
+  const tieneR=D.items.some(i=>i.tipo==="reel"),tieneP=D.items.some(i=>i.tipo==="post");
+  const filas=D.items.map(i=>`<div class="item"><div class="ico" style="background:${i.tipo==="reel"?"var(--reel)":"var(--post)"};color:#fff">${i.tipo==="reel"?"▶":"▦"}</div><div class="grow"><div class="small"><b>${esc(i.hora)}</b> · ${i.tipo==="reel"?"Reel":(i.fotos>1?"Carrusel de "+i.fotos:(i.origen==="chatgpt"?"Foto":"Post"))}${i.estado==="publicado"?' <span class="tag ok">publicado</span>':""}${i.origen==="edits"?' <span class="tag">Edits</span>':""}</div><div class="tiny mut ell">${esc(i.titulo)}</div></div></div>`).join("");
+  const faltas=[];if(tocaReel&&!tieneR)faltas.push(`falta el reel de las ${C.plan.horas_reel[0]}:00 (graba y mételo a MOTOR)`);if(pr&&!tieneP)faltas.push(`falta el ${pr[0]} de las ${pr[1]}:00`);
+  return `<div class="card"><h3>${fdia(x)}</h3>
+   ${pers?'<div class="why" style="margin-top:4px">📱 <b>Día tuyo:</b> el motor no pone posts; sube tus fotos desde el celular cuando quieras.</div>':""}
+   ${filas||'<p class="small mut">Nada programado.</p>'}
+   ${D.trials?`<p class="tiny mut" style="margin:8px 0 0">+ ${D.trials} trial reels (solo los ven no seguidores; no cuentan en tu perfil)</p>`:""}
+   ${faltas.length?`<p class="small warn" style="margin:8px 0 0">⚠️ ${faltas.join(" · ")}</p>`:""}</div>`;}
+function calSel(x){CALSEL=x;document.querySelectorAll(".cd").forEach(c=>c.classList.toggle("sel",c.dataset.d===x));const b=$("#caldet");if(b)b.innerHTML=calDetalle(x);}
+function calHTML(C){CAL=C;const hoy=C.hoy,L=C.lleno,HI=C.hoy_info,P=C.plan;
+  const ini=new Date(hoy+"T12:00");ini.setDate(ini.getDate()-((ini.getDay()+6)%7));
+  const fin=new Date(C.fin+"T12:00");let celdas="",mes="";
+  for(let d=new Date(ini);d<=fin;d.setDate(d.getDate()+1)){const x=d.toLocaleDateString("sv-SE"),wd=(d.getDay()+6)%7;
+    const m=cap(d.toLocaleDateString("es-MX",{month:"long",year:"numeric"}));
+    if(m!==mes&&(wd===0||x===ini.toLocaleDateString("sv-SE"))){mes=m;celdas+=`<div class="m">${m}</div>`+DN.map(n=>`<div class="h">${n}</div>`).join("");}
+    const D=C.dias[x]||{items:[],trials:0},pers=P.dias_personales.includes(wd);
+    const nR=D.items.filter(i=>i.tipo==="reel").length,nP=D.items.filter(i=>i.tipo==="post").length;
+    const falta=P.dias_reel.includes(wd)&&!nR&&x>=hoy;
+    const dots=`${"<i class='dt reel'></i>".repeat(nR)}${"<i class='dt post'></i>".repeat(nP)}${falta?"<i class='dt falta'></i>":""}`;
+    celdas+=`<div class="cd ${x<hoy?"past":""} ${x===hoy?"hoy":""} ${pers?"pers":""}" data-d="${x}" onclick="calSel('${x}')"><b>${d.getDate()}</b><div class="dots">${dots}</div>${D.trials?`<span class="tr">+${D.trials}t</span>`:""}</div>`;}
+  const [r14,t14]=L.reels_14d;
+  const hoyTxt=HI.personal?`Hoy es <b>día tuyo</b>: el motor no pone posts. Sube tu carrusel cuando quieras.`
+   :HI.piezas?`Hoy ya ${HI.piezas===1?"va 1 pieza":"van "+HI.piezas+" piezas"} del motor (la última a las ${esc(HI.ultima)}). <b>Sí puedes subir tu carrusel</b>: mejor desde las <b>${esc(HI.libre_desde)}</b>, para no competir con lo que ya salió.`
+   :`Hoy no hay nada del motor: <b>sube tu carrusel</b> cuando quieras (mejor de 13:00 a 20:00).`;
+  return `<div class="seg"><button class="on" onclick="progVista('cal',this)">Calendario</button><button onclick="progVista('lista',this)">Lista con videos</button></div>
+   <div class="card hero"><div class="small">📱 ${hoyTxt}</div></div>
+   <div class="kpis"><div class="kpi"><div class="l">Reels listos</div><div class="n">${r14}/${t14}</div><div class="tiny mut">días de reel de las 2 próximas semanas${L.reels_hasta?" · seguido hasta "+fcorta(L.reels_hasta):""}</div></div>
+   <div class="kpi"><div class="l">Posts listos hasta</div><div class="n">${fcorta(L.posts_hasta)}</div><div class="tiny mut">carrusel lun/mié/sáb · foto mar/vie</div></div></div>
+   <div class="card" style="padding:12px"><div class="cal">${celdas}</div>
+   <div class="ley"><span><i class="dt reel"></i>Reel</span><span><i class="dt post"></i>Post</span><span><i class="dt falta"></i>Falta reel</span><span><i class="dt" style="border:1.5px dashed var(--pers)"></i>Día tuyo (jue/dom)</span><span>+Nt trials</span></div>
+   <p class="tiny mut" style="margin:8px 2px 0">Ritmo actual: ${P.reels_por_dia} reel${P.reels_por_dia>1?"s":""} al día (${P.horas_reel.map(h=>h+":00").join(", ")}), lun–jue y sáb. Se ajusta solo cada semana según tus vistas${P.motivo_frecuencia?": "+esc(P.motivo_frecuencia):""}.</p></div>
+   <div id="caldet">${calDetalle(hoy)}</div>`;}
+function progVista(v,b){store.set("progVista",v);document.querySelectorAll(".seg button").forEach(x=>x.classList.toggle("on",(x.getAttribute("onclick")||"").includes("'"+v+"'")));
+  const c=$("#vcal"),l=$("#vlista");if(c)c.style.display=v==="cal"?"":"none";if(l)l.style.display=v==="lista"?"":"none";}
 const VIEWS={
 async inicio(){
   const el=$("#inicio");let d;try{d=await getData("/api/home");}catch(e){el.innerHTML='<div class="empty">Sin datos todavía. ¿Está encendida la Mac?</div>';return;}
@@ -203,7 +267,8 @@ async inicio(){
 async aprobar(){
   const el=$("#aprobar");let P,d;
   let A=null;
-  try{[P,d,A]=await Promise.all([getData("/api/programado"),getData("/api/today").catch(()=>({waiting:[]})),getData("/api/auditoria").catch(()=>null)]);}catch(e){el.innerHTML='<div class="empty">Sin datos.</div>';return;}
+  let C=null;
+  try{[P,d,A,C]=await Promise.all([getData("/api/programado"),getData("/api/today").catch(()=>({waiting:[]})),getData("/api/auditoria").catch(()=>null),getData("/api/calendario").catch(()=>null)]);}catch(e){el.innerHTML='<div class="empty">Sin datos.</div>';return;}
   const gone=hidden();const w=(d.waiting||[]).filter(p=>!gone[(p.issue||"").split("#")[1]]&&!gone["c"+p.clip_id]);badge(w.length);
   const hoyS=new Date().toLocaleDateString("sv-SE"),man=new Date(Date.now()+864e5).toLocaleDateString("sv-SE");
   const nomDia=x=>x===hoyS?"Hoy":x===man?"Mañana":new Date(x+"T12:00").toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"short"});
@@ -228,7 +293,8 @@ async aprobar(){
       ${i.cancion?`<div class="tiny" style="margin-top:6px">🎵 Ponle: <a href="${esc(i.cancion.url||"#")}" target="_blank" rel="noopener">${esc(i.cancion.t||"")} — ${esc(i.cancion.a||"")}</a><div class="mut">Instagram no deja ponerla automática en fotos</div></div>`:""}
       ${i.puede_detener?`<div style="margin-top:8px"><button class="btn no sm" onclick="detener(this,'${esc(i.pkg)}')">Detener</button></div>`:""}</div></div>
      <div class="prev"></div></div>`;
-  el.innerHTML=`<div class="card hero"><h3 style="margin:0 0 8px">Hoy</h3>
+  const vista=C?(store.get("progVista")||"cal"):"lista";
+  el.innerHTML=(C?`<div id="vcal" ${vista==="cal"?"":'style="display:none"'}>${calHTML(C)}</div>`:"")+`<div id="vlista" ${vista==="lista"?"":'style="display:none"'}>${C?`<div class="seg"><button onclick="progVista('cal',this)">Calendario</button><button class="on" onclick="progVista('lista',this)">Lista con videos</button></div>`:""}`+`<div class="card hero"><h3 style="margin:0 0 8px">Hoy</h3>
      <div class="small">Reels <b>${H.reel}/${M.reel}</b></div>${bar(H.reel,M.reel)}
      <div class="small">Posts <b>${H.post}/${M.post}</b></div>${bar(H.post,M.post)}
      <p class="tiny mut" style="margin:0">${pub} publicados hoy. Todo se aprueba solo; si algo no te gusta, tócale <b>Detener</b> y otro toma su lugar.</p></div>`
@@ -247,7 +313,8 @@ async aprobar(){
    <div class="row2"><button class="btn no" onclick="act(this,${n},'reject')">Descartar</button>
    <button class="btn go" onclick="act(this,${n},'${(qa.claims==="REVIEW"||qa.claims==="BLOCK")?"approve_claims":"approve"}')">Aprobar</button></div></div>`}).join(""):"")
    +(P.dias||[]).map(D=>`<h2>${nomDia(D.dia)} <span class="small mut">· ${D.reel}/${M.reel} reels · ${D.post}/${M.post} posts</span></h2>${D.items.map(item).join("")}`).join("")
-   +((P.dias||[]).length?"":'<div class="empty">No hay nada programado todavía.</div>');},
+   +((P.dias||[]).length?"":'<div class="empty">No hay nada programado todavía.</div>')+`</div>`;
+  if(C&&vista==="cal")calSel(C.hoy);},
 
 async grabar(){
   const el=$("#grabar");try{G=await getData("/api/guiones");}catch(e){el.innerHTML='<div class="empty">Sin datos.</div>';return;}
@@ -274,8 +341,11 @@ async grabar(){
     <p class="small"><b>Grabar:</b> ${esc(f.grabar)}</p><p class="small"><b>Producto:</b> ${esc(f.producto)} · <b>Cierre:</b> ${esc(f.cta)}</p>
     <p class="tiny mut">Basado en: ${esc(f.basado_en)}</p></details>
    <div class="row2"><span></span>${f.estado==="recorded"?`<button class="btn ghost" onclick="mark(this,'${f.id}','open')">Reabrir</button>`:`<button class="btn" onclick="mark(this,'${f.id}','recorded')">Ya lo grabé ✓</button>`}</div></div>`;
-  const icard=i=>`<div class="card"><h3>${esc(i.titulo)}</h3><div class="why"><b>Gancho:</b> “${esc(i.gancho||"")}”</div>
-   <details><summary>Estructura</summary>${(i.estructura||[]).map(b=>`<div class="beat"><div class="small">${esc(b)}</div></div>`).join("")}
+  const gar=g=>!g?"":`<div style="margin:2px 0 6px"><span class="garan">✓ Probado: ${g.viral_x?esc(g.viral_x)+"× ":""}${g.vistas?fmt(g.vistas)+" vistas ":""}${g.cuenta?"· @"+esc(String(g.cuenta).replace(/^@/,"")):(g.tipo==="propio"?"· tu reel":"")}</span>${g.url?` <a class="tiny" href="${esc(g.url)}" target="_blank" rel="noopener">ver original</a>`:""}${g.formato?`<div class="tiny mut" style="margin-top:4px">Formato: ${esc(g.formato)}</div>`:""}</div>`;
+  const icard=i=>`<div class="card"><div class="tiny mut" style="font-weight:700;text-transform:uppercase">${esc(i.pilar||"")}${i.duracion_s?" · "+i.duracion_s+" s":""}</div><h3 style="margin-top:4px">${esc(i.titulo)}</h3>${gar(i.garantia)}<div class="why"><b>Gancho:</b> “${esc(i.gancho||"")}”${(i.ganchos_alt||[]).map(h=>`<div class="small mut" style="margin-top:4px">o: “${esc(h)}”</div>`).join("")}</div>
+   ${i.como_grabar?`<p class="small" style="margin-top:8px">🎥 ${esc(i.como_grabar)}</p>`:""}
+   <details><summary>Estructura y por qué</summary>${(i.estructura||[]).map(b=>`<div class="beat"><div class="small">${esc(b)}</div></div>`).join("")}
+   ${i.cierre?`<p class="small"><b>Cierre:</b> ${esc(i.cierre)}</p>`:""}
    <p class="tiny mut">${esc(i.por_que||"")}${i.requiere_evidencia?" · <b>Validar evidencia antes de grabar</b>":""}</p></details></div>`;
   const top3=open.filter(g=>/top 3/i.test(g.serie||"")), otros=open.filter(g=>!/top 3/i.test(g.serie||""));
   const tabs=[
@@ -290,7 +360,7 @@ async grabar(){
    ${(G.guiones_voz||[]).length?`<h2>🎙️ Solo voz · el motor hace el video (motion graphics)</h2>
    <div class="card"><p class="small" style="margin:0">${esc(G.nota_voz||"")}<br><b>Cómo:</b> graba en la app <b>Notas de Voz</b> del iPhone (celular a un palmo de la boca, cuarto en silencio), luego aquí toca <b>Subir mi nota de voz</b> y elige el archivo (en Notas de Voz: ••• → Guardar en Archivos). El motor arma el video y te llega a Aprobar.</p></div>
    ${G.guiones_voz.map(v=>`<div class="card"><h3>${esc(v.titulo)} ${v.estado==="recorded"?"✅":""}</h3><p class="tiny mut">~${v.duracion_s||60} s · SOLO VOZ</p>${(v.ganchos||[]).length?`<div class="why"><b>1) Di los 4 ganchos seguidos</b> (respira 1 s entre cada uno):${v.ganchos.map((h,i)=>`<p class="small">${i+1}. ${esc(h)}</p>`).join("")}<b>2) Luego el texto ↓</b></div>`:""}<details><summary>Texto para leer</summary><p class="small">${esc(v.texto)}</p></details><p class="tiny mut">Fuentes: ${v.fuentes.map(esc).join(" · ")}</p><button class="btn" style="width:100%;margin-top:8px" onclick="grabar('${esc(v.id)}',this)">🎙️ Grabar aquí este guion</button><label class="btn ghost" style="display:block;text-align:center;margin-top:8px">📁 Subir archivo de Notas de Voz<input type="file" accept="audio/*,.m4a,.mp3,.wav,.aac,.caf" style="display:none" onchange="subirVoz('${esc(v.id)}',this)"></label></div>`).join("")}`:""}`],
-   ["ideas","💡 Ideas", `${(G.ideas||[]).length?`<h2>Ideas de la semana (analista)</h2>${G.ideas.map(icard).join("")}`:""}`],
+   ["ideas","💡 Ideas", `${(G.ideas||[]).length?`<h2>Ideas con garantía viral (${G.ideas.length})</h2><p class="small mut" style="margin:0 4px 12px">Cada una adapta algo que ya fue viral en tu nicho o tus mejores reels. Se actualizan lunes y jueves; las anteriores se quedan.</p>${G.ideas.map(icard).join("")}`:""}`],
    ["hechos","✅ Grabados", `${done.length?`<h2>Ya grabados (${done.length})</h2>${done.map(card).join("")}`:""}`],
   ];
   const sel=store.get("grabarTab")||"top3";
