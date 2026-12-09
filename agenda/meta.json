@@ -7485,5 +7485,23 @@
   "origen": "t14769564231",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g18278787641_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g18278787641.mp4"
+  ],
+  "caption": "Cuándo hablamos de destinarle energía a las cosas.\nTu batido post entreno no es 100% necesario \n\nHay que saber dónde exactamente vale la pena\n\nVerás para construir masa muscular, hay muchas cosas que importan de las más importantes del descanso, el entrenamiento y obviamente la alimentación\n\nPero cuando hablamos de precisión y exactitud, tenemos preguntas como: “¿a que hora es mejor tomar tal o cual cosa?” \n\nPor lo que es la respuesta, siempre debe depender del contexto\n\nEl consumo total de proteínas es muchísimo más importante que el horario y la distribución para lograr construir músculo.\n\nPor lo que desperdiciar energías y exaltarnos por consumir proteína lo antes posible después de nuestros entrenamientos es completamente innecesario mientras no seamos atletas de alta rendimiento con dos sesiones al día",
+  "when": "2026-12-09T02:22:48",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g18278787641.jpg",
+  "origen": "g18278787641",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
