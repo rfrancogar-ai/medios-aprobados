@@ -7629,5 +7629,23 @@
   "origen": "g56729235212",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g31922494761_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g31922494761.mp4"
+  ],
+  "caption": "Al final de cuentas, no hay ejercicio lesivo, sino una mala ejecución del ejercicio.\n“No dejes que tus rodillas pasen la punta del pie.” Es completamente un mito.\n\n\n¿Y si ya tienes las rodillas operadas? Controla las cargas: mayor volumen de repeticiones, no jugar tanto con incremento de cargas. Quédate un segundito abajo donde estira, aprieta fuerte hacia arriba y que cada repetición se vea igual que la otra.\n\nComenta MITO si te lo habían dicho en el gym 👇\n\n#mitosdelgym #gym #rodillas #sentadilla #entrenamiento",
+  "when": "2026-12-09T10:38:55",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g31922494761.jpg",
+  "origen": "g31922494761",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
