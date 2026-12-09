@@ -7755,5 +7755,23 @@
   "origen": "g58610614731",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t32380346931_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t32380346931.mp4"
+  ],
+  "caption": "Necesitaba un pequeño cambio 😎\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T15:21:45",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t32380346931.jpg",
+  "origen": "t32380346931",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
