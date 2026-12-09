@@ -7503,5 +7503,23 @@
   "origen": "g18278787641",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t81611706931_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t81611706931.mp4"
+  ],
+  "caption": "Esta bien no hacer nada 🥰\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T03:28:51",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t81611706931.jpg",
+  "origen": "t81611706931",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
