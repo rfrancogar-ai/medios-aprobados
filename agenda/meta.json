@@ -7215,5 +7215,23 @@
   "origen": "g07423947411",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t12357184051_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t12357184051.mp4"
+  ],
+  "caption": "A poner masa muscular 😎\n\n¿Te había pasado? 👇",
+  "when": "2026-12-08T18:03:19",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t12357184051.jpg",
+  "origen": "t12357184051",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
