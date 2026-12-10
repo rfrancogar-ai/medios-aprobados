@@ -7989,5 +7989,23 @@
   "origen": "g67273204642",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t10055273021_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t10055273021.mp4"
+  ],
+  "caption": "¿Sabias esto de la 🫡📝\n\n¿Te había pasado? 👇",
+  "when": "2026-12-10T06:21:56",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t10055273021.jpg",
+  "origen": "t10055273021",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
