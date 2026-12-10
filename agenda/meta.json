@@ -8079,5 +8079,23 @@
   "origen": "g79170026391",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t74785794621_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t74785794621.mp4"
+  ],
+  "caption": "El suplemento secreto para masa muscular 🤫 Link en mi perfil 👇\n\n¿Te había pasado? 👇",
+  "when": "2026-12-10T09:41:21",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t74785794621.jpg",
+  "origen": "t74785794621",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
