@@ -7917,5 +7917,23 @@
   "origen": "t40746631741",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g06864065121_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g06864065121.mp4"
+  ],
+  "caption": "Reuní a 15 personas, nos encerramos en un gimnasio, probamos, ajustamos y experimentamos algo que nadie en México había visto.\n🔥 Algo pasó hace unos días…\n\nNo voy a dar detalles todavía…\nSolo te digo esto:\n👉 En menos de 30 días, todo va a cambiar.\n\n¿Estás listo para la experiencia? 👀\n\n#ComingSoon #EpicExperience #Hype #MéxicoSePrepara",
+  "when": "2026-12-10T02:33:23",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g06864065121.jpg",
+  "origen": "g06864065121",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
