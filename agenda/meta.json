@@ -7863,5 +7863,23 @@
   "origen": "g79195557204",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t30783613491_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t30783613491.mp4"
+  ],
+  "caption": "Extracto de pimienta negra 😲 LINK EN MI PERFIL\n\n¿Te había pasado? 👇",
+  "when": "2026-12-09T23:32:24",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t30783613491.jpg",
+  "origen": "t30783613491",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
