@@ -623,7 +623,9 @@ async function redeemLink(){
 function pinAccess(){
   const k=store.get("key");if(!k)return;
   if(k.startsWith("d.")&&!location.search.includes("k=")){  // la dirección siempre lleva la llave (también instalada)
-    history.replaceState(null,"",location.pathname+"?k="+encodeURIComponent(k));
+    // 9-dic: recargar (no solo cambiar la dirección) para que el manifiesto del <head> salga ya con la llave; si no,
+    // "Agregar a pantalla de inicio" guardaba la app SIN acceso y pedía la llave.
+    location.replace(location.pathname+"?k="+encodeURIComponent(k));
   }
 }
 async function boot(){
