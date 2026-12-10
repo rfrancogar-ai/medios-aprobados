@@ -7935,5 +7935,23 @@
   "origen": "g06864065121",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t15531420212_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t15531420212.mp4"
+  ],
+  "caption": "Venin Inferno Review 🔥\n\n¿Te había pasado? 👇",
+  "when": "2026-12-10T03:51:19",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t15531420212.jpg",
+  "origen": "t15531420212",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
