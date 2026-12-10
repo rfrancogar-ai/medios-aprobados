@@ -8151,5 +8151,23 @@
   "origen": "g54486929371",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g70316138991_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g70316138991.mp4"
+  ],
+  "caption": "¿Como es tu relación con los alimentos? 🍎🥑🥐🍟🌮🥗",
+  "when": "2026-12-10T14:46:01",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g70316138991.jpg",
+  "origen": "g70316138991",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
