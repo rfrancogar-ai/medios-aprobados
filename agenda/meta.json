@@ -7899,5 +7899,23 @@
   "origen": "g78188062771",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t40746631741_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t40746631741.mp4"
+  ],
+  "caption": "Mejora tu digestión ya 🤩#fyp\n\n¿Te había pasado? 👇",
+  "when": "2026-12-10T01:05:07",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t40746631741.jpg",
+  "origen": "t40746631741",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
