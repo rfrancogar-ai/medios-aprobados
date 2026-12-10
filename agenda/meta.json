@@ -8007,5 +8007,23 @@
   "origen": "t10055273021",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t38323745331_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t38323745331.mp4"
+  ],
+  "caption": "No deberías de tomar para entreno en seco y te explico por qué 🫵 El a...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-10T06:26:45",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t38323745331.jpg",
+  "origen": "t38323745331",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
