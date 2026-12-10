@@ -8133,5 +8133,23 @@
   "origen": "g77330933691",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g54486929371_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g54486929371.mp4"
+  ],
+  "caption": "me tomó años.\nLo que se ve en segundos\n\nPero así es el juego:\nprimero trabajas en silencio…\nluego haces ruido con resultados.\n\nConfía en tu proceso\ncomo yo confío en el mío.",
+  "when": "2026-12-10T14:23:07",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g54486929371.jpg",
+  "origen": "g54486929371",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
