@@ -7953,5 +7953,23 @@
   "origen": "t15531420212",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g05913961521_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g05913961521.mp4"
+  ],
+  "caption": "Hubo días increíbles, y también días donde dudé si todo esto valía la pena.\nSi te soy honesto… nada de esto fue fácil.\n\nDías donde fallé.\nDonde me cansé.\nDonde me pregunté si realmente estaba hecho para esto.\n\nPero cada vez que estuve a punto de rendirme, me repetía algo que aprendí con los años: nadie llega lejos sin pasar por lo incómodo, lo imperfecto y lo difícil.\n\nY justo ahí, en lo que nadie ve, es donde realmente se construye algo que puede cambiar tu vida.\n\nEpic Labs nació desde ese lugar.\nDesde trabajo real.\nDisciplina real.\nErrores que dolieron y avances que me hicieron sentir vivo otra vez.\n\nNo estoy mostrando productos.\nEstoy mostrando lo que pasa cuando decides apostarle a tu visión incluso cuando todavía no existe.\nCuando sigues adelante aunque nadie más entienda por qué lo haces.\n\nSi tú también estás en tu proceso, si estás empezando, si estás cansado o sientes que vas lento, no te detengas.\nTe lo juro: un día vas a ver tu resultado frente a ti y vas a entender por qué todo valió la pena.\n\nBienvenido a Epic Labs.\nEsto es para todos los que siguen, aunque duela.",
+  "when": "2026-12-10T03:56:24",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g05913961521.jpg",
+  "origen": "g05913961521",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
