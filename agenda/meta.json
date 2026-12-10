@@ -8061,5 +8061,23 @@
   "origen": "g86500725811",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g79170026391_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g79170026391.mp4"
+  ],
+  "caption": "La era del rendimiento real ya empezó.\nPRE-VENTA EPIC LABS® DISPONIBLE 🚀\nEnvíos antes de enero.\nSi quieres entrar… este es el momento.\n\n#EpicLabs #PreVentaEpic #RendimientoÉlite #SuplementaciónCientífica #FounderMode",
+  "when": "2026-12-10T08:21:04",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g79170026391.jpg",
+  "origen": "g79170026391",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
