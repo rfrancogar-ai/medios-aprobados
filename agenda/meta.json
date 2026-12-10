@@ -8043,5 +8043,23 @@
   "origen": "g91811958983",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g86500725811_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g86500725811.mp4"
+  ],
+  "caption": "Serie vs Algodoneros · 3, 4 y 5 de noviembre · 7:30 pm · Estadio Panamericano\n¡Estamos regalando boletos para ver a los Charros! ⚾🔥\n\n\nHay 3 formas de ganar:\n\n💬 1. Comenta en el post fijado de @epiclabs a quién llevarías al estadio y por qué, y etiquétalo. Ganan los 3 comentarios más creativos: 1 par lateral por juego. Si compartes el post en tus historias, suma.\n\n💪 2. Reto VIP: sube un Reel con el máximo de lagartijas que hagas en 30 segundos, contándolas en voz alta. Etiqueta a @epiclabs y usa #RetoEPIC. Los 2 mejores ganan un par VIP.\n\n🛒 3. Compra en epiclabs.mx con el código CHARROS: 10% de descuento en compras desde $1,499. Las primeras 3 órdenes con envío a la ZMG ganan un par lateral.\n\nNo es sorteo: aquí se gana con creatividad y esfuerzo.\n\n⏰ Cierra el domingo 1 de noviembre a las 11:59 pm\n📣 Ganadores: lunes 2 de noviembre a las 12:00 pm\n\nSigue a @epiclabs · Cuenta pública · Máximo 1 par por persona\n\n#EPICLabs #Charros #RetoEPIC #Guadalajara #Beisbol",
+  "when": "2026-12-10T08:01:49",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g86500725811.jpg",
+  "origen": "g86500725811",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
