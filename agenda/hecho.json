@@ -2505,8 +2505,8 @@
   "musica": "Personal (feat. Arnold & Lane) — Swell Sound (energia)"
  },
  "_tope_trials": {
-  "n": 12,
-  "ts": "2026-12-09T17:21:12.185682",
+  "n": 11,
+  "ts": "2026-12-10T16:58:39.051515",
   "error": "400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207078,\"is_transient\":false,\"error_user_msg\":\"Y"
  },
  "b869f4a676f1r": {
@@ -4152,5 +4152,12 @@
   "final": 1,
   "error": "vencido sin publicar",
   "ts": "2026-12-10T16:03:17.421944"
+ },
+ "t10055273021_trial": {
+  "ok": 0,
+  "intentos": 1,
+  "final": 0,
+  "error": "500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AKI5ydgE9sze6xMjZmWUZYe\"}}",
+  "ts": "2026-12-10T16:58:39.051515"
  }
 }
