@@ -7845,5 +7845,23 @@
   "origen": "t24111956531",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g79195557204_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g79195557204.mp4"
+  ],
+  "caption": "Pero siempre tendrás la opción de convertirte en algo épico 🔝\nFormular suplementos es escuchar lo que necesitan, NO lo que te están diciendo que quieren…\n\nAl final de cuentas, el rendimiento sólo existe mientras haya vida. Ponerle en riesgo innecesariamente en uno de los muchos entrenamientos que estarán más fuerte, no tiene ningún sentido.\n\nEstuve ahí miles de veces, y hoy día ha funcionado perfectamente haber probado tantos diferentes, pre entrenos y sustancias para llegar a la conclusión de qué un mejorador del rendimiento deportivo no es eso\n\nSino algo que basado en evidencia, no en ciencia, porque ciencia hay mucha. Sin evidencia científica de alta jerarquía. Pueda comprobar modificaciones en tu fisiología que empujan tus limitaciones sin poner tu salud en riesgo.\n\nAdiós, a la era de los pre entrenos, que sólo son cafeína. \nLes costará caro, lo sé, te lo digo por experiencia\n\nPor eso muchos no se subieron al barco, o te venderán gato por libre, como están acostumbrados a hacerlo\n",
+  "when": "2026-12-09T23:03:03",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g79195557204.jpg",
+  "origen": "g79195557204",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
