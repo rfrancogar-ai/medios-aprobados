@@ -8115,5 +8115,23 @@
   "origen": "g96601571161",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g77330933691_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g77330933691.mp4"
+  ],
+  "caption": "11 años probando fórmulas, investigando etiquetas, entendiendo qué realmente funciona y qué es puro marketing.\n11 años tomando suplementos.\n\nTodo ese camino me llevó hasta hoy…\nAl punto donde decidí crear lo que siempre busqué y nunca encontré.\n\nEsto no es una marca más.\nEs ciencia, es evidencia, es obsesión por el rendimiento humano.\n\nAsí nace EPIC LABS® — el resultado de 11 años de pruebas, errores y evolución.\n\n🚀 Lanzamiento oficial: 1 de diciembre.\n(Y sí, el acceso anticipado es solo para los que ya saben lo que viene.)",
+  "when": "2026-12-10T12:04:57",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g77330933691.jpg",
+  "origen": "g77330933691",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
