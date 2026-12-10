@@ -7809,5 +7809,23 @@
   "origen": "t08013181501",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g70607370601_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g70607370601.mp4"
+  ],
+  "caption": "🎬 NUEVO VIDEO\n¿Sabías que la clave del press de banca inclinado está en la posición de tus codos? 🔥\n\nMantenerlos a unos 45° del torso y a unos 15 cm del cuerpo mantiene el pecho activado y protege tus hombros. Si los abres demasiado, cargas de más los deltoides; si los pegas demasiado, tu codo lo paga ￼.\nEn este video te muestro cómo encontrar ese punto y cómo la técnica “abre y empuja” mejora tu press\n\n🔁 Dale play, entrena inteligente y comparte con ese amigo que siempre hace el press con los codos pegados o súper abiertos \n\n#pressinclinado #codos45grados #pechosuperior #gym #fitness #workout #fitnessmotivation #entrenamiento #salud #bienestar",
+  "when": "2026-12-09T18:28:26",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g70607370601.jpg",
+  "origen": "g70607370601",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
