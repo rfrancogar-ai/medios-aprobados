@@ -8097,5 +8097,23 @@
   "origen": "t74785794621",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g96601571161_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g96601571161.mp4"
+  ],
+  "caption": "En lenguaje cotidiano Se le llama repeticiones en el tanque ¿Cuántas y cuántas quedaron?\nNo es necesario llegar al fallo\n\n\n¿Qué otra duda tienes? Te respondo en video.\n.\n#hipertrofia #gym #musculo",
+  "when": "2026-12-10T10:41:20",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g96601571161.jpg",
+  "origen": "g96601571161",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
