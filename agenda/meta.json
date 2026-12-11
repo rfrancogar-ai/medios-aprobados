@@ -2802,24 +2802,6 @@
   "origen": "chatgpt"
  },
  {
-  "id": "t37994283582_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t37994283582.mp4"
-  ],
-  "caption": "Para que te pongas mamade y saludable 😉\n\n¿Te había pasado? 👇",
-  "when": "2026-12-06T23:55:36",
-  "first_comment": "",
-  "audio": null,
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t37994283582.jpg",
-  "origen": "t37994283582",
-  "audio_volume": 18,
-  "sin_musica": true
- },
- {
   "id": "g79195557201_trial",
   "net": "ig",
   "target": "17841400277954990",
@@ -5376,5 +5358,305 @@
   "origen": "t93228372541",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "ff64861e2f55",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5658256297d_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿A quién se la mandarías? Etiquétalo 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-12T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "58e2b3368d94",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cómo se ve la disciplina, sin filtro:\n\nNo se ve bonita. Se ve repetida.\n\n¿Cuál te cuesta más? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-19T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "bf19b65b031f",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img4b13159e4fa_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Guárdala para el día que la necesites.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-26T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "36a1d8d41173",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_5.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "El ayuno intermitente no hace magia. Un estudio de un año lo comprobó.\n\nAyuno intermitente: ¿de verdad quema más grasa? — desliza y guárdalo 📌\n\nCompártelo con el que se muere de hambre hasta las 2 de la tarde.\n\nFuente: Liu D et al. 2022, New England Journal of Medicine 386:1495 (ensayo aleatorizado, 12 meses)\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-02T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "a217cf23c30d",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf350193c21d_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Guárdala para el día que la necesites.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-09T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "ad50780dd65c",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_5.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Llevas meses en el gym y no creces. Probablemente es una de estas 3.\n\nTop 3 cosas para ganar músculo que casi todos hacen mal — desliza y guárdalo 📌\n\nMándaselo al que entrena pecho solo los lunes.\n\nFuente: Schoenfeld BJ, Ogborn D, Krieger JW 2017, Journal of Sports Sciences 35:1073 (metaanálisis dosis-respuesta); Morton RW et al. 2018, British Journal of Sports Medicine 52:376\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-16T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "da654ebe5ece",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img5658256297d_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Tus veintes no son para tenerlo todo resuelto. Son para equivocarte rápido y aprender barato.\n\n¿A quién se la mandarías? Etiquétalo 👇",
+  "when": "2027-01-18T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "08a6f0932e69",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a96a098de_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cómo se ve la disciplina, sin filtro:\n\nNo se ve bonita. Se ve repetida.\n\n¿Cuál te cuesta más? 👇",
+  "when": "2027-01-20T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "40a7fec5b654",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgd57c1403f9a_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mándaselo a alguien que hoy lo necesite.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-23T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "7cb578b414ee",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img4b13159e4fa_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Mira como no necesitas estar bien, puedes seguir avanzando.\n\nel vacío de nueve años, laborando, ya no quiero, ya no quiero fallar, ya no quiero.\n\n¿Estás de acuerdo? Dímelo en comentarios 👇",
+  "when": "2027-01-23T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "aefcb1c784a8",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7a71ff59839_5.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "El ayuno intermitente no hace magia. Un estudio de un año lo comprobó.\n\nAyuno intermitente: ¿de verdad quema más grasa?. Te lo explico en 4 láminas.\n\nCompártelo con el que se muere de hambre hasta las 2 de la tarde.\n\nFuente: Liu D et al. 2022, New England Journal of Medicine 386:1495 (ensayo aleatorizado, 12 meses)",
+  "when": "2027-01-25T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "69dbcd527e98",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgf350193c21d_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "No los vas a analizar para copiarlos, los vas a analizar para que te des cuenta de que el perro insano vive dentro de ti.\n\nTienes que asegurarte de eso, tienes que asegurarte de que nadie esté trabajando más duro que tú.\n\n¿Te pasa? Cuéntame 👇",
+  "when": "2027-01-27T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "332bf6fe7ece",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Señales de que sí estás progresando aunque la báscula no se mueva:\n\nLa báscula mide una cosa. Tu progreso son muchas.\n\nMándaselo a quien ya se quería rendir 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-30T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "63da0788ffd9",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img50cca9b29cb_5.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Llevas meses en el gym y no creces. Probablemente es una de estas 3.\n\nTop 3 cosas para ganar músculo que casi todos hacen mal. Te lo explico en 4 láminas.\n\nMándaselo al que entrena pecho solo los lunes.\n\nFuente: Schoenfeld BJ, Ogborn D, Krieger JW 2017, Journal of Sports Sciences 35:1073 (metaanálisis dosis-respuesta); Morton RW et al. 2018, British Journal of Sports Medicine 52:376",
+  "when": "2027-01-30T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "3dcfdaea6a47",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgd57c1403f9a_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Sí es bien importante saber cuántas calorías estás comiendo, pero nunca van a ser exactas, jamás van a ser exactas.\n\nSiempre te vas a tener que equivocar.\n\n¿Lo aplicas o te cuesta? Te leo 👇",
+  "when": "2027-02-01T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "e9fda997b994",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img843c22125bd_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Señales de que sí estás progresando aunque la báscula no se mueva:\n\nLa báscula mide una cosa. Tu progreso son muchas.\n\nMándaselo a quien ya se quería rendir 👇",
+  "when": "2027-02-03T14:00:00",
+  "first_comment": ""
  }
 ]
