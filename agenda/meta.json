@@ -6038,5 +6038,23 @@
   "origen": "t67725929021",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t16879045171_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t16879045171.mp4"
+  ],
+  "caption": "La segunda proteina mas completa de la tierra 🌎\n\n¿Te había pasado? 👇",
+  "when": "2026-12-11T09:38:04",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t16879045171.jpg",
+  "origen": "t16879045171",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
