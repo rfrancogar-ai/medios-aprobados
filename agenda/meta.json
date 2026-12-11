@@ -5232,5 +5232,23 @@
   "caption": "Si empezara de cero hoy, haría esto en orden:\n\nNo es emocionante. Por eso funciona.\n\nGuárdalo para tu día 1 📌",
   "when": "2027-01-16T14:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "t54833410621_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t54833410621.mp4"
+  ],
+  "caption": "Sabias que también relaja tus músculos y mejora tu rendimiento deport...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-10T20:46:05",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t54833410621.jpg",
+  "origen": "t54833410621",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
