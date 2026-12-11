@@ -4173,9 +4173,8 @@
  },
  "g86500725811_trial": {
   "ok": 0,
-  "intentos": 1,
-  "final": 0,
-  "error": "500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AYvsZeNSnWPu50oFw97oDqr\"}}",
-  "ts": "2026-12-10T19:52:32.753130"
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-12-10T20:04:03.296411"
  }
 }
