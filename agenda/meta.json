@@ -5658,5 +5658,23 @@
   "caption": "Señales de que sí estás progresando aunque la báscula no se mueva:\n\nLa báscula mide una cosa. Tu progreso son muchas.\n\nMándaselo a quien ya se quería rendir 👇",
   "when": "2027-02-03T14:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "t92935344691_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t92935344691.mp4"
+  ],
+  "caption": "Digestión efectiva = reposo sentado 👍 ...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-11T00:21:54",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t92935344691.jpg",
+  "origen": "t92935344691",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
