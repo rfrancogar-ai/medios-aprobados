@@ -810,26 +810,6 @@
   "first_comment": ""
  },
  {
-  "id": "e67e047dc06d",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/63a6b7f6ee4aab.mp4"
-  ],
-  "animo": "energia",
-  "audio_volume": 18,
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_63a6b7f6ee4aab.jpg",
-  "audio": {
-   "audio_id": "4111362749091905",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "Vas años entrenando y no creces.\n\nRevisa estas tres cosas:\n\nSi no sabes cuánto levantabas hace dos meses, ¿cómo evalúas tu progreso?\n\nNecesitas continuidad para evaluar las adaptaciones.\n\nLa fatiga no es un indicador correcto del crecimiento muscular.\n\nEntrena con intención, progresa y recupera.\n\nNo necesitas sufrir más, necesitas entrenar mejor.\n\nMándaselo al compa que cambia de rutina cada lunes y comenta REGISTRO si ya anotas tus cargas 👇\n\n#gym #hipertrofia #entrenamiento #musculo #rutina",
-  "when": "2026-12-06T20:00:00",
-  "first_comment": "¿Sabes cuánto levantabas en sentadilla hace dos meses? Si no, ¿cómo sabes que vas progresando? 👇"
- },
- {
   "id": "748c759c54c9",
   "net": "fb",
   "target": "564848600309988",
@@ -2820,60 +2800,6 @@
   "cover": null,
   "animo": "reflexivo",
   "origen": "chatgpt"
- },
- {
-  "id": "t80686400062_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t80686400062.mp4"
-  ],
-  "caption": "Sígueme para desmentir mitos juntos 😎\n\n¿Te había pasado? 👇",
-  "when": "2026-12-06T18:21:31",
-  "first_comment": "",
-  "audio": null,
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t80686400062.jpg",
-  "origen": "t80686400062",
-  "audio_volume": 18,
-  "sin_musica": true
- },
- {
-  "id": "g73150230631_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g73150230631.mp4"
-  ],
-  "caption": "Como experto en ciencias te lo digo:\n¿Amino Energy si hace algo? 💥\n\n✅ Cafeína natural = +energía, +foco, +rendimiento (estudios: +11% en performance)\n✅ Beta-alanina = más repeticiones, más intensidad, menos fatiga\n✅ Taurina = +resistencia, +hidratación, +potencia\n✅ BCAAs = protegen tu músculo, retrasan el cansancio\n✅ Glutamina = recupera + rápido, cuida tu sistema inmune e intestino \n\n👉 Lo uso como:\n⚡ Preentreno: energía limpia, listo para romperla\n💪 Intraentreno: sostengo potencia, menos dolor\n🔥 Diario: foco mental, sin azúcares ni crashes\n\nLo mejor: funciona porque tiene respaldo científico, no humo de marketing. Claro es algo ligero pensado en darte un empujón de energía para tu día \n\nNo importa si eres atleta, gymrat, ciclista o solo quieres rendir más en el día:\n💡 Esto desbloquea más de ti.\n\n#AminoEnergyON #OptimumNutrition #SuplementaciónInteligente #NutriciónCientífica #publicidadpagada #Maximizate #FitnessConCerebro #DesbloqueaMásDeTi",
-  "when": "2026-12-06T19:23:11",
-  "first_comment": "",
-  "audio": null,
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g73150230631.jpg",
-  "origen": "g73150230631",
-  "audio_volume": 18,
-  "sin_musica": true
- },
- {
-  "id": "t32844700223_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t32844700223.mp4"
-  ],
-  "caption": "El video MÁS esperado de proteínas 🔥\n\n¿Te había pasado? 👇",
-  "when": "2026-12-06T20:35:34",
-  "first_comment": "",
-  "audio": null,
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t32844700223.jpg",
-  "origen": "t32844700223",
-  "audio_volume": 18,
-  "sin_musica": true
  },
  {
   "id": "t37994283582_trial",
@@ -5002,5 +4928,309 @@
   "origen": "g09893108711",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "c952cad8c0cd",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img16372f0793c_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿A quién se la mandarías? Etiquétalo 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-12T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "e57a7770aa1e",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_4.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Entrenar de noche arruina tu sueño? 28 estudios dicen que no. Lo que sí lo arruina es otra cosa.\n\nEntrenar de noche no arruina tu sueño — desliza y guárdalo 📌\n\n¿Entrenas de día o de noche? Comenta y armo la rutina de suplementos para cada horario.\n\nFuente: Yue T et al. 2022, Nature and Science of Sleep (metaanálisis en red, 28 estudios); Gardiner CL et al. 2025, Sleep (ECA cruzado, n=23 hombres)\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-16T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "520495a4bf65",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img28761596831_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Guárdala para el día que la necesites.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-21T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "b8242928afc1",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "El 20 % que te da el 80 % del resultado en nutrición:\n\nLa mayoría pelea por el detalle y se olvida de los 5 primeros.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-26T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "be569e548f04",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img3356bb8e637_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Guárdala para el día que la necesites.\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-30T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "58f1a46625b7",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img16372f0793c_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Cuando toda la personalidad de tu pre-entreno es la cafeína, hay algo de qué preocuparse ahí.\n\nY la tercera, pero no menos importante, si tu pre-entreno no te da una buena congestión muscular, no te da un buen bombeo, entonces no sé para qué estás tomando pre-entreno.\n\n¿A quién se la mandarías? Etiquétalo 👇",
+  "when": "2026-12-30T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "f80dba1f5858",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img622ed498141_4.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Entrenar de noche arruina tu sueño? 28 estudios dicen que no. Lo que sí lo arruina es otra cosa.\n\nEntrenar de noche no arruina tu sueño. Te lo explico en 3 láminas.\n\n¿Entrenas de día o de noche? Comenta y armo la rutina de suplementos para cada horario.\n\nFuente: Yue T et al. 2022, Nature and Science of Sleep (metaanálisis en red, 28 estudios); Gardiner CL et al. 2025, Sleep (ECA cruzado, n=23 hombres)",
+  "when": "2027-01-02T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "abab6cc0fd5b",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_6.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_7.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Errores que me costaron años de progreso:\n\nTe los regalo para que no pagues lo que yo pagué.\n\n¿Cuál te pasó a ti? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-04T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "9e27bb0bac84",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img28761596831_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Un cliente feliz con resultados vale más que cien seguidores que solo dan like.\n\n¿Estás de acuerdo? Dímelo en comentarios 👇",
+  "when": "2027-01-04T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "2a1d40d2689f",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img881004867eb_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "El 20 % que te da el 80 % del resultado en nutrición:\n\nLa mayoría pelea por el detalle y se olvida de los 5 primeros.\n\nGuárdalo 📌",
+  "when": "2027-01-06T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "d864f83720ad",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc9936bd34a9_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿A quién se la mandarías? 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-09T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "bef27c38056d",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img3356bb8e637_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Hazlo en la mitad del tiempo por el doble del precio.\n\n— Alex Hormozi\n\n¿Te pasa? Cuéntame 👇",
+  "when": "2027-01-09T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "26f0d5f033c9",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_6.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img499621e0688_7.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Errores que me costaron años de progreso:\n\nTe los regalo para que no pagues lo que yo pagué.\n\n¿Cuál te pasó a ti? 👇",
+  "when": "2027-01-11T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "3c726271c70f",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_6.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_7.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Si empezara de cero hoy, haría esto en orden:\n\nNo es emocionante. Por eso funciona.\n\nGuárdalo para tu día 1 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2027-01-13T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "da97cf5b7341",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/imgc9936bd34a9_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Entrenar mucho no es lo mismo que entrenar bien. El volumen sin plan solo te cansa más rápido.\n\n¿Lo aplicas o te cuesta? Te leo 👇",
+  "when": "2027-01-13T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "cf6786a0c4df",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_6.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img775352e762b_7.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Si empezara de cero hoy, haría esto en orden:\n\nNo es emocionante. Por eso funciona.\n\nGuárdalo para tu día 1 📌",
+  "when": "2027-01-16T14:00:00",
+  "first_comment": ""
  }
 ]
