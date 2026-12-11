@@ -2802,60 +2802,6 @@
   "origen": "chatgpt"
  },
  {
-  "id": "g18057247151_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g18057247151.mp4"
-  ],
-  "caption": "Es muy difícil calcularlo, porque a veces la barra se va moviendo lento. Por eso tomo los segundos en consideración.\nSi la repetición hacia arriba dura más de dos segundos con un peso muy desafiante, hay que sacar al personaje. Siempre, siempre, siempre.\n\n¿Por qué? En el excéntrico somos más fuertes y para bajar algo podemos frenar más fácil. Pero cuando estamos tratando de subirlo y ya no hay movimiento, ya te pausaste.\n\n\nMándaselo a tu compa de entrenamiento 🤝\n\n#gym #fuerza #pressbanca #entrenamiento #spotter",
-  "when": "2026-12-07T03:12:41",
-  "first_comment": "",
-  "audio": null,
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g18057247151.jpg",
-  "origen": "g18057247151",
-  "audio_volume": 18,
-  "sin_musica": true
- },
- {
-  "id": "t79572359743_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t79572359743.mp4"
-  ],
-  "caption": "Un secreto para controlar tu diabetes 😎\n\n¿Te había pasado? 👇",
-  "when": "2026-12-07T04:34:00",
-  "first_comment": "",
-  "audio": null,
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t79572359743.jpg",
-  "origen": "t79572359743",
-  "audio_volume": 18,
-  "sin_musica": true
- },
- {
-  "id": "t78662341182_trial",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "trial",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t78662341182.mp4"
-  ],
-  "caption": "La p-sinefrina tiene la capacidad de unirse a los receptores B3 adren...\n\n¿Te había pasado? 👇",
-  "when": "2026-12-07T05:43:13",
-  "first_comment": "",
-  "audio": null,
-  "animo": "energia",
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t78662341182.jpg",
-  "origen": "t78662341182",
-  "audio_volume": 18,
-  "sin_musica": true
- },
- {
   "id": "g80595877282_trial",
   "net": "ig",
   "target": "17841400277954990",
@@ -5980,5 +5926,81 @@
   "origen": "t71960803901",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "e3f60063b23b",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a79ecef6f_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "¿Lo aplicas o te cuesta? Te leo 👇\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-12T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "90cec28d7653",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Hábitos baratos que valen más que cualquier suplemento:\n\nLo caro casi nunca es lo que falta. Lo que falta es lo aburrido.\n\nGuárdalo 📌\n.\n#nutricion #suplementos #gym #ciencia",
+  "when": "2026-12-23T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "059c58efa093",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img27a79ecef6f_0.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Quise dejar de vender muchos productos que no tenían evidencia científica\n\nHace alrededor de cuatro años tomé una decisión importantísima de corazón.\n\n¿Lo aplicas o te cuesta? Te leo 👇",
+  "when": "2027-02-24T14:00:00",
+  "first_comment": ""
+ },
+ {
+  "id": "999eadda3dcc",
+  "net": "fb",
+  "target": "564848600309988",
+  "kind": "images",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_0.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_1.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_2.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_3.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_4.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_5.jpg",
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/img7d69fc2486c_6.jpg"
+  ],
+  "animo": "reflexivo",
+  "audio_volume": 18,
+  "cover": null,
+  "audio": null,
+  "caption": "Hábitos baratos que valen más que cualquier suplemento:\n\nLo caro casi nunca es lo que falta. Lo que falta es lo aburrido.\n\nGuárdalo 📌",
+  "when": "2027-02-27T14:00:00",
+  "first_comment": ""
  }
 ]
