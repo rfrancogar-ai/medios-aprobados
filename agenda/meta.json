@@ -5250,5 +5250,23 @@
   "origen": "t54833410621",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g75921554601_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g75921554601.mp4"
+  ],
+  "caption": "Porque formular es solamente una parte del trabajo.\nLa suplementación de alto rendimiento no empieza con un bote. Empieza entendiendo al atleta.\n\nHace un par de meses estuve con Alfredo “Chapo” Hurtado, receptor de Charros de Jalisco, en el Estadio Panamericano, entregándole su suplementación y explicándole personalmente qué hay detrás de cada fórmula, para qué la diseñamos y cómo integrarla a las exigencias de un atleta profesional. \n\n\nLa otra es llevar esa ciencia al mundo real: entrenamientos, recuperación, viajes, horarios y competencia.\n\nComo nutriólogo y formulador, una de las cosas que más disfruto de construir EPIC es justamente esto: poder sentarme con atletas que compiten al máximo nivel y explicarles qué están tomando, por qué y cuándo tiene sentido utilizarlo.\n\nNo quiero atletas que simplemente posen con un bote.\n\nQuiero atletas que entiendan lo que están usando.\n\nY hoy, ver a EPIC formando parte de ese proceso dentro del deporte profesional mexicano es apenas el comienzo.\n\nAlfredo Hurtado × EPIC LABS®\nEstadio Panamericano · Jalisco\n\nLa ciencia se formula. El rendimiento se demuestra.\n\n#SoyEPIC #EPICLabs",
+  "when": "2026-12-10T21:16:45",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g75921554601.jpg",
+  "origen": "g75921554601",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
