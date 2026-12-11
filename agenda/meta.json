@@ -5286,5 +5286,23 @@
   "origen": "g46060237821",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "t10602150461_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t10602150461.mp4"
+  ],
+  "caption": "Disfruta de tu fruta 🇲🇽 ...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-10T22:11:34",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t10602150461.jpg",
+  "origen": "t10602150461",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
