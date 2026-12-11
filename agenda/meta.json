@@ -6056,5 +6056,23 @@
   "origen": "t16879045171",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "g27932675501_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/g27932675501.mp4"
+  ],
+  "caption": "No son opcionales sino un macronutriente esencial.\nLas famosas proteínas\n\n\nUna dieta alta en proteínas no solamente es necesaria, sino que te regala calidad de vida. Imposible construir hormonas, masa muscular y otros nutrientes sin proteína.",
+  "when": "2026-12-11T15:28:37",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_g27932675501.jpg",
+  "origen": "g27932675501",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
