@@ -6002,5 +6002,23 @@
   "caption": "Hábitos baratos que valen más que cualquier suplemento:\n\nLo caro casi nunca es lo que falta. Lo que falta es lo aburrido.\n\nGuárdalo 📌",
   "when": "2027-02-27T14:00:00",
   "first_comment": ""
+ },
+ {
+  "id": "t78662341181_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/t78662341181.mp4"
+  ],
+  "caption": "La p-sinefrina tiene la capacidad de unirse a los receptores B3 adren...\n\n¿Te había pasado? 👇",
+  "when": "2026-12-11T07:25:23",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_t78662341181.jpg",
+  "origen": "t78662341181",
+  "audio_volume": 18,
+  "sin_musica": true
  }
 ]
