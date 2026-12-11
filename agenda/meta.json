@@ -5694,5 +5694,23 @@
   "origen": "t76012485181",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "id": "e4a74d40a31092_trial",
+  "net": "ig",
+  "target": "17841400277954990",
+  "kind": "trial",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/e4a74d40a31092.mp4"
+  ],
+  "caption": "COREX®\n\nLa mayoría de suplementos en el mercado estén subdesificados. Formulas Apacas, Relinos Baratos, Epic Labs, Hays Las Cosas, Diferent, BioMag, CreaNova, PumpX, CoreX, Cuatro Formulas Condosis Clinicas Reels. Formuladas por Roberto Franco, Nutrilogo Especialista, Con Certificaciones Internacionales de Manufactura, 182…",
+  "when": "2026-12-11T02:32:47",
+  "first_comment": "",
+  "audio": null,
+  "animo": "energia",
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_e4a74d40a31092.jpg",
+  "origen": "e4a74d40a31092",
+  "audio_volume": 18,
+  "sin_musica": false
  }
 ]
