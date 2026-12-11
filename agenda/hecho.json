@@ -4155,9 +4155,21 @@
  },
  "t10055273021_trial": {
   "ok": 0,
+  "final": 1,
+  "error": "vencido sin publicar",
+  "ts": "2026-12-10T18:26:04.883588"
+ },
+ "t38323745331_trial": {
+  "ok": 0,
   "intentos": 1,
   "final": 0,
-  "error": "500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AKI5ydgE9sze6xMjZmWUZYe\"}}",
-  "ts": "2026-12-10T16:58:39.051515"
+  "error": "500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"Ajlb4BIdIWD6kRh8jh2IfKj\"}}",
+  "ts": "2026-12-10T18:26:04.883588"
+ },
+ "g91811958983_trial": {
+  "ok": 1,
+  "ext": "17879977731580753",
+  "ts": "2026-12-10T18:26:58-06:00",
+  "nota": "ya estaba en Instagram (no se duplicó)"
  }
 }
