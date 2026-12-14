@@ -4544,5 +4544,45 @@
   "origen": "g27932675501",
   "audio_volume": 18,
   "sin_musica": true
+ },
+ {
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed2ecb9f8e3b86.mp4"
+  ],
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_ed2ecb9f8e3b86.jpg",
+  "caption": "Si tomas café o pre-entreno antes del gimnasio, la número 2 te va a doler ☕️\n\nMándaselo a la persona que entrena con su pre-entreno de noche 👇\n\n#cafeina #preentreno #gym #nutriciondeportiva #sueño",
+  "when": "2026-12-14T12:00:00",
+  "first_comment": "",
+  "animo": "energia",
+  "audio_volume": 15,
+  "sin_musica": false,
+  "origen": "edits:F817DF7A-ADAF-4123-9F00-4DF4EDE9A307",
+  "id": "ed2ecb9f8e3b86",
+  "net": "ig",
+  "target": "17841400277954990",
+  "audio": {
+   "audio_id": "753342380593795",
+   "audio_volume": 15,
+   "video_volume": 100
+  }
+ },
+ {
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed2ecb9f8e3b86.mp4"
+  ],
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_ed2ecb9f8e3b86.jpg",
+  "caption": "Si tomas café o pre-entreno antes del gimnasio, la número 2 te va a doler ☕️\n\nMándaselo a la persona que entrena con su pre-entreno de noche 👇\n\n#cafeina #preentreno #gym #nutriciondeportiva #sueño",
+  "when": "2026-12-14T12:00:00",
+  "first_comment": "",
+  "animo": "energia",
+  "audio_volume": 15,
+  "sin_musica": false,
+  "origen": "edits:F817DF7A-ADAF-4123-9F00-4DF4EDE9A307",
+  "id": "fb_ed2ecb9f8e3b86",
+  "net": "fb",
+  "target": "564848600309988",
+  "audio": null
  }
 ]
