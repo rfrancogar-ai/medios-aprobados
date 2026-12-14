@@ -4624,5 +4624,45 @@
   "net": "fb",
   "target": "564848600309988",
   "audio": null
+ },
+ {
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed6789f74384aa.mp4"
+  ],
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_ed6789f74384aa.jpg",
+  "caption": "Si tomas proteína para construir músculo, estas tres cosas lo cambian todo 💪\n\nGuárdalo y mándaselo a tu amigo que la usaba de manera incorrecta 👇\n\n#proteina #musculo #gym #nutriciondeportiva #fuerza",
+  "when": "2026-12-16T12:00:00",
+  "first_comment": "",
+  "animo": "energia",
+  "audio_volume": 15,
+  "sin_musica": false,
+  "origen": "edits:87786B2B-89F4-4BE6-8E29-BDFF7DFAA843",
+  "id": "ed6789f74384aa",
+  "net": "ig",
+  "target": "17841400277954990",
+  "audio": {
+   "audio_id": "753392087040831",
+   "audio_volume": 15,
+   "video_volume": 100
+  }
+ },
+ {
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed6789f74384aa.mp4"
+  ],
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_ed6789f74384aa.jpg",
+  "caption": "Si tomas proteína para construir músculo, estas tres cosas lo cambian todo 💪\n\nGuárdalo y mándaselo a tu amigo que la usaba de manera incorrecta 👇\n\n#proteina #musculo #gym #nutriciondeportiva #fuerza",
+  "when": "2026-12-16T12:00:00",
+  "first_comment": "",
+  "animo": "energia",
+  "audio_volume": 15,
+  "sin_musica": false,
+  "origen": "edits:87786B2B-89F4-4BE6-8E29-BDFF7DFAA843",
+  "id": "fb_ed6789f74384aa",
+  "net": "fb",
+  "target": "564848600309988",
+  "audio": null
  }
 ]
