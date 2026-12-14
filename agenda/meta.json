@@ -4544,41 +4544,5 @@
   "origen": "g27932675501",
   "audio_volume": 18,
   "sin_musica": true
- },
- {
-  "id": "c8a7aa93c377",
-  "net": "fb",
-  "target": "564848600309988",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/3fa031f0a64126.mp4"
-  ],
-  "animo": "energia",
-  "audio_volume": 18,
-  "cover": null,
-  "audio": null,
-  "caption": "Así acomodo mi press de banca: mido con la costura del dedo donde empieza lo rugoso de la barra, retraigo un poquito las piernas para sentir solidez y empujo desde mis piernas y el abdomen. La fuerza es de transferencia. ¿Ustedes usan las piernas en el press?",
-  "when": "2026-12-19T10:00:00",
-  "first_comment": ""
- },
- {
-  "id": "17f809a6de77",
-  "net": "ig",
-  "target": "17841400277954990",
-  "kind": "reel",
-  "media": [
-   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/3fa031f0a64126.mp4"
-  ],
-  "animo": "energia",
-  "audio_volume": 18,
-  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_3fa031f0a64126.jpg",
-  "audio": {
-   "audio_id": "1625610581413864",
-   "audio_volume": 15,
-   "video_volume": 100
-  },
-  "caption": "La fuerza es de transferencia.\n\nNo me gusta dejarme caer justo en medio. Yo mido con la costura del dedo y lo pongo donde empieza lo rugoso de la barra: es lo que me acomoda sin ser un agarre muy cerrado.\n\nY las piernas: las retraigo un poquito, donde siento solidez para empujar. Uno, dos, y empujo desde mis piernas y el abdomen.\n\nGuárdalo para tu próximo día de pecho.\n\n#pressbanca #tecnica #gym #fuerza",
-  "when": "2026-12-14T12:00:00",
-  "first_comment": "¿Empujas con las piernas en press o las dejas flojas? Dime 👇"
  }
 ]
