@@ -12,9 +12,11 @@
   "ts": 1797209211.4353359
  },
  "orig:1bcb3ca2873514fc0f488d05d813c13e8005c4b6": {
-  "estado": "editando",
+  "estado": "hecho",
   "maquina": "MacBook-Air.local",
   "uuid": "F817DF7A-ADAF-4123-9F00-4DF4EDE9A307",
-  "ts": 1797209216.841983
+  "ts": 1797209729.530815,
+  "destino": "feed",
+  "cuando": "2026-12-14T12:00"
  }
 }
