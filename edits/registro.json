@@ -1,9 +1,11 @@
 {
  "orig:5dfcddc2e580a68be825fc686c75319314fca2d5": {
-  "estado": "editando",
+  "estado": "hecho",
   "maquina": "MacBook-Air.local",
   "uuid": "D3DF1C6E-EC92-422E-87D9-EDDAA94FB797",
-  "ts": 1797209205.6970172
+  "ts": 1797209731.881925,
+  "destino": "feed",
+  "cuando": "2026-12-15T12:00"
  },
  "orig:b4f10a2c1f00c87e8c1b6da86b8e2d24559dddaf": {
   "estado": "editando",
