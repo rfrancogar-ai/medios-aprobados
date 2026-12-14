@@ -4584,5 +4584,45 @@
   "net": "fb",
   "target": "564848600309988",
   "audio": null
+ },
+ {
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed47aa761b7a67.mp4"
+  ],
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_ed47aa761b7a67.jpg",
+  "caption": "Si tomas creatina, hay tres cosas que casi nadie te explica 💊\n\nMándaselo a tu gym bro que no sabe tomarse su creatina 👇\n\n#creatina #gym #suplementos #nutriciondeportiva #fitness",
+  "when": "2026-12-15T12:00:00",
+  "first_comment": "",
+  "animo": "energia",
+  "audio_volume": 15,
+  "sin_musica": false,
+  "origen": "edits:D3DF1C6E-EC92-422E-87D9-EDDAA94FB797",
+  "id": "ed47aa761b7a67",
+  "net": "ig",
+  "target": "17841400277954990",
+  "audio": {
+   "audio_id": "1018682932882496",
+   "audio_volume": 15,
+   "video_volume": 100
+  }
+ },
+ {
+  "kind": "reel",
+  "media": [
+   "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/ed47aa761b7a67.mp4"
+  ],
+  "cover": "https://github.com/rfrancogar-ai/medios-aprobados/releases/download/clips/cover_ed47aa761b7a67.jpg",
+  "caption": "Si tomas creatina, hay tres cosas que casi nadie te explica 💊\n\nMándaselo a tu gym bro que no sabe tomarse su creatina 👇\n\n#creatina #gym #suplementos #nutriciondeportiva #fitness",
+  "when": "2026-12-15T12:00:00",
+  "first_comment": "",
+  "animo": "energia",
+  "audio_volume": 15,
+  "sin_musica": false,
+  "origen": "edits:D3DF1C6E-EC92-422E-87D9-EDDAA94FB797",
+  "id": "fb_ed47aa761b7a67",
+  "net": "fb",
+  "target": "564848600309988",
+  "audio": null
  }
 ]
