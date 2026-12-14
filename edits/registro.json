@@ -8,10 +8,12 @@
   "cuando": "2026-12-15T12:00"
  },
  "orig:b4f10a2c1f00c87e8c1b6da86b8e2d24559dddaf": {
-  "estado": "editando",
+  "estado": "hecho",
   "maquina": "MacBook-Air.local",
   "uuid": "87786B2B-89F4-4BE6-8E29-BDFF7DFAA843",
-  "ts": 1797209211.4353359
+  "ts": 1797209733.774248,
+  "destino": "feed",
+  "cuando": "2026-12-16T12:00"
  },
  "orig:1bcb3ca2873514fc0f488d05d813c13e8005c4b6": {
   "estado": "hecho",
